@@ -1,0 +1,32 @@
+LP1 ['000_a_warning', 'a_warning.jpg'] 0 [0, 0, 0, 0]
+LP1 ['001_welcome', 'welcome_1.jpg'] 0 [0, 0, 0, 0]
+LP1 ['001_welcome', 'welcome_2.jpg'] 0 [0, 0, 0, 0]
+LP1 ['002_some_wisdom', 'some_wisdom.jpg'] 0 [0, 0, 0, 0]
+LP1 ['003_a_koan', 'a_koan_1.jpg'] 0 [0, 0, 0, 0]
+LP1 ['003_a_koan', 'a_koan_2.jpg'] 0 [0, 0, 0, 0]
+LP1 ['003_a_koan', 'a_koan_3.jpg'] 0 [0, 0, 0, 0]
+LP1 ['003_a_koan', 'a_koan_4.jpg'] 0 [0, 0, 0, 0]
+LP1 ['004_the_loss_of_divinity', 'the_loss_of_divinity_1.jpg'] 0 [0, 0, 0, 0]
+LP1 ['004_the_loss_of_divinity', 'the_loss_of_divinity_2.jpg'] 0 [0, 0, 0, 0]
+LP1 ['004_the_loss_of_divinity', 'the_loss_of_divinity_3.jpg'] 0 [0, 0, 0, 0]
+LP1 ['004_the_loss_of_divinity', 'the_loss_of_divinity_4.jpg'] 0 [0, 0, 0, 0]
+LP1 ['005_a_koan', 'a_koan_1.jpg'] 0 [0, 0, 0, 0]
+LP1 ['005_a_koan', 'a_koan_2.jpg'] 0 [0, 0, 0, 0]
+LP1 ['006_an_instruction', 'an_instruction.jpg'] 0 [0, 0, 0, 0]
+Blocks
+0 7 8 1874 60
+8 22 15 3632 138
+23 56 34 7535 265
+57 57 1 95 3
+boundary 3 marker False JS rune/bigram and F difference [0.3947 0.9574 0.    ]
+boundary 8 marker True JS rune/bigram and F difference [0.3755 0.9322 0.0118]
+boundary 15 marker False JS rune/bigram and F difference [0.3212 0.9488 0.0353]
+boundary 23 marker True JS rune/bigram and F difference [0.3288 0.9512 0.0471]
+boundary 27 marker False JS rune/bigram and F difference [0.4633 0.9613 0.0235]
+boundary 33 marker False JS rune/bigram and F difference [0.2584 0.9362 0.0118]
+boundary 40 marker False JS rune/bigram and F difference [0.3745 0.9527 0.0235]
+boundary 54 marker False JS rune/bigram and F difference [0.3404 0.9512 0.0118]
+boundary 56 marker False JS rune/bigram and F difference [0.3806 0.9736 0.0235]
+boundary 57 marker True JS rune/bigram and F difference [0.4909 0.9651 0.0235]
+marker means [0.39839456 0.94951799 0.02745098] all 3 boundary subsets 120 tails [29 86 32]
+fourth composition y constants H(V(y)) 3254.6608 V(H(y)) 4093.3759999999997 difference 838.7152
