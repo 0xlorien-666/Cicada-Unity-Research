@@ -1,0 +1,7 @@
+all 1729 origins max, rank, top: 89 1 [(1, 89), (981, 84), (565, 80), (1146, 79), (1540, 79), (1349, 78), (1480, 78), (252, 78), (276, 78), (1465, 78), (596, 77), (126, 77)]
+CRT strata (zero coordinate count, matches, edges) [(0, 73, 1296), (1, 16, 396), (2, 0, 36)]
+same mod91 roots [(172, 1, 191), (809, 11, 919), (900, 7, 828)]
+fixed metrics equality, triple sum0, triple product1, crosspage equality [89, 10, 23, 77]
+shuffle fixed & max scan means [57.063, 83.983] tails >=89 [0, 64] metric means [57.063, 17.849, 18.357, 49.026] tails [0, 989, 164, 0] B 1000
+rotate fixed & max scan means [57.25, 84.105] tails >=89 [0, 78] metric means [57.25, 17.705, 18.311, 48.903] tails [0, 984, 156, 0] B 1000
+block8 fixed & max scan means [57.659, 83.971] tails >=89 [0, 79] metric means [57.659, 17.563, 18.326, 49.438] tails [0, 986, 149, 0] B 1000
