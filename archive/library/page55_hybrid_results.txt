@@ -1,0 +1,14 @@
+positive control raw56, decoded56, decoded57 -4.011670885782275 -2.700669652243612 -2.6356131788215746
+page length 76 printed lines [24, 22, 22, 8] F one-based [16 26 42]
+distinct key schedules 16681 mask count 216 raw -3.904856448165611
+top [(('totient prefix 73', False, True, 'pause', 229, -1), -3.425564694156595), (('totient prefix 70', False, True, 'pause', 232, -1), -3.4468715312327753), (('totient prefix 50', True, True, 'pause', 84, 1), -3.449107654121102), (('rune 1011', True, False, 'restart', 55, -1), -3.481885783507792), (('word 011', False, False, 'restart', 0, 1), -3.501214899207341)]
+familywise line-preserving shuffle 58 400 mean maximum -3.4709503759194416
+fixed direct active 0 score -3.904856448165611
+fixed all totient active 73 score -3.8257823818128105
+fixed line mask 0101 active 28 score -3.8196807190052224
+fixed line mask 1010 active 45 score -3.79480328169098
+fixed F block mask 0101 active 43 score -3.8376962030103927
+fixed F block mask 1010 active 30 score -3.7630392191552793
+fixed rune 01 active 35 score -3.8445905918607792
+fixed rune 10 active 38 score -3.888059460441539
+synthetic mixed positive raw -3.2737222323268793 known recovery -2.661428806369723 exact True

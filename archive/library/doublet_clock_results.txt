@@ -1,0 +1,18 @@
+section 7 n 729 duplicates 4 compressed 725 positions 
+section 8 n 1145 duplicates 6 compressed 1139 positions 
+section 9 n 1729 duplicates 9 compressed 1720 positions 
+section 10 n 1903 duplicates 10 compressed 1893 positions [249, 786, 977, 1004, 1069, 1110, 1171, 1472, 1658, 1873]
+section 11 n 1021 duplicates 11 compressed 1010 positions 
+section 12 n 1433 duplicates 13 compressed 1420 positions 
+section 13 n 1680 duplicates 12 compressed 1668 positions 
+section 14 n 3008 duplicates 18 compressed 2990 positions 
+section 15 n 308 duplicates 3 compressed 305 positions [20, 156, 291]
+section 16 n 85 duplicates 2 compressed 83 positions [16, 25]
+section 17 n 95 duplicates 1 compressed 94 positions [22]
+U15 raw (644, 0.03444242254660717, 22.180920120015017)
+U15 skip duplicate clock (644, 0.014056574354080678, 9.052433884027957)
+U15 delete repeats then difference (644, 0.014056574354080678, 9.052433884027957)
+N 12956 T 12947 R 86 r 0.006642465436008342 loss 0.028026457962994245 expected removed 373.5809398757572
+U15 expected missing 54.8722235708217 prob no deletions in 80 raw draws 0.1028858043442842
+raw groups [(0, 112, -0.01598), (1, 140, 0.02663), (2, 140, 0.04972), (3, 140, 0.05979), (4, 112, 0.04385)]
+compressed groups [(0, 112, -0.02252), (1, 140, 0.0309), (2, 140, 0.02279), (3, 140, -0.00102), (4, 112, 0.03751)]

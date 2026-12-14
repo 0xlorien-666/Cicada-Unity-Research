@@ -1,0 +1,28 @@
+Boundary counts (repeat, total)
+all [86, 12947] 0.6642
+no separator [63, 10060] 0.6262
+no line [82, 12407] 0.6609
+no page [86, 12901] 0.6666
+no clause [85, 12781] 0.665
+no F [82, 12037] 0.6812
+F involved [4, 910] 0.4396
+separator [23, 2887] 0.7967
+clause [1, 166] 0.6024
+line [4, 540] 0.7407
+page [0, 46] 0.0
+Fisher separator SignificanceResult(statistic=np.float64(1.2743360379533564), pvalue=np.float64(0.30156703493868914))
+Fisher line SignificanceResult(statistic=np.float64(1.1216781943938843), pvalue=np.float64(0.7831811085578482))
+Fisher page SignificanceResult(statistic=np.float64(0.0), pvalue=1.0)
+Fisher clause SignificanceResult(statistic=np.float64(0.90524064171123), pvalue=1.0)
+Fisher F involved SignificanceResult(statistic=np.float64(0.643676304312712), pvalue=np.float64(0.5251415440549043))
+repeat counts per rune [4, 2, 4, 4, 2, 1, 5, 6, 2, 4, 2, 4, 2, 1, 6, 3, 2, 0, 4, 2, 3, 2, 4, 2, 1, 7, 2, 2, 3]
+rune dependence statistic 26.638448588672176 MC p 0.53618
+ABA among nonrepeat transitions 440 12766 expected 455.92857142857144 p 0.45979171520454243 AAA 0 expected 0.5708549263731002
+nonzero differences invariant across all sections
+U15 raw (np.float64(0.03444242254660717), np.int64(644))
+hidden insertions 1 median 0.03218180093332644 95pct range [0.02659387 0.03474929] fraction >= raw 0.05 mean pairs 643.326
+hidden insertions 2 median 0.03231437692835576 95pct range [0.02503315 0.03637441] fraction >= raw 0.17733333333333334 mean pairs 642.6423333333333
+hidden insertions 5 median 0.027129657305969605 95pct range [0.01795057 0.0339164 ] fraction >= raw 0.018 mean pairs 640.6476666666666
+hidden insertions 10 median 0.02086020489948438 95pct range [0.01007308 0.03060155] fraction >= raw 0.0023333333333333335 mean pairs 637.2836666666667
+hidden insertions 28 median -0.011039438750581837 95pct range [-0.02542223  0.00340765] fraction >= raw 0.0 mean pairs 628.4163333333333
+hidden insertions 55 median -0.025199814534502492 95pct range [-0.04151423 -0.00797452] fraction >= raw 0.0 mean pairs 634.7536666666666

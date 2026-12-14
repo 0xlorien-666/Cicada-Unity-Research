@@ -1,0 +1,26 @@
+capacity 28 27 legal fraction 0.09211302942899446 leading digit bound [2, 16, 6, 1, 23, 3]
+capacity 50 49 legal fraction 0.19934269709240432 leading digit bound [5, 16, 7, 27, 5, 4]
+capacity 80 79 legal fraction 0.5712146359719343 leading digit bound [15, 27, 23, 8, 14, 2]
+positive controls 300/300
+section 10 length 1903 frame 80 phase 8 zero differences 10
+clean blocks 16 valid [forward,reverse,complement,reverse complement] [8, 9, 9, 10] null means [9.11, 9.04, 9.27, 9.35] family tail 0.968
+forward legal-only score -3.84342 null mean -3.82037 tail 0.7725 solved57 score -2.63561
+compact blocks 23 valid [forward,reverse,complement,reverse complement] [11, 13, 17, 15] null means [13.03, 13.03, 13.1, 13.16] family tail 0.2564
+forward legal-only score -3.80831 null mean -3.81804 tail 0.3333 solved57 score -2.63561
+section 15 length 308 frame 50 phase 36 zero differences 3
+clean blocks 4 valid [forward,reverse,complement,reverse complement] [0, 0, 3, 1] null means [0.82, 0.8, 1.0, 1.04] family tail 0.1589
+compact blocks 5 valid [forward,reverse,complement,reverse complement] [1, 1, 1, 1] null means [1.06, 1.06, 1.22, 1.24] family tail 0.9985
+forward legal-only score -3.71264 null mean -3.81977 tail 0.1623 solved57 score -2.63561
+section 12 length 1433 frame 28 phase 0 zero differences 13
+clean blocks 40 valid [forward,reverse,complement,reverse complement] [3, 2, 3, 4] null means [3.39, 3.43, 3.23, 3.24] family tail 0.909
+forward legal-only score -3.9056 null mean -3.81835 tail 0.8439 solved57 score -2.63561
+compact blocks 50 valid [forward,reverse,complement,reverse complement] [2, 5, 6, 4] null means [4.1, 4.1, 4.43, 4.34] family tail 0.6977
+forward legal-only score -3.90007 null mean -3.81908 tail 0.8373 solved57 score -2.63561
+section 10 length 1903 frame 80 phase 0 zero differences 10
+clean blocks 15 valid [forward,reverse,complement,reverse complement] [8, 11, 7, 7] null means [8.52, 8.54, 8.66, 8.67] family tail 0.5322
+forward legal-only score -3.81369 null mean -3.82024 tail 0.4212 solved57 score -2.63561
+compact blocks 23 valid [forward,reverse,complement,reverse complement] [15, 15, 11, 10] null means [12.94, 13.05, 13.19, 13.15] family tail 0.7981
+forward legal-only score -3.83648 null mean -3.81792 tail 0.7745 solved57 score -2.63561
+section 15 length 308 frame 50 phase 0 zero differences 3
+clean blocks 3 valid [forward,reverse,complement,reverse complement] [0, 1, 1, 1] null means [0.66, 0.68, 0.75, 0.73] family tail 0.983
+compact blocks 6 valid [forward,reverse,complement,reverse complement] [0, 1, 2, 3] null means [1.16, 1.14, 1.48, 1.52] family tail 0.4378

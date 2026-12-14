@@ -1,0 +1,26 @@
+Control page56 raw / decoded -4.011670885782275 -2.700669652243612
+page56 transformers [{'type': 'TotientPrimeTransformer', 'add': False, 'interrupt_indices': [56]}]
+page56 J 1 -2.700669652243612
+page56 J 2 -3.958961392815057
+page56 J 3 -3.81508625066876
+page56 J 4 -3.7681290419376174
+Hollow raw -3.7702981596556016 models 128
+Hollow best J 1 (1, 1, 0, 1, 0, 1) -3.7406687485879035
+Hollow best J 2 (2, 0, 1, 1, 0, -1) -3.7336829984877182
+Hollow best J 3 (3, 1, 0, 1, 84, -1) -3.785940863965463
+Hollow best J 4 (4, 0, 1, 0, 0, -1) -3.67228301330138
+J family maximum tail 319 4000
+per order tails [np.int64(2752), np.int64(2266), np.int64(3993), np.int64(54)]
+Kasiski gaps trigrams+4grams 1 periods [(7, 1), (14, 1), (22, 0), (28, 1), (29, 0), (44, 0), (50, 0), (60, 0), (64, 0), (88, 0)]
+top periods standardized [(84, 1, 7.842), (63, 1, 7.386), (42, 1, 4.9), (36, 1, 4.11), (21, 1, 3.394)]
+period max adjusted tail 987 3000
+J2 residue support 15 [np.int64(0), np.int64(3), np.int64(4), np.int64(5), np.int64(6), np.int64(8), np.int64(12), np.int64(15), np.int64(19), np.int64(21), np.int64(22), np.int64(23), np.int64(24), np.int64(27), np.int64(28)]
+number 299 phi 264 J2 88704 J2 mod29 22 mu 1 ratio 336
+number 308 phi 120 J2 69120 J2 mod29 13 mu 0 ratio 576
+number 1729 phi 1296 J2 2903040 J2 mod29 24 mu -1 ratio 2240
+number 8671 phi 7392 J2 74511360 J2 mod29 7 mu -1 ratio 10080
+number 3409933 phi 3405600 J2 11627631100800 J2 mod29 9 mu 1 ratio 3414268
+page54 selected (4, 0, 0, 0, 0, -1) -3.673138716357472 page55 -3.824394717280352 raw55 -3.904856448165611
+J page54 selected (2, 0, 0, 1, 0, -1) -3.6988804534667357 page55 -3.840036424674265
+J page54 selected (4, 0, 0, 0, 0, -1) -3.673138716357472 page55 -3.824394717280352
+J4 raw key support 8

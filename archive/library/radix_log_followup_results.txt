@@ -1,0 +1,7 @@
+log digits 10 80 clean blocks 16 valid [12, 10, 9, 7] family p 0.42778610694652675
+log digits 10 80 compact blocks 23 valid [11, 10, 16, 17] family p 0.2753623188405797
+log digits 15 50 clean blocks 4 valid [2, 1, 0, 2] family p 0.5642178910544727
+log digits 15 50 compact blocks 5 valid [0, 1, 0, 1] family p 0.993503248375812
+log digits 12 28 clean blocks 40 valid [6, 5, 1, 4] family p 0.5747126436781609
+log digits 12 28 compact blocks 50 valid [5, 4, 6, 1] family p 0.8280859570214892
+exception position capacity bits 740.8098822406424 arbitrary missing multiplicities capacity bits 2452.19885673491

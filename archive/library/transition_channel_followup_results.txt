@@ -1,0 +1,42 @@
+section 9 lag 8 nonzero pairs 1648
+  mod 4 observed 431 nullmean 410.58 two-sided p 0.2497
+  mod 7 observed 235 nullmean 233.57 two-sided p 0.9345
+section 10 lag 28 nonzero pairs 1653
+  mod 4 observed 430 nullmean 411.8 two-sided p 0.3177
+  mod 7 observed 256 nullmean 234.41 two-sided p 0.1042
+section 10 lag 80 nonzero pairs 1240
+  mod 4 observed 308 nullmean 307.63 two-sided p 1.0
+  mod 7 observed 167 nullmean 174.29 two-sided p 0.5284
+section 12 lag 28 nonzero pairs 1237
+  mod 4 observed 315 nullmean 308.25 two-sided p 0.6531
+  mod 7 observed 181 nullmean 175.9 two-sided p 0.6331
+section 13 lag 80 nonzero pairs 1100
+  mod 4 observed 270 nullmean 271.19 two-sided p 0.939
+  mod 7 observed 142 nullmean 152.59 two-sided p 0.3094
+section 15 lag 50 nonzero pairs 202
+  mod 4 observed 37 nullmean 49.53 two-sided p 0.0352
+  mod 7 observed 31 nullmean 27.82 two-sided p 0.5004
+Wing concatenated lag28 histogram [55, 47, 46, 61, 48, 61, 62, 59, 55, 49, 46, 46, 42, 48, 49, 53, 46, 35, 49, 48, 19, 51, 44, 48, 38, 55, 45, 46, 54]
+Wing excluding 20 mod 4 counts [293, 336, 366, 336] target 0 expected conditional 295.78 p 0.8691429402937138
+Wing excluding 20 mod 7 counts [178, 191, 197, 155, 189, 209, 212] target 3 expected conditional 147.89 p 0.5413659339131476
+Roots per page sep phase counts, exposures, preferred vs rest
+8 [13, 4, 8, 4, 5, 6, 5, 3] [30, 31, 31, 30, 30, 30, 30, 30]
+9 [9, 3, 12, 2, 3, 13, 7, 7] [33, 33, 33, 33, 34, 34, 34, 33]
+10 [13, 4, 8, 9, 5, 9, 6, 10] [33, 33, 33, 33, 33, 33, 32, 32]
+11 [9, 2, 10, 4, 7, 12, 3, 7] [34, 34, 34, 34, 34, 34, 34, 34]
+12 [6, 14, 11, 6, 6, 11, 5, 5] [33, 33, 33, 33, 32, 32, 32, 32]
+13 [8, 2, 10, 10, 6, 8, 7, 9] [34, 34, 34, 34, 33, 34, 34, 34]
+14 [3, 1, 5, 2, 5, 6, 3, 5] [17, 17, 17, 17, 17, 17, 17, 17]
+phase rates train [0.30973451 0.20175439 0.28070175 0.18584071 0.1875     0.28571429
+ 0.17117117 0.20720721] test [0.25742574 0.06930693 0.31683168 0.15841584 0.15841584 0.32352941
+ 0.16666667 0.22772277] correlation 0.7847757859202589
+Roots conditional sep vs mod 4 observed [79.0, 88.0, 98.0, 109.0] expected [86.77, 83.22, 101.18, 102.83] p 0.596350912271932
+Roots conditional sep vs mod 7 observed [62.0, 50.0, 56.0, 53.0, 51.0, 52.0, 50.0] expected [51.85, 55.72, 49.43, 54.02, 55.48, 54.51, 52.98] p 0.47588102974256435
+Roots gap overlap mult 809 pairs 1692 observed 78 nullmean 81.917 upper p 0.7305269473052695
+Roots gap overlap mult 666 pairs 1560 observed 72 nullmean 74.9314 upper p 0.6884311568843116
+Roots held-out baseline -417.018754874108
+Roots reset section heldout gain nats 8.717428594389276 rates [0.313, 0.207, 0.284, 0.191, 0.193, 0.289, 0.177, 0.212]
+Roots reset page heldout gain nats -9.297630739771193 rates [0.23, 0.278, 0.235, 0.243, 0.278, 0.148, 0.296, 0.159]
+Roots reset line heldout gain nats -5.736183104838005 rates [0.144, 0.246, 0.266, 0.274, 0.177, 0.244, 0.193, 0.31]
+Roots separator hazard holdout parity 0 gap only vs gap+phase [np.float64(-444.37952077136674), np.float64(-450.3385035408574)] gain -5.95898276949066
+Roots separator hazard holdout parity 1 gap only vs gap+phase [np.float64(-382.7554342541156), np.float64(-375.9064754703728)] gain 6.8489587837427734

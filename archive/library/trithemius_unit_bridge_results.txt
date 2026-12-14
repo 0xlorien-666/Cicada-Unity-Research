@@ -1,0 +1,39 @@
+lengths Hollow, span, units 308 8671 7392 totient 7392
+other addresses 1279
+counts 384*24, 308*24, difference, sum 9216 7392 76 692
+layout, origin, mean distinct, all distinct rows sorted 0 16.91883116883117 0
+   index sum matches 9 null mean 9.563 p 0.6146385361463854
+   prime sum matches 6 null mean 10.33 p 0.9466053394660534
+   XOR matches 10 null mean 11.173 p 0.691030896910309
+layout, origin, mean distinct, all distinct rows fold23 0 16.603896103896105 0
+   index sum matches 8 null mean 11.233 p 0.8858114188581142
+   prime sum matches 15 null mean 10.278 p 0.09409059094090591
+   XOR matches 10 null mean 11.32 p 0.7056294370562943
+layout, origin, mean distinct, all distinct rows fold29 0 16.467532467532468 0
+   index sum matches 10 null mean 10.982 p 0.6638336166383362
+   prime sum matches 14 null mean 10.468 p 0.16568343165683433
+   XOR matches 8 null mean 10.373 p 0.8247175282471753
+layout, origin, mean distinct, all distinct rows sorted 1 16.75974025974026 0
+   index sum matches 7 null mean 11.432 p 0.9541045895410459
+   prime sum matches 20 null mean 10.91 p 0.006099390060993901
+   XOR matches 12 null mean 11.19 p 0.4420557944205579
+layout, origin, mean distinct, all distinct rows fold23 1 16.50974025974026 0
+   index sum matches 18 null mean 10.703 p 0.021997800219978002
+   prime sum matches 4 null mean 10.221 p 0.9896010398960104
+   XOR matches 14 null mean 11.311 p 0.23767623237676233
+layout, origin, mean distinct, all distinct rows fold29 1 16.496753246753247 0
+   index sum matches 9 null mean 11.287 p 0.812018798120188
+   prime sum matches 9 null mean 10.383 p 0.7143285671432856
+   XOR matches 2 null mean 9.906 p 0.9996000399960004
+family max 20 adjusted p 0.096990300969903
+ordinary alphabet [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 13, 14, 15, 16, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27]
+24 distinct GP residues 24
+literal ordinary permutation sorted 0
+literal ordinary permutation fold23 0
+literal ordinary permutation fold29 0
+384 = 232 + 2*76: 384
+phi(1729) 1296 phi(299) 264
+phi ratio 28
+training-selected ('sorted', 1, 'prime sum') page54 17 page55 3 out of 76
+page55 null mean 2.1128 p 0.35726427357264273
+best overall split [(('sorted', 1, 'prime sum'), np.int64(17), np.int64(3)), (('fold23', 1, 'index sum'), np.int64(13), np.int64(5)), (('fold23', 0, 'prime sum'), np.int64(9), np.int64(6))]

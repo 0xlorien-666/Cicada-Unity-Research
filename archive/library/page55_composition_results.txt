@@ -1,0 +1,16 @@
+positive control raw56, decoded56, decoded57 -4.011670885782275 -2.700669652243612 -2.6356131788215746
+models 1464 bijective 456 raw -3.904856448165611 F [16 26 42]
+all [((85, True, True, 'index(x)-1t'), -3.465102617823784), ((232, False, False, 'Atbash(x) XOR (t mod29)'), -3.480777012873254), ((229, True, False, 'inverse(x+1t)'), -3.4978921073964466), ((229, True, True, 't-phi(GP)(x)'), -3.5017717215462287), ((0, True, False, 'T(T(x))'), -3.5161510595504093)]
+bijective [((85, True, True, 'index(x)-1t'), -3.465102617823784), ((229, True, False, 'inverse(x+1t)'), -3.4978921073964466), ((0, True, False, 'T(T(x))'), -3.5161510595504093), ((84, True, False, 'inverse(x)/t (zero->1)'), -3.529648045545263), ((0, True, True, 'inverse(x)/t (zero->1)'), -3.5338374847929157)]
+nonbijective [((232, False, False, 'Atbash(x) XOR (t mod29)'), -3.480777012873254), ((229, True, True, 't-phi(GP)(x)'), -3.5017717215462287), ((229, True, True, 'inverse(x) XOR (t mod29)'), -3.5345205381986586), ((85, False, False, 'GP(x) XOR (t mod29)'), -3.555122094397914), ((0, False, True, 'phi(index+1)(x) XOR (t mod29)'), -3.562386687727325)]
+null all bijective nonbijective [333, 76, 420] 1000 mean maxima [-3.4770798519830413, -3.526241299902434, -3.4845319236874572]
+positive page56 -2.700669652243612
+mapping index distinct mod29 29
+mapping GP distinct mod29 24
+mapping phi(GP) distinct mod29 24
+mapping phi(index+1) distinct mod29 12
+mapping inverse distinct mod29 29
+mapping Atbash distinct mod29 29
+page54 raw -3.7228682788468372
+transfer (85, True, True, 'index(x)-1t') score -3.8337937816955856
+transfer (85, True, True, 'index(x)-1t') score -3.8337937816955856

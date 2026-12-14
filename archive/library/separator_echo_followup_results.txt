@@ -1,0 +1,10 @@
+feature; observed; opportunities; random mean; upper-tail p
+inside len>=7 94 1787 67.055 0.00034998250087495624
+first possible echo (offset 5) 27 541 20.044 0.06829658517074147
+later possible echo 67 1246 47.011 0.0021498925053747312
+last possible echo 28 547 20.249 0.04889755512224389
+not last possible echo 66 1240 46.806 0.0024998750062496873
+two-step echo continuation 9 1246 3.112 0.0029498525073746312
+lag 10 within len>=11 2 88 3.119 0.8227088645567722
+contrast first possible echo (offset 5) later possible echo -0.003864492067777704 null mean -0.0006791648246662886 two-sided p 0.7422128893555322
+contrast last possible echo not last possible echo -0.0020375066344282544 null mean -0.0007276404287314971 two-sided p 0.8897555122243888
