@@ -63,3 +63,6 @@ Read [Soundform and resonance register](research/SOUNDFORM_RESONANCE_REGISTER.md
 
 ## Special primes / early conversation recovery
 Read [Special primes and early threads](research/SPECIAL_PRIMES_AND_EARLY_THREADS.md) for sexy-hexy pairs, binary and decimal emirps, prime rank ladder, Cunningham chains, base reversal, corrected arithmetic, early phone/phonetic and image payload branches. Exact early statistical tests and original source files are not all recovered; do not present reported results as replicated. No verified new plaintext.
+
+## Klein boxes and prime families
+Read [Klein boxes and prime families](research/KLEIN_BOXES_AND_PRIME_FAMILIES.md): verified two distinct Klein actions (14 physical page quartets, six modular four-orbits and five exceptional states), Sophie Germain/safe-prime inventory and exact 29 four-digit emirp filter. Prior negative Klein tests indexed, original physical visual assets and early statistical logs still outstanding. Do not conflate 17–12 split, 24–5 split, or three nonidentity operations. No verified plaintext.
