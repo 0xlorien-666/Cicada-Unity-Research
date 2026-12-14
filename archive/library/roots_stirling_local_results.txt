@@ -1,0 +1,11 @@
+primitive roots [3, 2, 2]
+decorated permutation count 1729 permutation counts Counter({36: 11, 216: 6, 6: 6, 1: 1})
+family label permutation observed expected
+(np.int64(1), np.int64(1), np.int64(1)) (3, 0, 1, 2) 11 6.937
+(np.int64(1), np.int64(1), np.int64(2)) (2, 3, 1, 0) 13 7.164
+(np.int64(1), np.int64(1), np.int64(3)) (2, 0, 3, 1) 17 7.341
+(np.int64(1), np.int64(2), np.int64(1)) (3, 2, 0, 1) 12 7.373
+(np.int64(1), np.int64(2), np.int64(2)) (1, 3, 0, 2) 8 6.714
+(np.int64(1), np.int64(2), np.int64(3)) (1, 2, 3, 0) 12 7.208
+max standardized corrected tail 62 10000
+conditional heterogeneity 2.780234762558513 7325 10000
