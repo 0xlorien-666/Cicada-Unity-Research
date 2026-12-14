@@ -51,3 +51,6 @@ Read [agent tooling crosswalk](research/AGENT_TOOLING_CROSSWALK.md), [research s
 
 ## Restart audit and R24 calibration
 [Restart audit and positional checksum calibration](research/2026-12-14-restart-r24-position-checksum.md): recovery ZIP and 123/123 member byte/blob hashes verified again; not yet fully mirrored. Fixed C with oracle index/prime sums uniquely recovers 12/25 known plaintext blocks; all 13 ambiguous blocks admit within-fiber swaps. Exploratory weighted-position checksum mod29 gives 25/25 (and 12/12 ciphertext control), same blocks, no independent source or heldout. Next derive artifact-specified order channel (R17/R18) before testing unsolved target. R03 ledger still missing; no new verified plaintext.
+
+## Red cap restart
+[Red cap coordinate/control audit](research/2026-12-14-red-cap-coordinate-control.md): all 15 LP2 historical oversized-cap glyphs match pinned transcription offsets (not a pixel audit). Raw cap index as positional checksum W of next seven known plaintext runes fails both p56/p57 controls (0/2); no unsolved test or retuning. Next R17: recover original image masks for Algiz p8, independently register folds and test geometric intersections. No verified new plaintext.
