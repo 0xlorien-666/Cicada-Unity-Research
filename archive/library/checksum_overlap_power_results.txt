@@ -1,0 +1,36 @@
+SECTION 1 length 515 F count 25
+window 3 sums 513 chain options [1, 1, 1] plaintext candidates 1 exact True
+window 7 sums 509 chain options [1, 1, 1, 1, 1, 1, 1] plaintext candidates 1 exact True
+window 13 sums 503 chain options [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1] plaintext candidates 1 exact True
+window 17 sums 499 chain options [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1] plaintext candidates 1 exact True
+window 23 sums 493 chain options [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1] plaintext candidates 1 exact True
+window 29 sums 487 chain options [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1] plaintext candidates 1 exact True
+period 8 solutions 1 key indices and skipped positions (1-based) [((23, 10, 1, 10, 9, 10, 16, 26), (49, 75, 85, 133, 160, 161, 251, 422, 444, 466, 515))] matches archived key/mask True
+period 16 solutions 1 key indices and skipped positions (1-based) [((23, 10, 1, 10, 9, 10, 16, 26, 23, 10, 1, 10, 9, 10, 16, 26), (49, 75, 85, 133, 160, 161, 251, 422, 444, 466, 515))] matches archived key/mask False
+period 24 solutions 1 key indices and skipped positions (1-based) [((23, 10, 1, 10, 9, 10, 16, 26, 23, 10, 1, 10, 9, 10, 16, 26, 23, 10, 1, 10, 9, 10, 16, 26), (49, 75, 85, 133, 160, 161, 251, 422, 444, 466, 515))] matches archived key/mask False
+SECTION 5 length 319 F count 5
+window 3 sums 317 chain options [1, 1, 1] plaintext candidates 1 exact True
+window 7 sums 313 chain options [1, 1, 1, 1, 1, 1, 1] plaintext candidates 1 exact True
+window 13 sums 307 chain options [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1] plaintext candidates 1 exact True
+window 17 sums 303 chain options [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1] plaintext candidates 1 exact True
+window 23 sums 297 chain options [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1] plaintext candidates 1 exact True
+window 29 sums 291 chain options [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1] plaintext candidates 1 exact True
+period 13 solutions 1 key indices and skipped positions (1-based) [((0, 10, 4, 0, 1, 19, 0, 18, 4, 18, 9, 0, 18), (50, 59))] matches archived key/mask True
+period 26 solutions 1 key indices and skipped positions (1-based) [((0, 10, 4, 0, 1, 19, 0, 18, 4, 18, 9, 0, 18, 0, 10, 4, 0, 1, 19, 0, 18, 4, 18, 9, 0, 18), (50, 59))] matches archived key/mask False
+ROOTS [(21, 1033), (7, 279), (23, 1229)]
+power-affine maps 9744 self target survivors [[1, 1, 0]]
+targets 1031 1229 survivors 1 parameters and B sum [([17, 5, 21], 250)]
+targets 1031 1259 survivors 0 parameters and B sum []
+targets 1229 1031 survivors 0 parameters and B sum []
+targets 1229 1259 survivors 0 parameters and B sum []
+targets 1259 1031 survivors 0 parameters and B sum []
+targets 1259 1229 survivors 0 parameters and B sum []
+rank 3 symbols 24 lower bound permuting equal nonzero columns 57600
+candidate indices [21, 26, 10, 2, 22, 8, 28, 25, 13, 12, 9, 7, 23, 15, 18, 24, 27, 19, 6, 4, 1, 0, 17, 14, 5, 20, 11, 3, 16]
+fragment score raw/decoded [(np.float64(-3.759361), np.float64(-3.742824)), (np.float64(-3.306337), np.float64(-3.562145)), (np.float64(-3.972228), np.float64(-3.783804))]
+page score raw/decoded [('8.jpg', np.float64(-3.843827), np.float64(-3.80178)), ('9.jpg', np.float64(-3.920465), np.float64(-3.85961)), ('10.jpg', np.float64(-3.910432), np.float64(-3.742716)), ('11.jpg', np.float64(-3.854137), np.float64(-3.846323)), ('12.jpg', np.float64(-3.822758), np.float64(-3.843919)), ('13.jpg', np.float64(-3.820414), np.float64(-3.847147)), ('14.jpg', np.float64(-3.901317), np.float64(-3.79987))]
+section score -3.8649579632703506 -3.8223280870451335
+solved controls score [(0, np.float64(-2.627198)), (1, np.float64(-2.542151)), (2, np.float64(-2.717182)), (3, np.float64(-2.411213)), (4, np.float64(-2.548653)), (5, np.float64(-2.475998)), (6, np.float64(-2.485197)), (16, np.float64(-2.579029)), (17, np.float64(-2.537794))]
+null any ordered pair from Parable 243 of 999 exact 1031,1229 51 mean survivors 0.2772772772772773
+HYBRID section 1 prefix length 49 prefix window checksums 43 remaining line checksums 22 recovered period 8 final solutions 6 exact False
+HYBRID section 5 prefix length 57 prefix window checksums 51 remaining line checksums 13 recovered period 13 final solutions 1 exact True
