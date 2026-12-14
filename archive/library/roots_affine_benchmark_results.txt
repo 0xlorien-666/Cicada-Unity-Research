@@ -1,0 +1,22 @@
+N, inverse representatives, cube roots, sixth roots 1729 651 13 111
+top raw [(809, 89, np.float64(57.04), np.float64(4.231)), (226, 79, np.float64(57.04), np.float64(2.907)), (176, 76, np.float64(56.88), np.float64(2.535)), (67, 75, np.float64(57.02), np.float64(2.38)), (1021, 75, np.float64(57.0), np.float64(2.384)), (93, 75, np.float64(57.02), np.float64(2.381)), (193, 74, np.float64(57.05), np.float64(2.244)), (36, 74, np.float64(57.06), np.float64(2.242)), (218, 73, np.float64(56.93), np.float64(2.129)), (202, 73, np.float64(57.0), np.float64(2.119)), (359, 73, np.float64(57.01), np.float64(2.117)), (51, 72, np.float64(57.04), np.float64(1.98))]
+top standardized [(809, 89, np.float64(57.04), np.float64(4.231)), (226, 79, np.float64(57.04), np.float64(2.907)), (176, 76, np.float64(56.88), np.float64(2.535)), (1021, 75, np.float64(57.0), np.float64(2.384)), (93, 75, np.float64(57.02), np.float64(2.381)), (67, 75, np.float64(57.02), np.float64(2.38)), (193, 74, np.float64(57.05), np.float64(2.244)), (36, 74, np.float64(57.06), np.float64(2.242)), (218, 73, np.float64(56.93), np.float64(2.129)), (202, 73, np.float64(57.0), np.float64(2.119)), (359, 73, np.float64(57.01), np.float64(2.117)), (51, 72, np.float64(57.04), np.float64(1.98))]
+809 rank raw, standardized 1 1
+null tails fixed 809, all units, cube, six 0 26 0 5 B 1500
+conditional local pattern, preserving page-pair totals; shift observed mean p_upper
+1 7 4.709 3644 20000
+2 5 4.467 9294 20000
+3 2 4.663 19080 20000
+4 6 4.575 6065 20000
+5 8 4.531 1591 20000
+6 4 4.57 13683 20000
+7 5 4.534 9563 20000
+13 5 4.536 9573 20000
+19 5 4.534 9501 20000
+29 7 4.656 3563 20000
+41 4 4.538 13586 20000
+64 1 4.422 19804 20000
+91 2 4.642 19092 20000
+919 3 4.765 17429 20000
+max local standardized tail 11003 20000
+matching runs [(78, [26, 20, 14], [50, 859, 1668])]
