@@ -1,0 +1,12 @@
+Cross page 0 n 262 sum 13356 sum-count 13094 fact {2: 1, 6547: 1} F 14
+Cross page 1 n 266 sum 13539 sum-count 13273 fact {13: 1, 1021: 1} F 13
+Cross page 2 n 201 sum 9886 sum-count 9685 fact {5: 1, 13: 1, 149: 1} F 7
+Cross total 729 36781 factors {36781: 1}
+gap indices [4, 3, 14, 3, 21, 17, 18] gap primes [11, 7, 47, 7, 79, 61, 67]
+gap key tests 504 unique 504 best 7 (49, 'raw', 'totient', True, 6, 1)
+gap controls 5631 of 9999
+Cross 243 blocks [(243, 12381, 3395, 12), (243, 12478, 3414, 11), (243, 11922, 3292, 11)]
+Cross geometrical search 3248 best -3.7318700854800406 raw -3.858986788341623 map 38 order ((1, 0, 2), (True, False, True))
+Cross randomized 69 of 99 solved reference -2.537793856135787
+central cross arms [(13, 568), (13, 491), (13, 711), (13, 619)] center 79 total 2468 51-rune range 2288 2458 target matches 0
+diagonal cross sum 2810
