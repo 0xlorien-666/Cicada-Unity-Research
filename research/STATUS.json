@@ -5,7 +5,7 @@
     {
       "id": "ARCHIVE",
       "status": "active",
-      "next": "Reconcile nested original bytes with Git blob IDs; recover reviewed missing artifacts; no filename-only claims."
+      "next": "Recovery ZIP and all 123 members verified again; still reconcile with live Git blobs and mirror reviewed files."
     },
     {
       "id": "R17",
@@ -25,7 +25,7 @@
     {
       "id": "R24",
       "status": "exploratory",
-      "next": "Validate side-constraint recovery against known pairs with parity-aware controls."
+      "next": "Derive independent ordered side-channel; synthetic calibration I+P 12/25, I+P+W 25/25, no new target. See research/2026-12-14-restart-r24-position-checksum.md."
     },
     {
       "id": "R22",
