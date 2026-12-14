@@ -31,3 +31,6 @@ Read research/2026-12-14-community-totient-addressing.md. Arithmetic on physical
 
 ## Known-solution bridge
 Read research/KNOWN_SOLUTION_TRANSFER.md before testing operation selection. Fresh p56/p57 positive-control sanity checks passed; p56 fourth-F skip at zero-based index56 changes 29 decoded positions vs no skip. Use nine solved sections as controls, and treat proposed matrix words as unverified. See frontiers/ for audio/anchor checkpoints. Archive index now contains 468 historical entries plus five separately stored frontier notes; original binary bundles remain outside GitHub.
+
+## Latest tensor refresh
+Read research/2026-12-14-tensor-anchor-rectangle.md before revisiting R09 or R03. The 53 complementary coefficients only change additive row/column terms, so an independent rectangle invariant can test detail predictions without recovering the complement. The frozen LP1-detail model fails the anchor rectangle (24 observed vs 18 predicted mod29). Seek a new source-specified detail operation, not a retuned fit. Original Tensor Interface Frontier remains the exact dependency bundle. Archive count was at least 572 at the tensor refresh; the older 438-file index is a snapshot, not a current count.
