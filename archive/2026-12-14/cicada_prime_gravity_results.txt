@@ -1,0 +1,46 @@
+lengths [262, 266, 201] total 729 GP 36781 F 34
+page boundaries [0, 262, 528, 729]
+prime address multipliers: order modulo 729, gcd
+2 486 1
+3 None 3
+5 486 1
+7 243 1
+11 486 1
+13 243 1
+17 162 1
+19 81 1
+23 486 1
+29 486 1
+31 243 1
+37 81 1
+41 486 1
+43 243 1
+47 486 1
+53 54 1
+59 486 1
+61 243 1
+67 243 1
+71 162 1
+73 81 1
+79 243 1
+83 486 1
+89 162 1
+97 243 1
+101 486 1
+103 243 1
+107 54 1
+109 27 1
+1033 243 1
+3301 243 1
+base 3 multiplication distinct outputs 243 digit rotation distinct outputs 729
+potential family 237 best constructed square 3301 axes 02 flip False rot 0 channel 0 train 0.09040691355268668 held -0.04776674293655586 signed -0.04776674293655586
+all fixed correlations max 0.09089134799715601
+block 1 n 2500 train family p 0.9500199920031988 held signed p 0.7117153138744502 held mean -0.00987076105624217
+block 3 n 2500 train family p 0.9456217512994802 held signed p 0.7528988404638145 held mean 0.0022186451609142424
+block 9 n 2500 train family p 0.890843662534986 held signed p 0.7141143542582967 held mean -0.006228843814521311
+prime exponent linked permutations 342 selected (97, 1, -1) multipliers [481, 3] train 0.06084656084656084 378 held 0.0 54
+linked permutation controls 2500 train p 0.5405837664934027 held p 1.0 mean held 0.03501744728200182
+synthetic potential control index correlations 0.9690826411708577 0.9694270942006825
+full address cycle counts 1033 {1: 3, 3: 2, 9: 2, 27: 2, 81: 2, 243: 2}
+full address cycle counts 3301 {1: 3, 3: 2, 9: 2, 27: 2, 81: 2, 243: 2}
+discrete logarithm 3301 base1033 mod729 55 check 385 target 385 mod29 check 21 target 24
