@@ -51,3 +51,6 @@ Every new experiment must cite the nearest IDs and say what new evidence or meth
 
 ## Red cap restart
 [Red cap coordinate/control audit](research/2026-12-14-red-cap-coordinate-control.md): all 15 LP2 historical oversized-cap glyphs match pinned transcription offsets (not a pixel audit). Raw cap index as positional checksum W of next seven known plaintext runes fails both p56/p57 controls (0/2); no unsolved test or retuning. Next R17: recover original image masks for Algiz p8, independently register folds and test geometric intersections. No verified new plaintext.
+
+## Box 6 follow-up
+[Reflection/register audit](research/2026-12-14-klein-box6-reflection-register.md): p5 midpoint EA is last rune of line6, p22 six lines; 131/263 safe pair sole quartet hit, shuffled-length family tail .2048. p33 caps GP difference10 and index difference2 retrospectively explain existing 121-cell crop sizes, not a new successful transfer; prior direct models negative. Pinned p33 lower first word has three runes, conflicts with archived two-rune word claim. Verify artwork and source-defined operation before further testing.
