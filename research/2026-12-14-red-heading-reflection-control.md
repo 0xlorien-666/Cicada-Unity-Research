@@ -1,0 +1,17 @@
+# R17/R18/R24 — full red-heading removal and reflection control
+2026-12-14 UTC. No new verified plaintext. Source pinned krisyotam/cicada3301 ccb069b25cce2cf1aa590ce9bdc88a51715c6a0d, liber-primus/runes-text.txt blob 43bfeb6bf8dabaf25b0446cc519f8d91d205d8a7; red heading lengths and caps from archive/library/red_rune_grid_results.txt. Related research/2026-12-14-klein-box6-reflection-register.md. Original-resolution art not re-read. 
+## Cross-module dimension control
+Freeze Box6 rule: for physical page with exactly two oversized red caps, compute absolute GP difference dP and index difference dI; lower section from second cap to page end minus dI, compare with other rune-bearing pages of same constructed Klein quartet minus dP. Numeric-only p50 excluded. p33: caps GP89,79 and indices23,21, lower123−2=121; p22 131−10=121, p5 263−10=253. p3: caps GP73,43, indices20,13, lower98−7=91; other box4 pages52,24,31 lengths263,270,269 yield233,240,239 after subtracting30, no match. No retuning. Thus this uniform rule does not transfer to the other doubly capped LP2 page; not a known-solution validation. Pinned text also has no word delimiter at either candidate two-rune cut on p33 lower (or either seven-rune cut p3 lower), unlike prior archived claim. Exact pixel/markup reconciliation remains pending.
+## Full-heading segmentation
+p33 red headings lengths10 and8 (archive markup), GP difference10 equals first heading length, index difference2 equals heading length difference. Page50 eight columns. These are retrospective arithmetic correspondences, not independent evidence. Split p33 at printed three-dot separator (transcription &): upper91, lower123. Remove first10 and first8 respectively, preserving whole red headings. Upper body81=9², lower115, combined196=14². This differs from earlier arbitrary two-rune trim; square layouts are constructed, not printed grids. Other doubly capped pages: p3 217−16−3=198, LP1 internal plate12 169−10−12=147; neither full body is square. No claim of uniqueness across all possible pages/partitions. Repo keyword search returned no relevant results, not proof of novelty.
+## New descriptive reflection test
+Use upper body U row-major9×9, concatenated body U||L row-major14×14, no rotations/offsets/other alphabets selected. Test exact equal-rune counts in unordered nonfixed pairs (i<j) under left-right reflection, top-bottom reflection, both. Fixed points excluded. Conditional shuffle null: independently shuffle U and L preserving each multiset, use same shuffled U in both layouts. 20000 Fisher-Yates draws, LCG seed3301, state=(1664525*state+1013904223) mod2^32, j=floor(state/2^32*(i+1)). 
+| grid | left-right | top-bottom | both |
+|---|---:|---:|---:|
+|9×9 observed|0/36|0/36|0/40|
+|9×9 null mean|1.1857|1.19125|1.32835|
+|14×14 observed|1/98|4/98|3/98|
+|14×14 null mean|3.13665|3.39465|3.40085|
+Upper-tail max standardized count across six metrics (means and SD estimated from same null), +1 corrected family tail .9297535. No excess equality. This is a narrow negative result, not rejection of geometric selector/other transformations. Lower-tail pattern not predeclared and no claim of intentional anti-reflection. Prior broad tag-as-key and arbitrary crop tests not repeated.
+## Next
+Obtain high-resolution p33 and p3 source images plus original marked transcription, verify actual glyph/heading masks, register axes before choosing readout. No independently justified operator or key yet. Keep full-heading and 11×11 trim hypotheses separate. 
