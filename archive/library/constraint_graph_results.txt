@@ -1,0 +1,53 @@
+GRAPH U00 runes 729 edges 0 linked 0 components Counter() cycles 0 fixed [] zero anchors 0 impossible anchors 0 conditional singleton 0
+GRAPH U03A runes 119 edges 42 linked 84 components Counter({2: 42}) cycles 0 fixed [] zero anchors 0 impossible anchors 0 conditional singleton 0
+GRAPH U03B runes 693 edges 0 linked 0 components Counter() cycles 0 fixed [] zero anchors 0 impossible anchors 0 conditional singleton 0
+GRAPH U06 runes 333 edges 112 linked 224 components Counter({2: 112}) cycles 0 fixed [] zero anchors 1 impossible anchors 0 conditional singleton 1
+ANCHOR U06 (124, (6, 196), 20, 1, [((6, 183), ['P', 'AE']), ((6, 196), ['IA'])])
+GRAPH U08 runes 1729 edges 0 linked 0 components Counter() cycles 0 fixed [] zero anchors 0 impossible anchors 0 conditional singleton 0
+GRAPH U15 runes 1903 edges 651 linked 1302 components Counter({2: 651}) cycles 0 fixed [] zero anchors 5 impossible anchors 2 conditional singleton 5
+ANCHOR U15 (158, (15, 159), 14, 1, [((15, 159), ['P', 'AE']), ((16, 28), ['O'])])
+ANCHOR U15 (425, (16, 267), 13, 0, [((16, 239), []), ((16, 267), [])])
+ANCHOR U15 (958, (18, 260), 1, 1, [((18, 260), ['T']), ((19, 28), ['H'])])
+ANCHOR U15 (1229, (19, 271), 22, 0, [((19, 243), []), ((19, 271), [])])
+ANCHOR U15 (1771, (21, 273), 10, 1, [((21, 245), ['R']), ((21, 273), ['A'])])
+GRAPH U23 runes 1021 edges 0 linked 0 components Counter() cycles 0 fixed [] zero anchors 0 impossible anchors 0 conditional singleton 0
+GRAPH U27 runes 1433 edges 0 linked 0 components Counter() cycles 0 fixed [] zero anchors 0 impossible anchors 0 conditional singleton 0
+GRAPH U33A runes 91 edges 0 linked 0 components Counter() cycles 0 fixed [] zero anchors 0 impossible anchors 0 conditional singleton 0
+GRAPH U33B runes 1468 edges 504 linked 1008 components Counter({2: 504}) cycles 0 fixed [] zero anchors 5 impossible anchors 2 conditional singleton 5
+ANCHOR U33B (383, (34, 261), 11, 0, [((34, 261), []), ((35, 31), [])])
+ANCHOR U33B (654, (35, 271), 13, 1, [((35, 240), ['E']), ((35, 271), ['C', 'M'])])
+ANCHOR U33B (892, (36, 238), 15, 1, [((36, 211), ['Y']), ((36, 238), ['L'])])
+ANCHOR U33B (1120, (37, 228), 10, 1, [((37, 225), ['H']), ((37, 228), ['A'])])
+ANCHOR U33B (1348, (38, 228), 28, 0, [((38, 228), []), ((39, 21), [])])
+GRAPH U39 runes 121 edges 0 linked 0 components Counter() cycles 0 fixed [] zero anchors 0 impossible anchors 0 conditional singleton 0
+GRAPH U40 runes 3008 edges 0 linked 0 components Counter() cycles 0 fixed [] zero anchors 0 impossible anchors 0 conditional singleton 0
+MULTI U54 u [36, 86, 136, 186, 236, 286] coords [(54, 37), (54, 87), (54, 137), (54, 187), (55, 5), (55, 55)] d [23, 21, 7, 27, 26, 9] root residues [3, 5, 16, 19, 21, 23, 24, 25] candidates [(36, ['U', 'TH', 'W', 'H', 'S', 'B', 'NG', 'OE', 'Y']), (86, ['F', 'TH', 'O', 'R', 'I', 'X', 'E', 'D', 'A', 'IA']), (136, ['TH', 'C', 'H', 'J', 'EO', 'P', 'M', 'NG', 'A', 'AE']), (186, ['F', 'C', 'N', 'I', 'X', 'M', 'NG', 'D', 'Y', 'IA', 'EA']), (236, ['U', 'TH', 'O', 'N', 'J', 'X', 'B', 'E', 'Y']), (286, ['U', 'TH', 'O', 'N', 'J', 'X', 'B', 'E', 'Y'])]
+GRAPH U54 runes 308 edges 135 linked 266 components Counter({2: 130, 6: 1}) cycles 0 fixed [] zero anchors 1 impossible anchors 0 conditional singleton 2
+ANCHOR U54 (231, (54, 232), 20, 1, [((54, 192), ['J']), ((54, 232), ['IA'])])
+TOTAL 12956 potential fixed links 1444
+CHAIN offsets [ 0 15 18 26 13 13] residue roots [ 3  5 16 19 21 23 24 25] assignment count 21 per root [2 3 6 4 1 1 2 2]
+CHAIN NULL 100000 mean roots 9.31852 le8 0.37157 zero 0.0 one 0.0
+SOFT U15 (15, 159) (16, 28) 0.9 P 0.297 O 0.537
+SOFT U15 (15, 159) (16, 28) 0.6 P 0.298 O 0.371
+SOFT U15 (16, 239) (16, 267) 0.9 S 0.087 E 0.083
+SOFT U15 (16, 239) (16, 267) 0.6 S 0.061 C 0.18
+SOFT U15 (18, 260) (19, 28) 0.9 T 0.413 H 0.375
+SOFT U15 (18, 260) (19, 28) 0.6 T 0.416 H 0.263
+SOFT U15 (19, 243) (19, 271) 0.9 O 0.098 EA 0.07
+SOFT U15 (19, 243) (19, 271) 0.6 O 0.069 EA 0.229
+SOFT U15 (21, 245) (21, 273) 0.9 R 0.356 A 0.392
+SOFT U15 (21, 245) (21, 273) 0.6 R 0.254 A 0.401
+SOFT U33B (34, 261) (35, 31) 0.9 O 0.096 E 0.068
+SOFT U33B (34, 261) (35, 31) 0.6 R 0.229 J 0.053
+SOFT U33B (35, 240) (35, 271) 0.9 E 0.583 C 0.322
+SOFT U33B (35, 240) (35, 271) 0.6 E 0.392 C 0.314
+SOFT U33B (36, 211) (36, 238) 0.9 Y 0.356 L 0.392
+SOFT U33B (36, 211) (36, 238) 0.6 Y 0.254 L 0.401
+SOFT U33B (37, 225) (37, 228) 0.9 H 0.397 A 0.437
+SOFT U33B (37, 225) (37, 228) 0.6 H 0.273 A 0.431
+SOFT U33B (38, 228) (39, 21) 0.9 N 0.097 TH 0.066
+SOFT U33B (38, 228) (39, 21) 0.6 N 0.076 TH 0.055
+SOFT U54 (54, 192) (54, 232) 0.9 J 0.375 IA 0.413
+SOFT U54 (54, 192) (54, 232) 0.6 J 0.263 IA 0.416
+SOFT U06 (6, 183) (6, 196) 0.9 P 0.281 IA 0.588
+SOFT U06 (6, 183) (6, 196) 0.6 P 0.215 IA 0.543
