@@ -57,3 +57,6 @@ Every new experiment must cite the nearest IDs and say what new evidence or meth
 
 ## Full red-heading reflection control
 [Red heading removal and controls](research/2026-12-14-red-heading-reflection-control.md): p33 complete red headings 10+8 leave upper81=9² and full196=14²; constructed layouts. Fixed dual-difference same-box dimension rule fails other double-cap LP2 p3. Fixed equality reflections over 9²/14² negative (conditional family tail .92975). No new verified plaintext; original image/markup audit remains.
+
+## Red-rune operator butterfly
+[Reflection butterfly](research/2026-12-14-red-operator-butterfly.md): constructed p33 14² grid reversibly separates into four 7² channels modulo29, exact inverse verified. Fixed archived audio-square comparison 3/1/1/5 of49; conditional max-over-four tail .099895 (20000 shuffles); no convincing transfer. Glyph symmetry alone cannot identify a unique operator or sign. Require independent artwork mapping before further target tests.
