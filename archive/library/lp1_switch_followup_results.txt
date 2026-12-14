@@ -1,0 +1,30 @@
+CUNEIFORM MATCH page 37 section span 1051 1055 page offset 67 cipher FSINGD decoded EDIT indices [18, 23, 10, 16] sources [(0, 102, 106)]
+context candidate IAHWEAMEOJAEJMDTH | EDIT | JFDCAEINGTHRPINW
+phase counts Counter({0: 86, 1: 18})
+SWITCH 7 models 1260 selected F-count ['CIRCUMFERENCE', 'totient', 'combined'] test_gain 0.08456 selector_rotation_tail 0.184 word_hits [] raw 0 word_denominator 58
+SWITCH 8 models 1260 selected page-mod3 ['combined', 'Atbash+3', 'Atbash'] test_gain -0.13062 selector_rotation_tail 0.947 word_hits [] raw 0 word_denominator 109
+SWITCH 9 models 1260 selected address-mod3 ['DIVINITY', 'totient', 'CIRCUMFERENCE'] test_gain -0.00322 selector_rotation_tail 0.306 word_hits [] raw 0 word_denominator 159
+SWITCH 10 models 1260 selected mobius-address ['totient', 'I', 'DIVINITY'] test_gain 0.0048 selector_rotation_tail 0.75 word_hits [] raw 0 word_denominator 168
+SWITCH 11 models 1260 selected mobius-page-address ['I', 'Atbash+3', 'combined'] test_gain -0.01683 selector_rotation_tail 0.687 word_hits [] raw 0 word_denominator 91
+SWITCH 12 models 1260 selected address-mod3 ['I', 'Atbash+3', 'DIVINITY'] test_gain -0.02248 selector_rotation_tail 0.198 word_hits [] raw 0 word_denominator 132
+SWITCH 13 models 1260 selected mobius-address ['I', 'Atbash+3', 'totient'] test_gain -0.05268 selector_rotation_tail 0.794 word_hits [] raw 0 word_denominator 156
+SWITCH 14 models 1260 selected mobius-address ['combined', 'Atbash+3', 'Atbash'] test_gain 0.01224 selector_rotation_tail 0.392 word_hits [] raw 0 word_denominator 281
+SWITCH 15 models 1260 selected F-count ['CIRCUMFERENCE', 'combined', 'DIVINITY'] test_gain 0.12128 selector_rotation_tail 0.033 word_hits [] raw 0 word_denominator 23
+PLANTED EXACT True
+F-SWITCH TRANSFER: CIRCUMFERENCE, combined, DIVINITY
+TRANSFER 7 F 34 gain 0.03706 page-F-placement-tail 0.5135
+TRANSFER 8 F 26 gain 0.01385 page-F-placement-tail 0.0545
+TRANSFER 9 F 66 gain 0.05184 page-F-placement-tail 0.4055
+TRANSFER 10 F 72 gain -0.00997 page-F-placement-tail 0.676
+TRANSFER 11 F 37 gain 0.03922 page-F-placement-tail 0.0125
+TRANSFER 12 F 52 gain -0.02847 page-F-placement-tail 0.3145
+TRANSFER 13 F 40 gain 0.02709 page-F-placement-tail 0.546
+TRANSFER 14 F 125 gain -0.00894 page-F-placement-tail 0.813
+TRANSFER 15 F 6 gain 0.12128 page-F-placement-tail 0.126
+HOLLOW segment 1 42 op CIRCUMFERENCE gain 0.05173
+HOLLOW segment 43 66 op combined gain 0.31103
+HOLLOW segment 67 196 op DIVINITY gain 0.06241
+HOLLOW segment 197 248 op CIRCUMFERENCE gain 0.17065
+HOLLOW segment 249 258 op combined gain 0.21821
+HOLLOW segment 259 274 op DIVINITY gain 0.48245
+HOLLOW segment 275 308 op CIRCUMFERENCE gain 0.03551

@@ -1,0 +1,14 @@
+U33B zero-based boundaries [ 754  893  984 1082 1178 1307] lengths [139  91  98  96 129] tag indices [10  0  5 22 12]
+relative phases [35 14 25 43 59 28] active flags [False  True  True False  True False] starts only active 3
+80 circular shifts active count histogram [ 0  0  9 33 27 11] p_low 0.525 p_high 0.8875
+eligible mirror pairs 172 counts by passage [42 25 28 28 49] score 2.237458455233103
+fixed tag results
+exact rank count 7 bits selected -0.4778981229616568 contrast -0.104308435606845
+rank below tag count 71 bits selected 1.527159923411393 contrast 0.04446981419525977
+rank at/above tag count 101 bits selected 0.7102985318217097 contrast -0.04446981419525977
+same rank mod5 count 36 bits selected -0.2712658495812523 contrast -0.03566125300255093
+tag permutation count 120 valid [120 120 120 120] fixed p [0.15833333 0.91666667 0.91666667 0.5       ] family p 0.4
+same page inside/outside 156 265
+shared pages [(4, 42, 28)]
+inside vs outside mean bits/pair contrast -0.0009089227310756856 one-sided p 0.51982400879956 two-sided p 0.968701564921754
+All exploratory; tag rank convention and zone interpretation not established; page rotations and tag permutations test specific null models only.

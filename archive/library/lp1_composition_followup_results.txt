@@ -1,0 +1,26 @@
+keys [23, 10, 1, 10, 9, 10, 16, 26] [0, 10, 4, 0, 1, 19, 0, 18, 4, 18, 9, 0, 18]
+period 1 1 104
+period 1 -1 104
+period -1 1 104
+period -1 -1 104
+affine coefficient schedules 216
+positive 16 exact candidates 1 best rank 1 raw -4.011670885782275 decoded -2.700669652243612 best (False, False, 1, 0, 0, -1, 0)
+positive 17 exact candidates 1 best rank 1 raw -2.6356131788215746 decoded -2.6356131788215746 best (False, False, 1, 0, 0, 0, 0)
+section 7 len 729 models 864 winner (True, False, 1, -1, -1, 0, 28) train gain 0.1358 test gain 0.1011 p 0.08970099667774087 test absolute -3.7595
+section 8 len 1145 models 864 winner (True, False, -1, 1, 0, 1, 2) train gain 0.0832 test gain -0.0207 p 0.920265780730897 test absolute -3.884
+section 9 len 1729 models 864 winner (False, False, 1, -1, 1, 0, 28) train gain 0.1209 test gain 0.0727 p 0.07641196013289037 test absolute -3.7837
+section 10 len 1903 models 864 winner (False, False, -1, 0, 1, 0, 28) train gain 0.0785 test gain 0.0073 p 0.8903654485049833 test absolute -3.8443
+section 11 len 1021 models 864 winner (False, False, 1, 1, 0, 0, 28) train gain 0.0749 test gain -0.057 p 0.7242524916943521 test absolute -3.8481
+section 12 len 1433 models 864 winner (False, False, 1, -1, 1, 1, 28) train gain 0.0437 test gain -0.035 p 0.8604651162790697 test absolute -3.8475
+section 13 len 1680 models 864 winner (False, False, 1, -1, 1, 0, 28) train gain 0.0624 test gain 0.0677 p 0.029900332225913623 test absolute -3.7605
+section 14 len 3008 models 864 winner (True, True, 1, 1, 1, -1, 0) train gain 0.0529 test gain 0.0046 p 0.4019933554817276 test absolute -3.8221
+section 15 len 308 models 864 winner (True, False, 1, 1, -1, -1, 3) train gain 0.0419 test gain 0.0404 p 0.7541528239202658 test absolute -3.8644
+period equality 7 [(8, 31, 705), (13, 29, 690), (104, 15, 417)]
+period equality 8 [(8, 40, 1105), (13, 38, 1080), (104, 23, 625)]
+period equality 9 [(8, 58, 1673), (13, 45, 1638), (104, 28, 1001)]
+period equality 10 [(8, 62, 1839), (13, 53, 1799), (104, 41, 1071)]
+period equality 11 [(8, 35, 989), (13, 36, 969), (104, 18, 605)]
+period equality 12 [(8, 42, 1385), (13, 51, 1355), (104, 30, 809)]
+period equality 13 [(8, 52, 1624), (13, 56, 1589), (104, 28, 952)]
+period equality 14 [(8, 88, 2904), (13, 105, 2839), (104, 54, 1706)]
+period equality 15 [(8, 13, 292), (13, 8, 282), (104, 2, 128)]

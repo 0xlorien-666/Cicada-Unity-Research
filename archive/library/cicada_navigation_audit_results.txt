@@ -1,0 +1,25 @@
+target residues [np.int64(0), np.int64(1), np.int64(2), np.int64(3), np.int64(4), np.int64(5), np.int64(6), np.int64(7), np.int64(8), np.int64(9), np.int64(10), np.int64(11), np.int64(12), np.int64(13), np.int64(14), np.int64(15), np.int64(16), np.int64(17), np.int64(18), np.int64(19), np.int64(20), np.int64(21), np.int64(22), np.int64(23), np.int64(24), np.int64(25), np.int64(26), np.int64(27), np.int64(28)] distinct 29
+Wisdom 5 size 5 unique 13 test (14000, (9, ('value', 1, ('snake', False, 0, False), 12)), 39, 13, 40)
+Audio 7 size 7 unique 24 test (27440, (11, ('value', -1, ('spiral', False, 0, True), 46)), 72, 24, 40)
+Instruction 5 size 5 unique 13 test (14000, (10, ('value', 1, ('spiral', False, 0, False), 16)), 39, 13, 40)
+LP2 grid size 4 unique 16 test (8960, (11, ('prime at value minus 1', -1, ('raster', False, 0, True), 6)), 47, 16, 40)
+cicada_1033_17x17 size 17 unique 13 test (161840, (10, ('value', -1, ('snake', False, 1, False), 11)), 39, 13, 40)
+cicada_1033_33x33 size 33 unique 13 test (609840, (11, ('prime count', -1, ('diagonal', True, 1, False), 381)), 39, 13, 40)
+cicada_1033_9x9 size 9 unique 13 test (45360, (12, ('rank', -1, ('diagonal', False, 1, False), 76)), 39, 13, 40)
+cicada_3301_17x17 size 17 unique 13 test (161840, (11, ('prime count', 1, ('raster', True, 0, False), 131)), 39, 13, 40)
+cicada_3301_33x33 size 33 unique 13 test (609840, (11, ('prime count', 1, ('spiral', False, 0, False), 20)), 39, 13, 40)
+cicada_3301_9x9 size 9 unique 13 test (45360, (12, ('quotient', 1, ('snake', True, 1, False), 68)), 39, 13, 40)
+cicada_audio_13x13 size 13 unique 24 test (94640, (12, ('prime count', 1, ('spiral', True, 0, True), 57)), 72, 24, 40)
+cicada_audio_25x25 size 25 unique 24 test (350000, (12, ('totient', 1, ('spiral', False, 0, True), 210)), 72, 24, 40)
+cicada_audio_49x49 size 49 unique 24 test (1344560, (12, ('totient', -1, ('snake', False, 1, False), 743)), 72, 24, 40)
+positive control 84
+first 84 prime-index totient positive control; not evidence for grid
+verified cicada_1033_17x17.csv 3316
+verified cicada_1033_33x33.csv 6360
+verified cicada_1033_9x9.csv 1794
+verified cicada_3301_17x17.csv 11902
+verified cicada_3301_33x33.csv 23370
+verified cicada_3301_9x9.csv 6168
+verified cicada_audio_13x13.csv 2059
+verified cicada_audio_25x25.csv 4111
+verified cicada_audio_49x49.csv 8215

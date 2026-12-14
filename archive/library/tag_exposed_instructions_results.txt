@@ -1,0 +1,5 @@
+p22 first/last 10 ['ᛝᛗᛁᚷᛄᚷᚳᚩᚦᛖ', 'ᚾᛒᚦᚠᛇᛝᛠᚠᚾᛉ']
+p33 first/last 2 ['ᛝᚦ', 'ᛞᛒ']
+p33 both alternatives are whole two-rune words; first alternative red, last black. p22 both trims split a word.
+raw models 64 winning model (p22 trim,p33 trim,10 GP?,2 GP?,axis,sign) (0, 0, 1, 1, 0, -1) train/holdout/transfer [5, 1, 8] null means [6.3004 2.1617 4.6268] p [0.9940006  0.88721128 0.07449255]
+written differences models 64 winning model (p22 trim,p33 trim,10 GP?,2 GP?,axis,sign) (1, 1, 1, 1, 0, 1) train/holdout/transfer [8, 3, 4] null means [6.4646 1.5869 4.1851] p [0.13048695 0.2019798  0.60023998]

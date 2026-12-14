@@ -1,0 +1,12 @@
+tag [10  0  5 22 12]
+complete frames with both adjacent gaps 17 centres [  79  159  239  319  399  479  559  639  719  799  879  959 1039 1119
+ 1199 1279 1359] pairs 476
+candidate count 80
+baseline bits 1.8887462791834535 best full ('following', 'runes', 'gap24 cycle', 0, 1) 1.958814889374656
+train half 0 selected ('preceding', 'movement', 'gap24 cycle', 0, -1) training gain 3.707868018178806 heldout gain -9.351792694063072
+train half 1 selected ('preceding', 'runes', 'sum5', 0, -1) training gain 3.084493493176943 heldout gain -1.3456905349013186
+observed full and heldout [np.float64(1.958814889374656), np.float64(-9.351792694063072), np.float64(-1.3456905349013186)] conditional p [0.5027497250274973, 0.9754024597540246, 0.5493450654934506]
+frame strength best feature ('following', 'rune', 'tag', 'distinct') r -0.45698855873258554 family p 0.8700129987001299 features 32
+Caveats: phase/offset previously selected, small frame count, overlapping gap registers, conditional permutation null, iid uniform GP prior; no independent plaintext test.
+zero-key gap violations 77 / 406 paired 177 / 943
+zero-key relative enrichment contrast -0.0019563389037188517 one-sided p 0.5332466753324667

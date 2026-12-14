@@ -1,0 +1,25 @@
+bounds [ 754  893  984 1082 1178 1307] lengths [139  91  98  96 129] centres [10  0  5 22 12] phase residues [34 13 24 42 58 27]
+continuous counts [42, 25, 28, 28, 49] bits per pair [ 0.0373 -0.0066  0.0358 -0.0227  0.0095] mean 0.01068
+reset counts [28, 12, 19, 17, 28] bits per pair [-0.002   0.0052 -0.0123 -0.0376 -0.0536] mean -0.02006
+tag phase counts [38, 11, 18, 22, 40] bits per pair [-0.0328 -0.007  -0.0038  0.0003 -0.0276] mean -0.01418
+tag plus reset counts [37, 12, 18, 21, 39] bits per pair [ 0.0235  0.0052 -0.0018  0.0347 -0.0202] mean 0.00827
+tag minus reset counts [28, 12, 24, 28, 28] bits per pair [ 0.0274  0.0052  0.0134 -0.0603 -0.0135] mean -0.00556
+tag plus continuous counts [32, 25, 28, 28, 44] bits per pair [ 0.0132 -0.0066  0.015  -0.0146 -0.0096] mean -0.0005
+tag minus continuous counts [52, 25, 28, 16, 37] bits per pair [ 0.0031 -0.0066 -0.0198  0.0187 -0.0212] mean -0.00516
+cumulative plus counts [32, 15, 28, 22, 28] bits per pair [ 0.0132 -0.0248 -0.0181 -0.0026 -0.0152] mean -0.00952
+cumulative minus counts [52, 28, 28, 16, 28] bits per pair [ 0.0031  0.0359 -0.0075 -0.0541  0.0238] mean 0.00024
+LOPO alternative choices ['tag plus reset', 'tag plus reset', 'tag plus reset', 'cumulative minus', 'tag plus reset'] gain bits/pair -0.020169343826779762 null p 0.8238176182381762
+offset normal total bits 2.237 gain 0.0
+offset number total bits 0.861 gain -1.377
+offset 15+number total bits -3.224 gain -5.462
+offset 15-number total bits -0.783 gain -3.02
+offset tag total bits -2.288 gain -4.526
+offset 15+tag total bits -0.459 gain -2.697
+offset 15-tag total bits -1.145 gain -3.383
+offset alternating zero total bits 3.442 gain 1.204
+offset alternating sign total bits 3.42 gain 1.183
+LOPO offset choices ['alternating zero', 'alternating zero', 'alternating zero', 'alternating sign', 'alternating zero'] gain bits -0.14986334586898598 null p 0.5005499450054994
+marker crossing pairs same page 10 within numbered passages same page 146
+cross bits per pair shift 15 0.07387711405696494 shift 0 -0.04234503389392834
+within bits per pair shift 15 0.018271212138894505 shift 0 -0.01690534370828878
+Null rotates intact movements independently within each numbered passage, not a model of actual plaintext; candidate models selected on previously explored section. No independent confirmation.

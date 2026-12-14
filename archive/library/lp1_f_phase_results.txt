@@ -1,0 +1,10 @@
+section 11 phase rank full 5 word count distribution Counter({0: 75, 1: 29})
+page 23 fixed phase rank 24
+page 24 fixed phase rank 3
+page 25 fixed phase rank 21
+page 26 fixed phase rank 20
+EASY span 102 104 indices [28, 15, 26] cipher indices [1, 3, 6] F count [1, 1, 1] phase hits same span 1 phases exact EASY 1 page offset 102
+EASY all word matches first phase [(102, 'EASY')]
+section 15 phase rank full 1 word count distribution Counter({0: 104})
+page 54 fixed phase rank 1
+page 55 fixed phase rank 1

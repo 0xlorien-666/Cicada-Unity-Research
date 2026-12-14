@@ -1,0 +1,29 @@
+Fixed F cycle, keep F literal, no reset. 14 clocks and 104 common phases per clock. Prime and prime-totient differ only by phase; prime-zero-based too. Scores are natural-log trigram probabilities. Training on LP1 sections only.
+Hollow train page54/test page55. raw -3.9029408541551724 -4.053600457255106
+ordinary fixed gain 0.06812 0.28551 phase rank train/test 1 1 word hits []
+prime fixed gain -0.09327 0.15142 phase rank train/test 86 25 word hits []
+prime-totient fixed gain -0.07666 0.14286 phase rank train/test 72 31 word hits []
+prime-zero-based fixed gain -0.08065 0.06614 phase rank train/test 73 60 word hits []
+J2 fixed gain -0.00941 -0.00217 phase rank train/test 22 83 word hits []
+J3 fixed gain -0.06489 -0.01241 phase rank train/test 65 91 word hits []
+J4 fixed gain -0.03438 0.06025 phase rank train/test 30 33 word hits []
+octal-prime-digits fixed gain -0.06253 0.01454 phase rank train/test 64 89 word hits [(39, 'TOO')]
+octal-totient-digits fixed gain -0.03222 0.06689 phase rank train/test 42 63 word hits []
+binary-prime-digits fixed gain -0.07851 0.0986 phase rank train/test 47 36 word hits []
+prime-gap fixed gain -0.09934 0.13276 phase rank train/test 90 32 word hits []
+prime-totient-mod29 fixed gain -0.07887 0.01534 phase rank train/test 78 79 word hits []
+J2-mod29 fixed gain -0.12648 0.16327 phase rank train/test 97 14 word hits [(39, 'TWO')]
+J4-mod29 fixed gain -0.03836 0.07203 phase rank train/test 36 43 word hits []
+HOLLOW train-selected fixed clock ordinary test gain 0.2855145792248788 test rank among clocks 1
+HOLLOW train-selected clock+phase prime 18 test gain 0.045268250469316484 test phase rank 70
+Phase control refitting clock 1 /104 including observed
+TRANSFER 11 fixed chosen from Hollow ordinary gain 0.04945 ordinary gain 0.04945 fixed rank 5 words [(102, 'EASY')] local best on train ordinary test gain 0.05052
+TRANSFER 9 fixed chosen from Hollow ordinary gain 0.04718 ordinary gain 0.04718 fixed rank 42 words [] local best on train J4-mod29 test gain 0.04018
+TRANSFER 13 fixed chosen from Hollow ordinary gain 0.03179 ordinary gain 0.03179 fixed rank 20 words [] local best on train prime test gain 0.00342
+TRANSFER 12 fixed chosen from Hollow ordinary gain -0.02888 ordinary gain -0.02888 fixed rank 86 words [] local best on train octal-totient-digits test gain -0.0543
+TRANSFER 8 fixed chosen from Hollow ordinary gain 0.02508 ordinary gain 0.02508 fixed rank 6 words [] local best on train ordinary test gain -0.06193
+TRANSFER 7 fixed chosen from Hollow ordinary gain 0.03618 ordinary gain 0.03618 fixed rank 24 words [] local best on train prime test gain 0.02963
+TRANSFER 10 fixed chosen from Hollow ordinary gain -0.00603 ordinary gain -0.00603 fixed rank 78 words [(561, 'MAY')] local best on train binary-prime-digits test gain 0.03427
+TRANSFER 14 fixed chosen from Hollow ordinary gain -0.00352 ordinary gain -0.00352 fixed rank 75 words [] local best on train octal-prime-digits test gain -0.0165
+Planted J2 exact recovery with supplied marker positions True accidental ciphertext F 1
+Hollow F-free heldout gains ordinary and train-selected 0.30265835636716387 0.30265835636716387

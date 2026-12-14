@@ -1,0 +1,15 @@
+Numbered passage bounds, U33B zero based: [754, 893, 984, 1082, 1178, 1307] lengths [139, 91, 98, 96, 129]
+heading ['ᛞᛇ-ᛉᚳᚠᛁᚪᚹᚻᚷ.', 'ᛝᚦᛇ-ᛁᚠᚳᛟᛇ.']
+five-rune heading word centres: [10, 0, 5, 22, 12]
+Within numbered passages, nonzero disjoint mirror pairs: [41, 25, 28, 28, 49] total 171
+models 240 unique cumulative maps 650
+fixed sign/order (1, (0, 1, 2, 3, 4)) bits per passage [np.float64(-0.527), np.float64(0.388), np.float64(0.154), np.float64(-0.84), np.float64(-1.155)] total -1.981
+fixed sign/order (1, (4, 3, 2, 1, 0)) bits per passage [np.float64(1.704), np.float64(-0.463), np.float64(-0.469), np.float64(0.457), np.float64(1.039)] total 2.268
+fixed sign/order (-1, (0, 1, 2, 3, 4)) bits per passage [np.float64(-0.821), np.float64(-0.423), np.float64(0.662), np.float64(-1.031), np.float64(-0.934)] total -2.546
+fixed sign/order (-1, (4, 3, 2, 1, 0)) bits per passage [np.float64(0.754), np.float64(-0.858), np.float64(-2.043), np.float64(-0.101), np.float64(0.565)] total -1.682
+LOPO choices [(1, (1, (1, 0, 3, 4, 2)), np.float64(-1.441)), (2, (-1, (4, 0, 1, 3, 2)), np.float64(-0.394)), (3, (1, (4, 2, 0, 1, 3)), np.float64(-0.263)), (4, (-1, (3, 0, 1, 4, 2)), np.float64(0.28)), (5, (-1, (3, 0, 1, 4, 2)), np.float64(0.158))] total heldout bits -1.6607
+heldout conditional null p 0.5350929814037193
+fixed forward + inversion bits -1.9809175036849904 conditional p 0.6570685862827434
+Rank of printed order among 120 permutations, sign + / -: 96 100
+Noncommuting pairs 10 of 10
+Assumptions: five centres from last word of lower red heading, cumulative compositions, 50% mixture with additive mirror; conditional on observed pair differences and nonzero movements, iid solved-LP1 GP frequencies and uniform latent key. Data previously explored; no independent confirmation.

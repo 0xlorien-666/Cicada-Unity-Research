@@ -1,0 +1,20 @@
+CRT identities True noncommuting positions 88
+positive control exact candidates [(40, ('ST', 1, 'position-first', False))]
+section 7 blocks 7 selected ('S', -1, 'value-first', False) gain 0.02474 null_tail 0.8 absolute -4.0306 raw -4.0554
+section 8 blocks 11 selected ('TS^-1', 1, 'value-first', True) gain 0.01341 null_tail 0.336 absolute -3.9674 raw -3.9808
+section 9 blocks 16 selected ('identity', 1, 'position-first', False) gain 0.05777 null_tail 0.04 absolute -3.9375 raw -3.9953
+fixed phase ranks by block [1, 73, 4, 59, 83, 3, 17, 3, 25, 58, 26, 12, 5, 9, 8, 82] fixed mean gain 0.09514
+section 10 blocks 18 selected ('TS', -1, 'value-first', False) gain 0.01034 null_tail 0.566 absolute -3.9827 raw -3.993
+section 11 blocks 9 selected ('ST', -1, 'position-first', False) gain 0.00609 null_tail 0.435 absolute -3.9738 raw -3.9799
+section 12 blocks 13 selected ('S', -1, 'position-first', False) gain 0.0249 null_tail 0.032 absolute -3.9256 raw -3.9505
+section 13 blocks 16 selected ('ST', -1, 'position-first', False) gain -0.0256 null_tail 0.859 absolute -3.9958 raw -3.9702
+fixed phase ranks by block [53, 25, 28, 27, 81, 21, 10, 42, 11, 16, 2, 64, 23, 15, 2, 58] fixed mean gain 0.05463
+section 14 blocks 28 selected ('ST^-1', 1, 'position-first', True) gain 0.00835 null_tail 0.604 absolute -3.9883 raw -3.9966
+section 15 blocks 2 selected ('ST', 1, 'value-first', False) gain 0.00577 null_tail 0.169 absolute -3.9252 raw -3.931
+fixed phase ranks by block [34, 69] fixed mean gain -0.08902
+lexicon types 227
+word positive 16 words 16 hits raw 0 hits decoded 7
+word positive 17 words 15 hits raw 9 hits decoded 9
+word fixed 9 words 316 raw 0 fixed 0 phase mean 0.18269230769230768 phase maximum 2 tail 1.0
+word fixed 13 words 307 raw 0 fixed 1 phase mean 0.17307692307692307 phase maximum 1 tail 0.17307692307692307
+word fixed 15 words 53 raw 1 fixed 0 phase mean 0.028846153846153848 phase maximum 1 tail 1.0

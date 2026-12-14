@@ -1,0 +1,13 @@
+page lengths [(22, 131), (32, 121), (33, 214), (39, 240)]
+page divider 33 [91, 123]
+page divider 39 [119, 121]
+raw selected (0, 1, 5) horizontal+rot90 train/test [np.int64(11), np.int64(7)] p [0.10939 0.12869] null test mean 4.1715
+written differences selected (0, 0, 1) rot90 train/test [np.int64(8), np.int64(4)] p [0.88771 0.64494] null test mean 4.4378
+sum-key models 4096 winner [0, 0, 5, 2, 1, -1, 0] train/test violations [2] [10]
+sum-key rotation controls 1000 p train/test [0.97802 0.51548] mean train/test [ 1.535 10.496]
+square 22 GP total 5647 row1 349 col1 446 diagonal 657
+square 22 GP total 5707 row1 426 col1 451 diagonal 541
+square 33 GP total 5897 row1 548 col1 767 diagonal 796
+square 33 GP total 5963 row1 674 col1 421 diagonal 560
+square 39 GP total 5999 row1 653 col1 685 diagonal 639
+square 32 GP total 6045 row1 563 col1 569 diagonal 519

@@ -1,0 +1,19 @@
+section 15 n 308 cipher F 6 new F produced by mod29 13
+mod29 full gain 0.12392 first gain 0.06812 last gain 0.28551 hits []
+mod28 full gain 0.08383 first gain 0.07588 last gain 0.09864 hits []
+mod28 phase rank 2 48
+section 11 n 1021 cipher F 37 new F produced by mod29 28
+mod29 full gain 0.04945 first gain 0.05114 last gain 0.05052 hits [(102, 'EASY')]
+mod28 full gain -0.01965 first gain -0.0425 last gain 0.0009 hits []
+section 9 n 1729 cipher F 66 new F produced by mod29 55
+mod29 full gain 0.04718 first gain 0.07995 last gain 0.01606 hits []
+mod28 full gain 0.00389 first gain 0.05712 last gain -0.04669 hits []
+section 13 n 1680 cipher F 40 new F produced by mod29 40
+mod29 full gain 0.03179 first gain 0.08491 last gain -0.02301 hits []
+mod28 full gain 0.02987 first gain 0.04278 last gain 0.01673 hits []
+section 16 n 85 cipher F 5 new F produced by mod29 3
+mod29 full gain 0.26729 first gain 0.33884 last gain 0.14807 hits []
+mod28 full gain 0.20107 first gain 0.2549 last gain 0.08939 hits []
+section 17 n 95 cipher F 3 new F produced by mod29 3
+mod29 full gain -1.37741 first gain -1.15142 last gain -1.64761 hits []
+mod28 full gain -1.53292 first gain -1.13873 last gain -1.87469 hits []

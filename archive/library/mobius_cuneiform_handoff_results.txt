@@ -1,0 +1,15 @@
+U15 global 3603 U33B global 8051 distance 4448 mod80 48 inherited target phase 40 reported local mirror phase 79
+3-edge offsets [[0, 20, 6, 15], [0, 9, 24, 15], [0, 20, 24, 15], [0, 9, 24, 4]] 4-edge contradiction 18
+frequency model LP1
+U15 phase 8 quartets 322 pure log ratios [ 22.1809 -16.0248   5.8272] train weights uniform delay mirror tree [0.1039 0.6937 0.0049 0.1975] no tree weights [0.127  0.8112 0.0618] test N 157 test score 14.5808 p 0.0001999600079984003 tree incremental 0.6446 p 0.09778044391121776
+U33B phase 79 quartets 252 pure log ratios [-8.0576  9.8811 10.5438] train weights uniform delay mirror tree [0.3036 0.0007 0.1839 0.5118] no tree weights [0.3031 0.2094 0.4876] test N 126 test score 7.7381 p 0.0001999600079984003 tree incremental 2.2793 p 0.008598280343931213
+U33B inherited phase 40 quartets 252 pure log ratios [-13.3131 -16.5518 -24.6209] train weights uniform delay mirror tree [9.811e-01 1.700e-02 1.200e-03 7.000e-04] no tree weights [0.9802 0.0183 0.0016] test N 124 test score 0.0576 p 0.20795840831833634 tree incremental -0.0043 p 0.849630073985203
+U33B ranks reported [20, 1, 1] inherited [61, 27, 63] best phases [7, 79, 79]
+frequency model uniform
+U15 phase 8 quartets 322 pure log ratios [ 7.982  -2.6161  1.7155] train weights uniform delay mirror tree [0.0533 0.8441 0.0193 0.0834] no tree weights [0.0517 0.9128 0.0355] test N 157 test score 5.047 p 0.0001999600079984003 tree incremental 0.0165 p 0.3607278544291142
+U33B phase 79 quartets 252 pure log ratios [1.2251 2.29   1.7585] train weights uniform delay mirror tree [0.4254 0.2331 0.3257 0.0159] no tree weights [0.3997 0.2497 0.3506] test N 126 test score 1.5047 p 0.007798440311937612 tree incremental -0.0045 p 0.7156568686262748
+U33B inherited phase 40 quartets 252 pure log ratios [ -1.4668  -3.7145 -11.8904] train weights uniform delay mirror tree [0.8973 0.0687 0.034  0.    ] no tree weights [0.8956 0.0698 0.0346] test N 124 test score 0.1213 p 0.15756848630273945 tree incremental -0.0019 p 0.8474305138972206
+U33B ranks reported [15, 1, 6] inherited [56, 51, 79] best phases [23, 79, 71]
+U39 complete quartets 14 local positions range 23 78
+U39 transfer LP1 weights [5.920e-02 3.000e-04 4.505e-01 4.900e-01] score -0.21737203404225225 p 0.28954209158168365 tree incremental -0.33960092249519963 mirror score -0.943527703898741 delay score 1.7223890738474208
+U39 transfer uniform weights [0.0629 0.2489 0.3716 0.3166] score -0.18951795892863887 p 0.5566886622675465 tree incremental -0.05015482972617477 mirror score -0.5432673626838688 delay score 0.1853249069963837

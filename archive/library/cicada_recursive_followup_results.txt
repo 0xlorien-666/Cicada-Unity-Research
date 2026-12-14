@@ -1,0 +1,48 @@
+seed 1033 5 rows [751 695 562] cols [864 582 562] missing values [np.int64(18), np.int64(131), np.int64(151), np.int64(320)] unique full 13
+seed 1033 7 rows [808 635 923 682] cols [830 895 641 682] missing values [np.int64(15), np.int64(17), np.int64(23), np.int64(27), np.int64(72), np.int64(98), np.int64(181), np.int64(293)] unique full 24
+seed 3301 5 rows [2057 1950 2055] cols [1264 2743 2055] missing values [np.int64(278), np.int64(280), np.int64(966), np.int64(1071)] unique full 13
+Latin6 [[0 1 2 3 4 5]
+ [1 2 0 5 3 4]
+ [4 3 5 0 2 1]
+ [3 0 1 4 5 2]
+ [5 4 3 2 1 0]
+ [2 5 4 1 0 3]]
+13x13 2059 [2059] [2059] 2059 2059 True
+[[  7 375 236 190  27  17 181 181  17  27 190 236 375]
+ [351 223  14  47 293  98   7  17  27 181 375 190 236]
+ [456 232 121 114  72  23  15 236 190 375 181  27  17]
+ [ 16  65 270 331 270  65  16 190 181  17 236 375  27]
+ [ 15  23  72 114 121 232 456 375 236 190  27  17 181]
+ [  7  98 293  47  14 223 351  27 375 236  17 181 190]
+ [181  17  27 190 236 375   7 375 236 190  27  17 181]
+ [190 181  17 236 375  27 351 223  14  47 293  98   7]
+ [181  17  27 190 236 375 456 232 121 114  72  23  15]
+ [ 27 375 236  17 181 190  16  65 270 331 270  65  16]
+ [ 17  27 181 375 190 236  15  23  72 114 121 232 456]
+ [236 190 375 181  27  17   7  98 293  47  14 223 351]
+ [375 236 190  27  17 181 181  17  27 190 236 375   7]]
+kernels 35
+spiral address latin 0 anti 0 both 0
+printed latin 0 anti 0 both 0
+prime index latin 0 anti 0 both 0
+prime latin 0 anti 0 both 0
+prime minus one latin 0 anti 0 both 0
+audio fold latin 0 anti 0 both 0
+positive control latin 16 anti 16 both 16
+random any 4 0
+audio expansion 13 2059 unique 24
+audio expansion 25 4111 unique 24
+audio expansion 49 8215 unique 24
+all bit projections spiral address (16, (0, 0), (0, 0))
+all bit projections printed (8192, (1, 0), (1, 0))
+all bit projections prime index (1024, (1, 0), (1, 0))
+all bit projections prime (8192, (6, 1), (4, 1))
+all bit projections prime minus one (8192, (6, 1), (4, 1))
+all bit projections audio fold (512, (0, 0), (0, 0))
+all bit projections positive control (4, (3, 1), (3, 1))
+binary balanced patterns 16 channel triples 8
+actual masks 5627 3447 partition [[1 0 3 2]
+ [2 3 0 1]
+ [0 1 2 3]
+ [3 2 1 0]]
+full-bit prime-shuffle controls 1137 10000

@@ -1,0 +1,35 @@
+Reversible differences/integration verified; original F mask fixed.
+models 65 sections [7, 8, 9, 10, 11, 12, 13, 14, 15]
+reset/plain [ 0.03618  0.02508  0.04718 -0.00603  0.04945 -0.02888  0.03179 -0.00352
+  0.12392]
+plain 1 reset mean 0.03057 Hollow 0.12392 Hollow state (0, 0)
+plain 1 carry-clock mean 0.00211 Hollow -0.00477 Hollow state (64, 0)
+plain 1 carry-gear mean 0.01053 Hollow -0.07148 Hollow state (0, 2)
+plain 1 carry-both mean 0.00132 Hollow -0.00911 Hollow state (64, 2)
+plain 1 cipher-sum mean -0.00164 Hollow -0.03207 Hollow state (101, 2)
+plain 1 output-sum mean 0.0124 Hollow -0.02673 Hollow state (16, 2)
+plain 1 output-last mean 0.00978 Hollow 0.00489 Hollow state (28, 2)
+plain -1 carry-clock mean 0.02113 Hollow 0.12392 Hollow state (0, 0)
+plain -1 carry-gear mean 0.01701 Hollow 0.12392 Hollow state (0, 0)
+plain -1 carry-both mean 0.01943 Hollow 0.12392 Hollow state (0, 0)
+plain -1 cipher-sum mean 0.03595 Hollow 0.12392 Hollow state (0, 0)
+plain -1 output-sum mean 0.01798 Hollow 0.12392 Hollow state (0, 0)
+plain -1 output-last mean 0.02141 Hollow 0.12392 Hollow state (0, 0)
+order plain mean 0.03057 Hollow 0.12392
+order difference-before mean 0.01575 Hollow -0.02838
+order difference-after mean 0.00149 Hollow -0.04559
+order integrate-before mean -0.01122 Hollow -0.05989
+order integrate-after mean 0.00292 Hollow -0.03838
+train-selected (1, 'reset', 'plain') train 0.05770068225376512 test -0.003339389873776133 per-section [ 0.03618  0.02508  0.04718 -0.00603  0.04945 -0.02888  0.03179 -0.00352
+  0.12392]
+39 phase/gear controls with reselection: 19 median -0.0039032666614613465
+winner states {7: (0, 0), 8: (0, 0), 9: (0, 0), 10: (0, 0), 11: (0, 0), 12: (0, 0), 13: (0, 0), 14: (0, 0), 15: (0, 0)}
+words 7 []
+words 8 []
+words 9 []
+words 10 [(561, 'MAY')]
+words 11 [(102, 'EASY')]
+words 12 []
+words 13 []
+words 14 []
+words 15 []

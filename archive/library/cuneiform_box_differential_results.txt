@@ -1,0 +1,30 @@
+page starts [0, 214, 475, 746, 984, 1212, 1440, 1680] lengths [214, 261, 271, 238, 228, 228, 240]
+numbered marker positions [('<1>', 845), ('<2>', 984), ('<3>', 1075), ('<4>', 1173), ('<5>', 1269)] mod80 [45, 24, 35, 53, 69]
+list lengths including end paragraph before p38 final section [139, 91, 98, 96, 129]
+hinges p33, p39 global 91 1559 delta 1468
+edge lengths 34 [22, 19, 12, 12]
+edge lengths 35 [23, 22, 12, 12]
+edge lengths 36 [23, 21, 11, 11]
+edge lengths 37 [20, 19, 11, 11]
+edge lengths 38 [23, 20, 11, 11]
+edge lengths 39 [23, 17, 12, 12]
+faces models 1440 best (35, 37, 1, 2, False, 11) shift 15 matches 3 z 4.330501905466242 adjusted p 0.985
+tag models 576 best (33, 37, 1, 0, True, 20) shift 15 matches 5 z 5.282214092053227 adjusted p 0.1662
+fixed 33 bottom to34 top matches [[1, 0, 0], [0, 2, 0]] max p 0.6832
+mirror pairs 504 cross page 83 same page 421
+mirror score 83 -0.026582565639098457
+mirror score 421 0.010680095662286879
+cross,within control p [np.float64(0.9696030396960303), np.float64(0.0005999400059994001)]
+cross page pairs by seam [(33, 34, 0), (34, 35, 13), (35, 36, 12), (36, 37, 14), (37, 38, 26), (38, 39, 18)]
+per-page local phase best; continuous expected phase and score per pair
+33 58 10 28 -0.01742
+34 18 36 84 0.00796
+35 26 15 87 0.00291
+36 64 64 70 0.02613
+37 58 66 58 0.01106
+38 13 78 56 0.0113
+39 20 10 38 0.02525
+local reset training pages [34, 36, 38] phase 79 test pages [35, 37, 39] local score 0.8102803788348116 continuous score 1.8538780818148881
+local reset training pages [35, 37, 39] phase 59 test pages [34, 36, 38] local score -0.9874678247069233 continuous score 3.130176543932192
+within minus cross 0.037262661301385336 p 0.0013998600139986002
+red caps prior result 1440; first six page total 1440 p39 final body 121

@@ -1,0 +1,8 @@
+target residues [np.int64(0), np.int64(1), np.int64(2), np.int64(3), np.int64(4), np.int64(5), np.int64(6), np.int64(7), np.int64(8), np.int64(9), np.int64(10), np.int64(11), np.int64(12), np.int64(13), np.int64(14), np.int64(15), np.int64(16), np.int64(17), np.int64(18), np.int64(19), np.int64(20), np.int64(21), np.int64(22), np.int64(23), np.int64(24), np.int64(25), np.int64(26), np.int64(27), np.int64(28)] distinct 29
+5 aligned pairs 13 results (64000, (10, (False, 1, 'difference', 1, ('spiral', False, 0, False), 8)), (8, 1, (False, 0, 'xor', 1, ('spiral', True, 0, True), 6)), (13, 13, True, 3, 'product'), 0, 32)
+9 aligned pairs 13 results (207360, (12, (False, 0, 'product', -1, ('snake', True, 1, False), 4)), (9, 3, (False, 0, 'product', -1, ('snake', True, 1, False), 4)), (23, 40, False, 3, 'sum'), 0, 32)
+17 aligned pairs 13 results (739840, (13, (True, 0, 'product', 1, ('raster', True, 0, False), 38)), (8, 0, (False, 0, 'product', -1, ('snake', False, 0, False), 236)), (24, 49, False, 3, 'product'), 0, 32)
+33 aligned pairs 13 results (2787840, (13, (True, 0, 'xor', -1, ('diagonal', True, 1, False), 464)), (9, 2, (True, 1, 'sum', -1, ('spiral', False, 1, True), 927)), (28, 68, True, 2, 'product'), 0, 32)
+static address 9 max 81 exact paths []
+static address 13 max 84 exact paths [(84, ('raster', False, 0, False), 0)]
+static address 17 max 84 exact paths [(84, ('raster', False, 0, False), 0)]

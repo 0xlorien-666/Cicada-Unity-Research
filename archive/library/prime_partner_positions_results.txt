@@ -1,0 +1,34 @@
+page 24 words 64 global0 5719
+  37 191 149 151 global1 5868 5870 (83, 19, 89)
+  44 251 179 181 global1 5898 5900 (67, 83, 101)
+page 26 words 59 global0 6262
+  32 191 141 143 global1 6403 6405 (29, 59, 103)
+  35 239 154 160 global1 6416 6422 (37, 41, 3, 5, 73, 13, 67)
+page 29 words 71 global0 7030
+  10 191 32 34 global1 7062 7064 (73, 101, 17)
+  41 191 153 155 global1 7183 7185 (73, 29, 89)
+  52 503 196 202 global1 7226 7232 (107, 31, 83, 53, 97, 61, 71)
+page 31 words 64 global0 7570
+  12 191 50 52 global1 7620 7622 (73, 89, 29)
+page 33 words 53 global0 7960
+  38 383 140 148 global1 8100 8108 (67, 43, 37, 7, 19, 3, 109, 79, 19)
+  39 251 149 156 global1 8109 8116 (71, 13, 7, 59, 59, 2, 3, 37)
+page 40 words 55 global0 9640
+  16 239 69 71 global1 9709 9711 (71, 67, 101)
+  22 251 97 101 global1 9737 9741 (53, 7, 53, 59, 79)
+page 46 words 61 global0 11233
+  5 239 21 23 global1 11254 11256 (89, 71, 79)
+  12 239 44 46 global1 11277 11279 (107, 79, 53)
+adjacency direct+cross, cross only [1 1]
+preserve lengths False null means [0.09298 0.09298] p>=obs [0.09069819 0.09069819]
+preserve lengths True null means [0.13578 0.13578] p>=obs [0.13291734 0.13291734]
+anagrams 191 [(29, 31, 'ᛚᚾᛞ', 'ᛚᛞᚾ')]
+anagrams 239 []
+anagrams 251 []
+anagrams 383 []
+anagrams 479 []
+anagrams 503 []
+all 3-rune prime-sum cross-page anagrams 28 / 888
+lag121 equal prime sum 29 (191, 'ᛚᚫᚷ', 32, 34) (191, 'ᛚᚾᛞ', 153, 155)
+p29 lag121 3-rune candidate pairs 2
+lag121 all pages equal prime sums observed 1 pairs 16 null mean 0.08154 p>=obs 0.07885842283154337

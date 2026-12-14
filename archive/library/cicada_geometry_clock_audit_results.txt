@@ -1,0 +1,22 @@
+p56 SHA256 c7fbf793ff74c949c7e250d1ed4e9d420a48f4ceef604dc00b10f02971c6bb6e F indices [35, 47, 51, 56, 74]
+p56 clock assignment at physical positions, matches of 85 incl unchanged interrupt:
+written 85
+horizontal reflection 3
+vertical reflection 9
+half-turn 1
+alternating rows 47
+opposite alternating rows 41
+column by glyph index 5
+column by pixel x 5
+centre outward 4
+outside inward 2
+count every F 56
+skip every F 36
+reset clock each line 23
+all F subsets fixed published order [(np.int64(85), (0, 0, 0, 1, 0))]
+good lines 493 boxes 10678 unsolved boxes 10535
+tree train n 567 test n 769 candidates 232
+best train ('reverse', 'skip_all', 28) -0.27453 held -0.39452 held rank 146 best held ('page_alternate', 'count', 11) -0.28013
+dot pages same config [(7, 164, np.float64(-0.30708)), (23, 213, np.float64(-0.39716))]
+baseline uniform gain on known plaintext 0.66285
+Note: line-local resets not whole-page clocks; limited unigram model, not plaintext verification.

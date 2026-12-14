@@ -1,0 +1,19 @@
+Observed halves, columns even odd: [[40 14]
+ [35 13]] denominators [[544 516]
+ [512 501]] total [75 27] [1056 1017]
+Fisher descriptive SignificanceResult(statistic=np.float64(2.803261977573904), pvalue=np.float64(2.2164639308544903e-06))
+Rotation controls means [[26.14045 10.9089 ]
+ [27.07075 15.02165]]
+contrast 0.0444740547063556 rotation null 0.02489229462769286 p 0.00039998000099995
+per length [hits,opportunities] even/odd [(6, [[8, 122], [0, 130]]), (7, [[13, 194], [6, 234]]), (8, [[16, 249], [6, 228]]), (9, [[9, 156], [6, 152]]), (10, [[15, 130], [6, 125]]), (11, [[4, 84], [2, 84]]), (12, [[6, 70], [0, 56]]), (13, [[2, 24], [1, 8]]), (14, [[2, 27], [0, 0]])]
+per section [(0, [[4, 54], [3, 80]]), (1, [[4, 93], [1, 89]]), (2, [[15, 171], [3, 118]]), (3, [[13, 142], [4, 150]]), (4, [[4, 84], [3, 79]]), (5, [[8, 98], [1, 127]]), (6, [[9, 142], [4, 122]]), (7, [[15, 244], [8, 225]]), (8, [[3, 28], [0, 27]])]
+page33 lower heading ['ᛞᛇ-ᛉᚳᚠᛁᚪᚹᚻᚷ.', 'ᛝᚦᛇ-ᛁᚠᚳᛟᛇ.']
+tag first red word [('ᛝ', 21), ('ᚦ', 2), ('ᛇ', 12)]
+Cuneiform length 1680 [   0  214  475  746  984 1212 1440 1680]
+mirror pairs train/test 294 196 models baseline,L,!L,R,!R,XOR,!XOR
+scores train [ 3.03544406  1.96851952 -1.1028016   1.86524193 -0.99952401  0.65494171
+  0.21077621] test [ 3.2169376  -2.55623341  2.00057737  0.04027217 -0.59592821 -0.473016
+ -0.08264004] selected 0
+heldout improvement 0.0 null mean -1.2806581457317432 p 0.6474176291185441
+lag scan: lag even rate odd rate centered Z [(1, np.float64(0.00636), np.float64(0.00621), np.float64(-0.463)), (2, np.float64(0.03508), np.float64(0.03437), np.float64(-0.07)), (3, np.float64(0.03938), np.float64(0.03463), np.float64(-1.452)), (4, np.float64(0.04421), np.float64(0.03771), np.float64(1.126)), (5, np.float64(0.07102), np.float64(0.02655), np.float64(3.522)), (6, np.float64(0.0258), np.float64(0.02303), np.float64(-0.838)), (7, np.float64(0.03906), np.float64(0.04559), np.float64(-1.25)), (8, np.float64(0.01942), np.float64(0.03593), np.float64(-0.754)), (9, np.float64(0.01802), np.float64(0.03704), np.float64(-1.302)), (10, np.float64(0.01818), np.float64(0.0303), np.float64(-1.121))]
+lag 5 family upper tail 0.00199990000499975
