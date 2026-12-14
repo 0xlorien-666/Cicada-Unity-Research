@@ -72,3 +72,6 @@ Every new experiment must cite the nearest IDs and say what new evidence or meth
 
 ## Sigel cube axis control
 [Three-axis rotation control](research/2026-12-14-sigel-cube-axis-control.md): constructed 9³ cube, each quarter-turn 9 fixed +180 four-cycles; rotation group24. Fixed alternating sum zero counts6/5/10 of180; max-over-three shuffle tail .259837. No independently specified axis or new plaintext.
+
+## Crossbar and spiral instruction register
+[Spiral quarter-turn audit](research/2026-12-14-crossbar-spiral-instruction-register.md): all16 p15 entries reproduce Fibonacci-prime differences; clockwise rotation advances inner rank+1 mod4 and outer+3 mod12. Direct normalized crossbar quantization differs p0/p22 at9 and27 positions. No source-defined axis/translation or new plaintext; distinguish arithmetic differences from geometric displacement.
