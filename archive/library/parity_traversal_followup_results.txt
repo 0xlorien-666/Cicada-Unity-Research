@@ -1,0 +1,35 @@
+nonzero displacement counts [[504 502]
+ [477 488]]
+odd reversal held-out log-likelihood gain (train first, train second) [ 4.96301742 -4.17007735]
+direction null mean [0.0088561  0.00389126] upper p [0.20513974 0.74731263] combined p 0.4685765711714414
+adjacent lag5 echoes observed [[2 1]
+ [5 1]] opportunities [[340 300]
+ [319 308]] conditional expected [[1.35238095 0.66666667]
+ [4.6        0.4       ]]
+adjacent conditional p per parity [0.30773461 0.26518674]
+adjacency parity contrast 9.951734089665241e-05 p 0.6003699815009249
+echo location moment, positive=end, halves x parity [[ -8  -2]
+ [-10  23]] two-sided p [[0.66676666 0.9100545 ]
+ [0.55357232 0.01924904]]
+heldout sign agreement [ True False]
+direction by parity combined p 0.12784360781960902
+neighbor parity table (current, previous/next, neighbor, hits, opportunities)
+0 2 0 [ 39 545]
+0 2 1 [ 33 471]
+0 3 0 [ 30 484]
+0 3 1 [ 42 532]
+1 2 0 [ 13 506]
+1 2 1 [ 14 488]
+1 3 0 [ 11 499]
+1 3 1 [ 16 495]
+local x whole table, sum halves: whole parity, window parity, [miss,hit] [[[443  36]
+  [424  31]]
+
+ [[427  15]
+  [433  12]]]
+heldout LL models constant, whole, local, both [[-181.57544363 -177.24472038 -182.76489677 -178.99752795]
+ [-188.58489926 -184.83725797 -190.96590315 -187.78709649]]
+gain vs constant [[ 0.          4.33072325 -1.18945314  2.57791567]
+ [ 0.          3.74764129 -2.38100389  0.79780277]]
+whole vs local heldout advantage 11.648821568085452 rotation p 0.0050497475126243686
+both vs whole heldout advantage -4.702646096273895 rotation p 0.935953202339883
