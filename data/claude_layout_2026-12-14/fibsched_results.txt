@@ -1,0 +1,12 @@
+excluded (3 divides): ['p=3', 'prod..3', 'prod..5', 'prod..7', 'prod..13', 'prod..23', 'prod..43', 'prod..79', 'prod..149', 'prod..263', 'prod..463', 'prod..829', 'prod..1481', 'prod..2593', 'prod..4507', 'prod..7817']
+n rules 16 best p=43 31 of 729; mean 25.0 chance about 25.1
+control max: mean 36.1 p(max>=best) 0.944
+positive control, planted p=2 at 220 addresses: 205 vs real 23
+  p=43 31
+  p=829 31
+  p=7 29
+  p=79 28
+  p=5 27
+  p=463 26
+running schedule with 3 as digit rotation: [(2, 23), (3, 28), (5, 31), (7, 21), (13, 30), (23, 24), (43, 31), (79, 27), (149, 25), (263, 27), (463, 17), (829, 21), (1481, 24), (2593, 21), (4507, 28), (7817, 29)]
+max 31 vs control max mean above (16 rules)

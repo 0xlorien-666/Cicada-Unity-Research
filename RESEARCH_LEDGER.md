@@ -34,6 +34,7 @@ No verified new LP2 plaintext. Read MASTER_HANDOFF.md for detailed methods and a
 Every new experiment must cite the nearest IDs and say what new evidence or method makes it different. Add a new immutable research note with input version, parameters, search size, controls, heldout, output and interpretation. Update this ledger and START_HERE.md in the same session. Record even negative results; mark any missing artifacts. Repeated observations are constraints, not progress.
 
 ### Latest additions
+- R17/R12/R07: [chapter labels, cuneiform placement, p15 grid rule, two frozen key tests](research/2026-12-14-claude-layout-labels-grid.md). Cuneiform header correlates 1.0 only on images 51–56 (0.948 on 50): it labels U33B. Frame changes fall only on red-cap pages. p15 grid = |prime(F+1) − 3301| in spiral order. Grid-as-key (24 configs) and Fibonacci-prime gravity rule on p0–2 both at chance.
 - R21 and R13: [page map and sensitivity audit](research/2026-12-14-page-map-tag-sensitivity.md). R21 mapping blocker resolved; R13 remains exploratory. Added [page map](data/LP2_PAGE_MAP.csv) and [reproduction script](scripts/tag_sensitivity.py).
 - R17: external red numeral and section-marker research is relevant; see crosswalk. Do not re-run red-only key guesses or numeric tag-as-key/hash/XOR searches already covered.
 - [Verified historical archive](archive/VERIFIED_INDEX.md): 628 files at checkpoint; [recovery notes](archive/RECOVERY.md) identify remaining raw assets and ZIP dependencies.

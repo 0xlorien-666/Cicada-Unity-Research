@@ -60,3 +60,6 @@ Read [Cuneiform and sexagesimal register](research/CUNEIFORM_SEXAGESIMAL_REGISTE
 
 ## Soundform / resonance branch
 Read [Soundform and resonance register](research/SOUNDFORM_RESONANCE_REGISTER.md). Original resonance ZIP recovered; historical reflecting-grid DCT results negative after family correction. Uploaded angle atlas exhibits approximate 180° symmetry, generator unknown. Original image and ZIP still outside Git; wave script/results absent at checked archive paths. Keep audio codec, physical sound fields, rendered shapes and abstract eigenmodes distinct. R22/R17.
+
+## Chapter labels and p15 grid (Claude layout pass)
+Read [labels, cuneiform placement and p15 grid rule](research/2026-12-14-claude-layout-labels-grid.md) before frame, header or grid work. Both artwork-derived key tests there are negative; do not rerun them.
