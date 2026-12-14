@@ -1,0 +1,7 @@
+multipliers [144, 172, 235, 438, 562, 638, 653, 666, 809, 828, 989, 1303, 1394] cube count 48
+unit 13 direction counts [29, 37, 29, 38, 50, 40, 43, 36, 73, 35, 50, 44, 38] means [42.598, 42.627, 42.624, 42.662, 42.618, 42.734, 42.774, 42.768, 42.623, 42.633, 42.877, 42.75, 42.569] max standardized tails 5 B 20000
+809 unit/nonunit 73 16 means 42.6226 14.4323 tails 1 7462
+unit concentration contrast adjusted for total 0.7400127027762183 7.138869452916566 mean 0.4012492443731404 tail 295
+809 cube match histogram [(np.float64(0.0), 11), (np.float64(1.0), 14), (np.float64(2.0), 13), (np.float64(3.0), 7), (np.float64(4.0), 3)] nonempty 37 max 4.0 sum 73.0 expected nonempty 28.70355
+conditional multinomial approx nonempty 13800 max 19729 B 20000
+unit cycle count 432 nonunit nonfixed cycles 144
