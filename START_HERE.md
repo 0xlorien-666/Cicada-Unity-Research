@@ -4,7 +4,7 @@ Updated 2026-12-14 after archive migration and page-map audit. No verified new L
 ## Read in order
 1. This file (current position).
 2. AGENTS.md (research rules).
-3. RESEARCH_LEDGER.md (22 threads and reopening conditions).
+3. RESEARCH_LEDGER.md (23 threads and reopening conditions).
 4. MASTER_HANDOFF.md (complete earlier checkpoint with newest addendum).
 5. REPOSITORY_NETWORK.md and external_research/CROSSWALK.md (owned forks and overlapping external work).
 6. Research notes relevant to the next task, not every historical experiment.
@@ -21,7 +21,10 @@ Do NOT rerun the basic repeat deficit (R01), universal orientation D (R14), gene
 Write a dated research note using templates/EXPERIMENT.md. Update ledger rows (status, result, reopen criterion). Refresh this file to say exactly where to resume, including blockers. Keep original notes immutable. Verify files committed. Update network pins only after checking forks; no public fork or upstream writes without owner agreement.
 
 ## Missing items
-15 historical text/code files migrated; see archive/MANIFEST.md. Earlier ZIPs, dependency datasets, scans, and audio are not fully mirrored in Unity. MASTER_HANDOFF.md names original archive companions. Actual seven-rune constraint ledger remains missing. Third-party forks cannot be enumerated with current connector. Physical page mapping documented and 57 stream segments cross-compared exactly; independent glyph/line image coordinate verification remains open. No automatic background sync is configured.
+Historical text/code/data migration substantially expanded; see archive/VERIFIED_INDEX.md. Earlier ZIPs, dependency datasets, scans, and audio are not fully mirrored in Unity. MASTER_HANDOFF.md names original archive companions. Actual seven-rune constraint ledger remains missing. Third-party forks cannot be enumerated with current connector. Physical page mapping documented and 57 stream segments cross-compared exactly; independent glyph/line image coordinate verification remains open. No automatic background sync is configured.
 
 ## Archive recovery checkpoint (14 Dec 2026)
-[Archive index](archive/INDEX.md) records 314 confirmed historical research files. [Pending import catalogue](archive/PENDING_IMPORT.md) records the remaining candidates and transfer limitations. Read these before seeking old files in chat. Latest bulk import encountered connector failures; retry only missing paths and verify branch contents. Raw ZIP/audio/image and incomplete CSV transfers remain open; do not assume archived scripts are self-contained.
+[Verified archive index](archive/VERIFIED_INDEX.md): 438 historical research files at the verified checkpoint. [Recovery](archive/RECOVERY.md) records hash-pinned nested and top-level ZIP dependencies. [Pending import catalogue](archive/PENDING_IMPORT.md) is historical and may list files now imported: compare live paths before retrying. Search archive/library and archive/2026-12-14 before proposing an experiment. Raw ZIP/audio/image and some exact CSV transfers remain open. No automatic background sync or unattended agent configured.
+
+## New community lead R23
+Read research/2026-12-14-community-totient-addressing.md. Arithmetic on physical pages 16 and 22 reproduced; candidate fragments are not verified plaintext. Literal transfer to six directed opening-page pairs yielded no convincing output. If pursuing this, freeze the source-derived window, mask, page transition and selection rule before testing a new target. GP−1 sends 28/29 symbols to even addresses; use a parity-aware null. Review historical roots, totient, prime-position and address experiments first.
