@@ -1,0 +1,12 @@
+positive control raw56, decoded56, decoded57 -4.011670885782275 -2.700669652243612 -2.6356131788215746
+origin fold 0 23 eligible train test 3117 3119
+raw [-3.8379942412181256, -3.8020657640388227]
+origin fold 0 29 eligible train test 3117 3119
+raw [-3.8379942412181256, -3.8020657640388227]
+origin fold 1 23 eligible train test 3118 3118
+raw [-3.8475736950801207, -3.801560825994055]
+origin fold 1 29 eligible train test 3118 3118
+raw [-3.8475736950801207, -3.801560825994055]
+models 48 training winner (1, 23, 'minus sum') gains [0.05730581523680822, -0.019694802668428046] heldout refit p 0.5627186406796602
+best heldout (exploratory) (0, 23, 'minus opposite') 0.007308073285734018 family p 0.9145427286356822
+All positive controls exact. Null permutes paired boundary registers as whole rows, keeping source values and target stream fixed.

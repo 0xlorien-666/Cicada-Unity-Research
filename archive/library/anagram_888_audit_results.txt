@@ -1,0 +1,39 @@
+all 3-rune words 734 comparisons 888 hits 28 unique words 23
+p0:112 -> p48:7 sum 149 (np.int64(67), np.int64(3), np.int64(79))->(np.int64(79), np.int64(67), np.int64(3)) perms [(2, 0, 1)]
+p1:251 -> p38:107 sum 53 (np.int64(17), np.int64(31), np.int64(5))->(np.int64(17), np.int64(31), np.int64(5)) perms [(0, 1, 2)]
+p4:114 -> p45:210 sum 139 (np.int64(13), np.int64(109), np.int64(17))->(np.int64(17), np.int64(13), np.int64(109)) perms [(2, 0, 1)]
+p4:204 -> p56:79 sum 151 (np.int64(11), np.int64(79), np.int64(61))->(np.int64(79), np.int64(11), np.int64(61)) perms [(1, 0, 2)]
+p9:101 -> p44:248 sum 211 (np.int64(61), np.int64(71), np.int64(79))->(np.int64(61), np.int64(71), np.int64(79)) perms [(0, 1, 2)]
+p10:36 -> p46:64 sum 233 (np.int64(83), np.int64(43), np.int64(107))->(np.int64(43), np.int64(107), np.int64(83)) perms [(1, 2, 0)]
+p10:214 -> p31:122 sum 173 (np.int64(103), np.int64(47), np.int64(23))->(np.int64(47), np.int64(103), np.int64(23)) perms [(1, 0, 2)]
+p10:220 -> p33:31 sum 137 (np.int64(71), np.int64(47), np.int64(19))->(np.int64(19), np.int64(47), np.int64(71)) perms [(2, 1, 0)]
+p11:74 -> p47:102 sum 163 (np.int64(73), np.int64(59), np.int64(31))->(np.int64(73), np.int64(59), np.int64(31)) perms [(0, 1, 2)]
+p13:148 -> p16:104 sum 137 (np.int64(13), np.int64(107), np.int64(17))->(np.int64(107), np.int64(17), np.int64(13)) perms [(1, 2, 0)]
+p13:151 -> p16:208 sum 103 (np.int64(11), np.int64(3), np.int64(89))->(np.int64(89), np.int64(3), np.int64(11)) perms [(2, 1, 0)]
+p14:60 -> p21:186 sum 167 (np.int64(107), np.int64(13), np.int64(47))->(np.int64(107), np.int64(13), np.int64(47)) perms [(0, 1, 2)]
+p17:85 -> p43:200 sum 127 (np.int64(53), np.int64(67), np.int64(7))->(np.int64(53), np.int64(67), np.int64(7)) perms [(0, 1, 2)]
+p17:88 -> p26:251 sum 89 (np.int64(3), np.int64(79), np.int64(7))->(np.int64(7), np.int64(79), np.int64(3)) perms [(2, 1, 0)]
+p17:88 -> p37:60 sum 89 (np.int64(3), np.int64(79), np.int64(7))->(np.int64(3), np.int64(79), np.int64(7)) perms [(0, 1, 2)]
+p17:88 -> p46:152 sum 89 (np.int64(3), np.int64(79), np.int64(7))->(np.int64(7), np.int64(3), np.int64(79)) perms [(2, 0, 1)]
+p17:194 -> p20:197 sum 113 (np.int64(31), np.int64(11), np.int64(71))->(np.int64(31), np.int64(71), np.int64(11)) perms [(0, 2, 1)]
+p20:2 -> p54:79 sum 101 (np.int64(37), np.int64(3), np.int64(61))->(np.int64(61), np.int64(3), np.int64(37)) perms [(2, 1, 0)]
+p22:85 -> p23:146 sum 181 (np.int64(107), np.int64(67), np.int64(7))->(np.int64(107), np.int64(67), np.int64(7)) perms [(0, 1, 2)]
+p26:124 -> p31:213 sum 59 (np.int64(5), np.int64(17), np.int64(37))->(np.int64(37), np.int64(17), np.int64(5)) perms [(2, 1, 0)]
+p26:251 -> p37:60 sum 89 (np.int64(7), np.int64(79), np.int64(3))->(np.int64(3), np.int64(79), np.int64(7)) perms [(2, 1, 0)]
+p26:251 -> p46:152 sum 89 (np.int64(7), np.int64(79), np.int64(3))->(np.int64(7), np.int64(3), np.int64(79)) perms [(0, 2, 1)]
+p29:153 -> p31:50 sum 191 (np.int64(73), np.int64(29), np.int64(89))->(np.int64(73), np.int64(89), np.int64(29)) perms [(0, 2, 1)]
+p30:103 -> p44:105 sum 107 (np.int64(43), np.int64(53), np.int64(11))->(np.int64(53), np.int64(43), np.int64(11)) perms [(1, 0, 2)]
+p34:131 -> p51:75 sum 211 (np.int64(61), np.int64(97), np.int64(53))->(np.int64(97), np.int64(53), np.int64(61)) perms [(1, 2, 0)]
+p37:60 -> p46:152 sum 89 (np.int64(3), np.int64(79), np.int64(7))->(np.int64(7), np.int64(3), np.int64(79)) perms [(2, 0, 1)]
+p40:158 -> p43:186 sum 97 (np.int64(7), np.int64(83), np.int64(7))->(np.int64(7), np.int64(83), np.int64(7)) perms [(0, 1, 2), (2, 1, 0)]
+p49:38 -> p54:34 sum 199 (np.int64(97), np.int64(71), np.int64(31))->(np.int64(71), np.int64(31), np.int64(97)) perms [(1, 2, 0)]
+permutation counts (ambiguous counted separately) Counter({((0, 1, 2),): 7, ((2, 1, 0),): 6, ((2, 0, 1),): 4, ((1, 2, 0),): 4, ((1, 0, 2),): 3, ((0, 2, 1),): 3, ((0, 1, 2), (2, 1, 0)): 1})
+distance counts Counter({3: 4, 5: 2, 36: 2, 9: 2, 20: 2, 48: 1, 21: 1, 41: 1, 37: 1, 52: 1, 1: 1, 23: 1, 7: 1, 29: 1, 11: 1, 2: 1, 35: 1, 17: 1, 26: 1, 34: 1, 14: 1})
+unsolved 3-rune words 726 comparisons 870 hits 27 unique words 22
+cluster 3-rune words 76 comparisons 5 hits 1 unique words 1
+observed count (888, 28)
+pagewise shuffle mean [903.1174  23.2439] p hits >=obs 0.20467953204679531 ratio obs 0.03153153153153153 null ratio mean 0.02577594821181388 ratio p >=obs 0.142985701429857 null comparables range [ 722. 1099.]
+exact/reversal/swap23 observed [8 7 3] conditional means [np.float64(5.4848), np.float64(5.5287), np.float64(4.5196)] p upper [np.float64(0.14778522147785222), np.float64(0.2967703229677032), np.float64(0.8511148885111489)]
+unordered classes with >=4 occurrences [((np.int64(3), np.int64(7), np.int64(79)), [(17, 88), (26, 251), (37, 60), (46, 152)])]
+observed four-page additive rectangles 1
+four-page additive rectangle conditional null mean 0.0826 p>=obs 0.0826917308269173

@@ -1,0 +1,18 @@
+U54 records 5 width 24 pairs 120
+models (.6 LR,RL,.8 LR,RL,1 LR,RL) logLR [ -6.38   -2.805  -8.246  -3.528 -10.214  -4.298] z [-0.496 -0.485 -0.605 -0.401 -0.735 -0.33 ] family p 0.8611388611388612
+planted fidelity 1 fixed .8 LR top 1 of 10 fraction 0.35 mean gain over paired shuffle 0.554
+planted fidelity 0.9 fixed .8 LR top 1 of 10 fraction 0.23 mean gain over paired shuffle 0.428
+planted fidelity 0.8 fixed .8 LR top 1 of 10 fraction 0.21 mean gain over paired shuffle 0.309
+planted fidelity 0.6 fixed .8 LR top 1 of 10 fraction 0.14 mean gain over paired shuffle 0.206
+U06 records 4 width 28 pairs 112
+models (.6 LR,RL,.8 LR,RL,1 LR,RL) logLR [-2.662 -4.605 -3.206 -5.891 -3.732 -7.206] z [ 0.397 -0.377  0.387 -0.354  0.381 -0.299] family p 0.5904095904095904
+planted fidelity 1 fixed .8 LR top 1 of 10 fraction 0.29 mean gain over paired shuffle 0.426
+planted fidelity 0.9 fixed .8 LR top 1 of 10 fraction 0.28 mean gain over paired shuffle 0.409
+planted fidelity 0.8 fixed .8 LR top 1 of 10 fraction 0.21 mean gain over paired shuffle 0.334
+planted fidelity 0.6 fixed .8 LR top 1 of 10 fraction 0.15 mean gain over paired shuffle 0.196
+U33B records 18 width 28 pairs 504
+models (.6 LR,RL,.8 LR,RL,1 LR,RL) logLR [ -5.238  -9.876  -7.148 -13.264  -9.587 -17.198] z [-0.625 -0.671 -0.512 -0.511 -0.4   -0.38 ] family p 0.9040959040959041
+planted fidelity 1 fixed .8 LR top 1 of 10 fraction 0.64 mean gain over paired shuffle 1.966
+planted fidelity 0.9 fixed .8 LR top 1 of 10 fraction 0.57 mean gain over paired shuffle 1.723
+planted fidelity 0.8 fixed .8 LR top 1 of 10 fraction 0.36 mean gain over paired shuffle 1.197
+planted fidelity 0.6 fixed .8 LR top 1 of 10 fraction 0.28 mean gain over paired shuffle 0.638

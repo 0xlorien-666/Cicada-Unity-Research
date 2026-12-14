@@ -1,0 +1,24 @@
+ring size, geometric sum H, written H, written A reflected, difference H-A, sum H+A, GP H mod29
+1 68 0 21 13 8 5 4
+2 60 0 0 4 25 4 27
+3 52 0 18 5 13 23 23
+4 44 0 13 27 15 11 16
+5 36 0 21 16 5 8 20
+6 28 0 19 2 17 21 1
+7 20 0 0 3 26 3 9
+six complete rings: closure H, equality H A, negative H A [2 0 0]
+geometric ring edges total matches, matches with neither endpoint anchor, eligible [ 13  10 265]
+closure controls mean [0.259   0.20195 0.2115 ] p [0.02549873 1.         1.        ] family p 0.05949702514874256
+edge controls mean [ 10.88615  10.4971  287.18565] p total 0.28668566571671417 p nonanchor rate 0.4361781910904455
+flanks 17 37 reversed False raw 2 24 gradient 2 22
+flanks 17 26 reversed True raw 0 24 gradient 0 22
+flanks 37 26 reversed True raw 0 24 gradient 2 22
+H-only outer net excluding only unknown first predecessor 2
+p55 start difference 24 ring 4
+shape (7, 44) complete ring written nets H [1, 15] A original [28, 21]
+shape (14, 22) complete ring written nets H [0, 18, 13, 21, 19, 0] A original [4, 5, 27, 16, 2, 3]
+shape (22, 14) complete ring written nets H [8, 3, 3, 19, 15, 20] A original [2, 16, 8, 26, 7, 13]
+shape (44, 7) complete ring written nets H [10, 14] A original [16, 13]
+exhaustive shifts 17632 closure count >=2 432 proportion 0.024500907441016333 family >=2 0.05790607985480944
+80 register lag28 shift24 scores (8 paths) [2 4 1 1 2 0 4 0] best 4 out of 52
+80 register conditional controls max mean 3.2312 p 0.3694815259237038

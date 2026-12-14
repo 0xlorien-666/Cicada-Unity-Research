@@ -1,0 +1,21 @@
+Arithmetic: N, phi, lambda, multiplicative orders of 1033,3301,503,509,383,479
+29 28 28 [28, 7, 28, 7, 14, 28]
+60 16 4 [4, 1, 4, 2, 4, 2]
+121 110 110 [22, 11, 110, 55, 55, 110]
+308 120 30 [6, 3, 10, 30, 30, 30]
+729 486 486 [243, 243, 162, 486, 486, 486]
+1145 912 228 [228, 6, 228, 114, 228, 76]
+1729 1296 36 [12, 18, 18, 36, 36, 36]
+299 264 132 [132, 22, 66, 132, 132, 132]
+8671 7392 924 [924, 154, 924, 924, 924, 924]
+multipliers [109, 221, 197, 195, 201, 75, 171]
+cross models 42 best full (0, 221, 'map then reflection') 19 best train (0, 109, 'direct') 15 1
+197 cases [((0, 197, 'direct'), 16, 14, 2), ((0, 197, 'reflection then map'), 14, 9, 5), ((0, 197, 'map then reflection'), 10, 8, 2), ((1, 197, 'direct'), 12, 8, 4), ((1, 197, 'reflection then map'), 16, 13, 3), ((1, 197, 'map then reflection'), 8, 6, 2)]
+cross family p 0.37658117094145294 holdout p 0.9345532723363832 holdout mean 2.64515
+reflection matches 23 units count [120 120] unit matches [10  9]
+unit match expected [9.0349 9.2895] family two-sided p 0.9180540972951352
+p32 row, col, diag sum 563 569 519
+p32 paired prime complement families [(3, 107), (7, 103), (13, 97), (31, 79), (37, 73), (43, 67)]
+p32 pair counts [0 1] mean [0.4545 1.5334] upper tails [1.         0.79181041]
+p32 prime complements positions []
+p32 first row/col complement pairs 0

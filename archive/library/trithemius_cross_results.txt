@@ -1,0 +1,45 @@
+cross shape (13, 51) remaining 663 first-axis zero plane non-cross 616
+CRT basis 6670 6786 3887
+cross origins [0, 6670, 4669, 2668, 667, 7337, 5336, 3335, 1334, 8004, 6003, 4002, 2001]
+(0, 'index', 'same u slice') 280 254.71 1.585
+(0, 'index', 'same v slice') 253 254.85 -0.12
+(0, 'index', 'same w slice') 241 254.98 -0.91
+(0, 'index', 'all planes') 269 254.5 0.914
+(0, 'GP', 'same u slice') 269 257.77 0.698
+(0, 'GP', 'same v slice') 276 258.04 1.136
+(0, 'GP', 'same w slice') 255 257.71 -0.169
+(0, 'GP', 'all planes') 273 254.55 1.165
+(0, 'forward diff', 'same u slice') 241 254.9 -0.905
+(0, 'forward diff', 'same v slice') 228 255.54 -1.763
+(0, 'forward diff', 'same w slice') 266 254.49 0.753
+(0, 'forward diff', 'all planes') 272 254.62 1.107
+(0, 'index', 'cross equal') 9 11.29 -0.685
+(0, 'index', 'cross +12') 12 11.22 0.236
+(0, 'index', 'cross +24') 16 11.21 1.426
+(0, 'index', 'cross negation') 7 11.26 -1.278
+(0, 'forward diff', 'cross equal') 14 11.48 0.751
+(0, 'forward diff', 'cross +12') 13 11.3 0.516
+(0, 'forward diff', 'cross +24') 13 11.18 0.559
+(0, 'forward diff', 'cross negation') 17 11.41 1.718
+(1, 'index', 'same u slice') 262 253.89 0.522
+(1, 'index', 'same v slice') 271 255.28 1.015
+(1, 'index', 'same w slice') 270 254.2 1.007
+(1, 'index', 'all planes') 270 254.7 0.993
+(1, 'GP', 'same u slice') 278 257.86 1.252
+(1, 'GP', 'same v slice') 267 257.92 0.579
+(1, 'GP', 'same w slice') 266 258.11 0.487
+(1, 'GP', 'all planes') 271 254.97 1.018
+(1, 'forward diff', 'same u slice') 230 254.35 -1.588
+(1, 'forward diff', 'same v slice') 275 254.33 1.305
+(1, 'forward diff', 'same w slice') 266 255.28 0.682
+(1, 'forward diff', 'all planes') 256 254.59 0.089
+(1, 'index', 'cross equal') 9 11.29 -0.688
+(1, 'index', 'cross +12') 11 11.18 -0.055
+(1, 'index', 'cross +24') 11 11.21 -0.065
+(1, 'index', 'cross negation') 17 11.15 1.795
+(1, 'forward diff', 'cross equal') 9 11.38 -0.71
+(1, 'forward diff', 'cross +12') 11 11.27 -0.083
+(1, 'forward diff', 'cross +24') 10 11.2 -0.37
+(1, 'forward diff', 'cross negation') 14 11.46 0.758
+strongest absolute standardized departure (1, 'index', 'cross negation') 17 11.153333333333334 1.7954657099219562 uncorrected 0.08997000999666778 family 0.9443518827057648
+All tests use pagewise circular rotations of span slices; no independent confirmation implied.

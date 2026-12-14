@@ -1,0 +1,7 @@
+base60 [1, 42, 17, 39, 39, 43] sum 181
+0-based selected rune indices [13, 8, 2, 12, 12, 23] GP [43, 23, 5, 41, 41, 89]
+1-based selected rune indices [16, 5, 27, 0, 0, 8] GP [59, 13, 107, 2, 2, 23]
+timestamp phase 43 selected model (sign, kind) (np.int64(1), np.int64(2)) train -3.7443966464380103 holdout -3.7649290136369804
+fixed model phase ranks train/test 5 16 of 60
+raw train/test -3.7118407960959274 -3.904856448165611
+phase controls >= timestamp heldout 21 of 60

@@ -1,0 +1,26 @@
+runes 12956 words 2928 within opportunities 2073 hits 102
+crossing vs within [N,hits] [[10608, 361], [2073, 102]]
+F inside five-lag window [N,hits] [[10962, 409], [1719, 54]]
+paired nonF skip vs physical table rows physical 0/1, cols skip 0/1 [[147, 7], [9, 0]]
+exact paired p 0.803619384765625
+train half 0 baseline test loss 190.94161173575628 n 1013
+book test bits -1.698 even phase rates [(5, 105), (10, 95), (5, 103), (8, 104), (7, 105)]
+page test bits -0.2295 even phase rates [(12, 108), (6, 102), (5, 97), (5, 99), (7, 106)]
+word test bits 0.0395 even phase rates [(13, 206), (10, 144), (6, 90), (4, 45), (2, 27)]
+F_reset test bits -4.7873 even phase rates [(6, 101), (11, 104), (5, 97), (4, 111), (9, 99)]
+F_skip test bits 0.8027 even phase rates [(8, 95), (4, 94), (8, 110), (6, 107), (9, 106)]
+train half 1 baseline test loss 212.5404230624393 n 1060
+book test bits -1.4194 even phase rates [(7, 112), (8, 117), (10, 99), (8, 102), (7, 114)]
+page test bits -0.2765 even phase rates [(9, 114), (10, 99), (4, 113), (8, 109), (9, 109)]
+word test bits -0.2038 even phase rates [(18, 221), (12, 147), (5, 94), (4, 53), (1, 29)]
+F_reset test bits -6.1377 even phase rates [(11, 122), (7, 99), (5, 104), (9, 112), (8, 107)]
+F_skip test bits 0.4434 even phase rates [(7, 102), (7, 115), (10, 117), (7, 102), (9, 108)]
+combined bits, page bootstrap interval (descriptive)
+book [np.float64(-1.6979673329591307), np.float64(-1.4193716893542765)] -3.1173390223134074 [-8.46620723  2.03134613]
+page [np.float64(-0.22948441421020704), np.float64(-0.2764855252188859)] -0.505969939429093 [-6.58888041  5.71556709]
+word [np.float64(0.03950820976683056), np.float64(-0.2038351486689336)] -0.16432693890210304 [-5.26149423  4.73961927]
+F_reset [np.float64(-4.787284907366775), np.float64(-6.137733278995775)] -10.92501818636255 [-18.48291396  -3.63935744]
+F_skip [np.float64(0.8027401495365711), np.float64(0.4433833065821059)] 1.246123456118677 [-2.43140814  4.90647036]
+echo continuation parity 0 [[571, 38], [43, 7]] fisher descriptive SignificanceResult(statistic=np.float64(2.4461444308445532), pvalue=np.float64(0.07052322453475317))
+echo continuation parity 1 [[572, 20], [14, 2]] fisher descriptive SignificanceResult(statistic=np.float64(4.085714285714285), pvalue=np.float64(0.11039882618727145))
+conditional continuation words 9 observed 9 null mean 7.2229 p 0.1615838416158384 min accepted 230 word details [(9, 8, 0, 2, 1, np.float64(0.697)), (9, 10, 0, 2, 1, np.float64(0.382)), (22, 12, 0, 2, 0, np.float64(0.315)), (26, 8, 1, 2, 1, np.float64(0.664)), (27, 10, 0, 2, 1, np.float64(0.439)), (36, 10, 0, 3, 1, np.float64(1.355)), (39, 10, 1, 2, 1, np.float64(0.382)), (51, 8, 0, 3, 2, np.float64(2.0)), (55, 7, 0, 2, 1, np.float64(1.0))]

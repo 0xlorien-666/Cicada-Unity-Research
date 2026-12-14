@@ -1,0 +1,23 @@
+U06 pairs within/cross 90 21 scores zero-cross, contrast, fixed-within, contrast [ 0.23585 -1.08567  1.03896  2.98186] p [0.25404 0.96765 0.0625  0.0093 ]
+ seam 6 pairs 21 zero 0.2359 ordinary 1.3215
+U54 pairs within/cross 122 5 scores zero-cross, contrast, fixed-within, contrast [0.05391 0.30603 5.86871 5.38265] p [3.6903e-01 1.6029e-01 2.0000e-04 3.5000e-04]
+ seam 54 pairs 5 zero 0.0539 ordinary -0.2521
+U40 pairs within/cross 1320 157 scores zero-cross, contrast, fixed-within, contrast [-1.06873 -2.15008 -2.62896  9.03201] p [0.56287 0.9079  0.10229 0.02425]
+ seam 40 pairs 5 zero -0.2983 ordinary -0.1284
+ seam 41 pairs 19 zero 0.2918 ordinary 0.3559
+ seam 42 pairs 10 zero 0.1019 ordinary 0.2637
+ seam 43 pairs 15 zero -0.2418 ordinary 0.8219
+ seam 44 pairs 13 zero -0.4359 ordinary -0.2429
+ seam 45 pairs 8 zero -0.1729 ordinary -0.5506
+ seam 46 pairs 23 zero 0.2581 ordinary -0.2164
+ seam 47 pairs 2 zero -0.2984 ordinary -0.1807
+ seam 48 pairs 23 zero -0.1749 ordinary -0.283
+ seam 49 pairs 12 zero -0.603 ordinary 0.1009
+ seam 51 pairs 20 zero 0.1821 ordinary 0.8683
+ seam 52 pairs 7 zero 0.3224 ordinary 0.2725
+U33B pairs within/cross 421 83 scores zero-cross, contrast, fixed-within, contrast [1.83164 4.03799 4.49632 8.6241 ] p [0.01055 0.0083  0.00105 0.01   ]
+ seam 34 pairs 13 zero 0.1487 ordinary -0.3499
+ seam 35 pairs 12 zero 0.6242 ordinary -0.5769
+ seam 36 pairs 14 zero 0.0756 ordinary -0.3918
+ seam 37 pairs 26 zero 0.9227 ordinary -0.2981
+ seam 38 pairs 18 zero 0.0604 ordinary -0.5896
