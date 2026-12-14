@@ -36,3 +36,5 @@ Every new experiment must cite the nearest IDs and say what new evidence or meth
 - R17: external red numeral and section-marker research is relevant; see crosswalk. Do not re-run red-only key guesses or numeric tag-as-key/hash/XOR searches already covered.
 - [Verified historical archive](archive/VERIFIED_INDEX.md): 438 files at checkpoint; [recovery notes](archive/RECOVERY.md) identify remaining raw assets and ZIP dependencies.
 - R23: [Community totient-addressing audit](research/2026-12-14-community-totient-addressing.md). Do not present reproduced fragments as decrypted plaintext.
+
+- R17/R18 bridge: [known-solution transfer](research/KNOWN_SOLUTION_TRANSFER.md). Use nine known sections as operation/clock controls. Fresh p56/p57 title checks passed, p56 inverse 85/85 (algebraic sanity), wrong clock differs in 29 positions. No predictive unsolved transfer yet. Proposed matrix words not verified.
