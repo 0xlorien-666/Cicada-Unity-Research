@@ -22,3 +22,6 @@ Write a dated research note using templates/EXPERIMENT.md. Update ledger rows (s
 
 ## Missing items
 15 historical text/code files migrated; see archive/MANIFEST.md. Earlier ZIPs, dependency datasets, scans, and audio are not fully mirrored in Unity. MASTER_HANDOFF.md names original archive companions. Actual seven-rune constraint ledger remains missing. Third-party forks cannot be enumerated with current connector. Physical page mapping documented and 57 stream segments cross-compared exactly; independent glyph/line image coordinate verification remains open. No automatic background sync is configured.
+
+## Archive recovery checkpoint (14 Dec 2026)
+[Archive index](archive/INDEX.md) records 314 confirmed historical research files. [Pending import catalogue](archive/PENDING_IMPORT.md) records the remaining candidates and transfer limitations. Read these before seeking old files in chat. Latest bulk import encountered connector failures; retry only missing paths and verify branch contents. Raw ZIP/audio/image and incomplete CSV transfers remain open; do not assume archived scripts are self-contained.
