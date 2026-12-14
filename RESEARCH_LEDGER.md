@@ -75,3 +75,6 @@ Every new experiment must cite the nearest IDs and say what new evidence or meth
 
 ## Crossbar and spiral instruction register
 [Spiral quarter-turn audit](research/2026-12-14-crossbar-spiral-instruction-register.md): all16 p15 entries reproduce Fibonacci-prime differences; clockwise rotation advances inner rank+1 mod4 and outer+3 mod12. Direct normalized crossbar quantization differs p0/p22 at9 and27 positions. No source-defined axis/translation or new plaintext; distinguish arithmetic differences from geometric displacement.
+
+## Spiral ring interface
+[Page33 spiral / p50 control](research/2026-12-14-spiral-ring-page50-control.md): seven spiral rings, 49 cyclic four-orbits; signed transform exact inverse, 1/49 zero alternating contrasts (conditional tail .8239). Outer52 vs p50 13×8 dimensional link tested fixed coefficients, halves3/52 and1/52, max-of-two tail .4616. No transfer established. Source split lies inside ring5, not boundary. No new plaintext.
