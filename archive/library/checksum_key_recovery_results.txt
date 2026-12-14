@@ -1,0 +1,22 @@
+AFFINE 0 initial 812
+line 1 length 21 sum 912 survivors 1
+recovered [[28, 28]] exact True
+AFFINE 3 initial 812
+line 1 length 18 sum 1048 survivors 2
+line 2 length 19 sum 1045 survivors 1
+recovered [[28, 2]] exact True
+WELCOME 515 period 8 initial keys 500246412961 half keys 707281
+line 1 length 17 sum 781 survivors 1354115098
+line 2 length 15 sum 511 survivors 2147481
+line 3 length 17 sum 758 survivors 12673
+line 4 length 22 sum 1184 survivors 23
+line 5 length 24 sum 808 survivors 1
+recovered key indices [[23, 10, 1, 10, 9, 10, 16, 26]]
+whole-section exact True matches 515 of 515
+PHASE 1 period 8 per-phase options [1, 1, 1, 1, 1, 1, 1, 1] remaining keys 1 shifts [[23], [10], [1], [10], [9], [10], [16], [26]]
+PHASE 5 period 13 per-phase options [1, 1, 1, 1, 1, 1, 1, 1, 2, 1, 1, 1, 1] remaining keys 2 shifts [[0], [10], [4], [0], [1], [19], [0], [18], [4, 6], [18], [9], [0], [18]]
+BRANCHES [(21, 1033), (7, 279), (23, 1229)]
+gap primes [11, 7, 47, 7, 79, 61, 67]
+sum mod29 [18, 18, 11]
+KOAN extra line 1 length 21 sum 1097 survivors 1
+KOAN recovered [[0, 10, 4, 0, 1, 19, 0, 18, 4, 18, 9, 0, 18]] exact True runes 319
