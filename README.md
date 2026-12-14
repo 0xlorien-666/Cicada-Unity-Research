@@ -18,9 +18,13 @@ Private coordination hub for the historical Cicada 3301 / Liber Primus research.
 New chat or model: read START_HERE, AGENTS, ledger and master handoff; inspect pinned sources and relevant notes; resume highest-priority unblocked task. Do not repeat established observations. At session close, commit results and update restart pointer. Original archives are not yet fully mirrored here. This is not an automated agent or continuous sync.
 
 ## New portable resources
-- [Verified historical research index](archive/VERIFIED_INDEX.md) — 438 historical files at the latest verified migration checkpoint, grouped by topic.
+- [Verified historical research index](archive/VERIFIED_INDEX.md) — 628 historical files at the latest verified migration checkpoint, grouped by topic.
 - [Recovery and dependencies](archive/RECOVERY.md) — exact original archive hashes; ZIP/audio/image assets are not fully mirrored.
 - [Pending import catalogue](archive/PENDING_IMPORT.md) — historical list; compare against live tree before re-importing.
 - [Community totient addressing audit](research/2026-12-14-community-totient-addressing.md) — reproducible arithmetic and negative literal transfer.
 - [Physical LP2 page map](data/LP2_PAGE_MAP.csv) — all 58 pages, offsets, numeric table spans; use this rather than shifted stream labels.
 - [Latest experiment](research/2026-12-14-page-map-tag-sensitivity.md) and [reproduction script](scripts/tag_sensitivity.py).
+
+- [Mathematical method map](math/METHOD_MAP.md) — technique families and prior experiments.
+- [Library import audit](archive/IMPORT_AUDIT.md) — remaining large assets and verification limits.
+- [Cross-thread constraint test](research/2026-12-14-totient-fibers-cross-thread.md) and [script](scripts/totient_fibers.py).
