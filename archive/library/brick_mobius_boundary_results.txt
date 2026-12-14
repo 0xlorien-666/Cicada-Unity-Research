@@ -1,0 +1,47 @@
+span 848 9519 boundary 3603 row (95, 0)
+Parable len 95
+Other solved page length 85
+section 3 coordinates (-5, 26)
+section 8 coordinates (35, 11)
+section 15 coordinates (95, 0)
+section 23 coordinates (160, 18)
+section 27 coordinates (195, 24)
+section 33 coordinates (245, 7)
+section 40 coordinates (303, 5)
+section 54 coordinates (406, 26)
+candidate row 7 page 4 local index 105
+candidate row 30 page 7 local index 52
+candidate row 37 page 8 local index 47
+candidate row 60 page 10 local index 191
+candidate row 67 page 11 local index 131
+candidate row 88 page 13 local index 206
+candidate row 95 page 15 local index 0
+candidate row 204 page 28 local index 3
+candidate row 214 page 29 local index 24
+candidate row 299 page 39 local index 119
+Internal page boundary residues Counter({np.int64(26): 4, np.int64(11): 3, np.int64(5): 3, np.int64(20): 3, np.int64(18): 3, np.int64(12): 2, np.int64(14): 2, np.int64(8): 2, np.int64(3): 2, np.int64(2): 2, np.int64(28): 2, np.int64(13): 1, np.int64(6): 1, np.int64(0): 1, np.int64(24): 1, np.int64(21): 1, np.int64(23): 1, np.int64(7): 1, np.int64(1): 1})
+aligned 1 out of 36 mean 1.2413793103448276
+fixed delay pre pairs 952 mean log likelihood [-0.02394204 -0.00274359] p [0.10578942 0.18428157] phase rank 43 best offset 20
+ lag 27 score -0.04217865815417062
+ lag 28 score -0.023942039268894665
+ lag 29 score -0.02783308857778299
+ lag 30 score -0.01859080955327451
+fixed delay U15 pairs 644 mean log likelihood [0.03444242 0.01239436] p [9.9990001e-05 9.9990001e-05] phase rank 1 best offset 0
+ lag 27 score -0.02301641846588147
+ lag 28 score 0.03444242254660717
+ lag 29 score -0.027539589824606577
+ lag 30 score -0.030666119124760756
+fixed delay post pairs 1397 mean log likelihood [-0.03252872 -0.01077219] p [0.41535846 0.96440356] phase rank 72 best offset 37
+ lag 27 score -0.03368287496946377
+ lag 28 score -0.032528723751744516
+ lag 29 score -0.0313919141336933
+ lag 30 score -0.032125766955391204
+U15 covered target columns 29 count range 22 23 80 row/col (2, 22)
+Parable row landmarks [7, 37, 67, 95]
+row positions in parable at page boundary [(3, 11), (12, 11), (21, 13), (28, 6), (35, 11), (44, 5), (53, 12), (62, 14), (71, 26), (80, 26), (90, 8), (95, 0)]
+3301,1033 residues 24 18
+shift ranks pre 24 rank 1 top [(24, -0.02394), (2, -0.02642), (10, -0.02653)]
+shift ranks U15 24 rank 1 top [(24, 0.03444), (23, 0.00492), (25, 0.0008)]
+shift ranks post 24 rank 14 top [(10, -0.02317), (11, -0.02446), (9, -0.02657)]
+U15 first half pairs 308 shift24 score 0.01930658462671097 shift rank 1 top shift 24
+U15 second half pairs 325 shift24 score 0.04672226682233523 shift rank 1 top shift 24
