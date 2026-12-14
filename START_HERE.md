@@ -60,3 +60,6 @@ Read [Cuneiform and sexagesimal register](research/CUNEIFORM_SEXAGESIMAL_REGISTE
 
 ## Soundform / resonance branch
 Read [Soundform and resonance register](research/SOUNDFORM_RESONANCE_REGISTER.md). Original resonance ZIP recovered; historical reflecting-grid DCT results negative after family correction. Uploaded angle atlas exhibits approximate 180° symmetry, generator unknown. Original image and ZIP still outside Git; wave script/results absent at checked archive paths. Keep audio codec, physical sound fields, rendered shapes and abstract eigenmodes distinct. R22/R17.
+
+## Special primes / early conversation recovery
+Read [Special primes and early threads](research/SPECIAL_PRIMES_AND_EARLY_THREADS.md) for sexy-hexy pairs, binary and decimal emirps, prime rank ladder, Cunningham chains, base reversal, corrected arithmetic, early phone/phonetic and image payload branches. Exact early statistical tests and original source files are not all recovered; do not present reported results as replicated. No verified new plaintext.
