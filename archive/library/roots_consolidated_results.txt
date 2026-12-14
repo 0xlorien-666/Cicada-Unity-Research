@@ -1,0 +1,26 @@
+ARCHIVE fragments
+A 21 1033 {1033: 1} mod29 18 index sum 278
+B 7 279 {3: 2, 31: 1} mod29 18 index sum 80
+C 23 1229 {1229: 1} mod29 11 index sum 332
+AB 28 1312 {2: 5, 41: 1} mod29 7 index sum 358
+BC 30 1508 {2: 2, 13: 1, 29: 1} mod29 0 index sum 412
+AC 44 2262 {2: 1, 3: 1, 13: 1, 29: 1} mod29 0 index sum 610
+ABC 51 2541 {3: 1, 7: 1, 11: 2} mod29 18 index sum 690
+FOLD 21 to 7 [189 153 207 199  91  46 148]
+FOLD 28 to 7 [200 160 254 206 170 107 215]
+FOLD 51 to 17 [115 149 106 203  57 147 223  93 179 170 199 163  55 120 313 225  24]
+AB spectra index [10, 21, 1, 28, 1, 15, 5, 19, 22, 17, 27, 19, 5, 8, 4, 18, 5, 28, 15, 20, 1, 14, 0, 4, 15, 4, 5, 14] prime [7, 15, 10, 18, 23, 19, 16, 14, 14, 8, 5, 7, 11, 1, 16, 6, 21, 5, 18, 11, 5, 3, 26, 21, 14, 1, 20, 6]
+AB nonDC zeros [22] []
+AB null index zero count 1 tail 12128 low order zeros 0 tail 19999 / 19999
+AB null prime zero count 0 tail 19999 low order zeros 0 tail 19999 / 19999
+filter n 25 raw -3.581807244935294 best -3.6182406528954494 (4, 17)
+filter null 18335 / 19999
+transfer LP1 solved n 2 improved 0 mean -1.254898056726953 section counts Counter({3: 1, 5: 1})
+transfer LP2 unsolved n 3 improved 1 mean -0.13086939705425715 section counts Counter({9: 1, 11: 1, 13: 1})
+transfer LP2 solved n 1 improved 0 mean -0.8988651418109321 section counts Counter({17: 1})
+Cyclotomic obstruction A sum mod7 4 ABC sum mod17 8
+A resultant 600007692481 factors {43: 1, 2591: 1, 5385437: 1}
+B resultant 185211339328 factors {2: 6, 337: 1, 8587321: 1}
+AB resultant 3211951718599 factors {13: 2, 33377: 1, 569423: 1}
+ABC resultant 29958715807289274384490284265110343109 factors {103: 1, 290861318517371595965925089952527603: 1}
+gcds [('A', 'B', 1), ('A', 'AB', 1), ('A', 'ABC', 1), ('AB', 'ABC', 1)]
