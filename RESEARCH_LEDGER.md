@@ -60,3 +60,6 @@ Every new experiment must cite the nearest IDs and say what new evidence or meth
 
 ## Red-rune operator butterfly
 [Reflection butterfly](research/2026-12-14-red-operator-butterfly.md): constructed p33 14² grid reversibly separates into four 7² channels modulo29, exact inverse verified. Fixed archived audio-square comparison 3/1/1/5 of49; conditional max-over-four tail .099895 (20000 shuffles); no convincing transfer. Glyph symmetry alone cannot identify a unique operator or sign. Require independent artwork mapping before further target tests.
+
+## Red operator source controls
+[Original image controls](research/2026-12-14-red-operator-source-controls.md): p3/33/56/57 full-resolution source images visually inspected; p33 lower first word confirmed three runes. Perthro top/bottom symmetry also appears on solved p57; reversing its five written lines changes93/95 indices, so universal literal flip fails. Red stippled marks appear at heading and body ends. Geometric metadata remains a candidate, no independently validated operator.
