@@ -54,3 +54,6 @@ Every new experiment must cite the nearest IDs and say what new evidence or meth
 
 ## Box 6 follow-up
 [Reflection/register audit](research/2026-12-14-klein-box6-reflection-register.md): p5 midpoint EA is last rune of line6, p22 six lines; 131/263 safe pair sole quartet hit, shuffled-length family tail .2048. p33 caps GP difference10 and index difference2 retrospectively explain existing 121-cell crop sizes, not a new successful transfer; prior direct models negative. Pinned p33 lower first word has three runes, conflicts with archived two-rune word claim. Verify artwork and source-defined operation before further testing.
+
+## Full red-heading reflection control
+[Red heading removal and controls](research/2026-12-14-red-heading-reflection-control.md): p33 complete red headings 10+8 leave upper81=9² and full196=14²; constructed layouts. Fixed dual-difference same-box dimension rule fails other double-cap LP2 p3. Fixed equality reflections over 9²/14² negative (conditional family tail .92975). No new verified plaintext; original image/markup audit remains.
