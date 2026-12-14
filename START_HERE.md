@@ -54,3 +54,6 @@ Read [agent tooling crosswalk](research/AGENT_TOOLING_CROSSWALK.md), [research s
 
 ## Red cap restart
 [Red cap coordinate/control audit](research/2026-12-14-red-cap-coordinate-control.md): all 15 LP2 historical oversized-cap glyphs match pinned transcription offsets (not a pixel audit). Raw cap index as positional checksum W of next seven known plaintext runes fails both p56/p57 controls (0/2); no unsolved test or retuning. Next R17: recover original image masks for Algiz p8, independently register folds and test geometric intersections. No verified new plaintext.
+
+## Cuneiform and Sumerian/Babylonian research
+Read [Cuneiform and sexagesimal register](research/CUNEIFORM_SEXAGESIMAL_REGISTER.md) before p33–39 or base60 work. Fresh pinned transcription verifies 1680 total/1440 first six; previous numbered fold, gap, mirror, cross-field and Fourier experiments indexed, standalone Fourier result files and original glyph masks still outstanding. No new plaintext. Do not repeat previous negative sweeps.
