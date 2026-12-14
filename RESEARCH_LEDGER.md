@@ -1,16 +1,16 @@
-# Research ledger — current 2026-12-14 17:35 UTC
+# Research ledger — current 2026-12-15 UTC
 No verified new LP2 plaintext. Read MASTER_HANDOFF.md for detailed methods and archive provenance. Stable IDs survive chat transitions. Status vocabulary: ESTABLISHED (observed or exact math, not intent), REPORTED (not reproduced), EXPLORATORY (selection/controls incomplete), NEGATIVE (only specified experiment), BLOCKED (missing evidence), OPEN (new independent test).
  
 | ID | Status | Research thread / result | Reopen only if |
 |---|---|---|---|
 | R01 | ESTABLISHED | Repeat deficit 86/12956 vs ~447 IID, within and across words. Already explored extensively. Opposite repeat behavior in audio was reported. | A new artifact predicts a specific held-out repeat pattern beyond the existing count. |
 | R02 | EXPLORATORY | Exclusion reconstruction: 29-way constructed reflection selected correctly; 4-parameter extension 14 ties. Not a true blind LP2 solve. | Independent constraints resolve unseen target without target-derived projections. |
-| R03 | BLOCKED | Seven-rune target 377–383; reported 131040→1 constraint ledger absent. Exact dual totals 7,387,590 ordered candidates; exact prefix totals leave4. | Obtain original ordered constraint ledger; blind new word. |
+| R03 | BLOCKED | Seven-rune target 377–383; reported 131040→1 constraint ledger absent. Exact dual totals 7,387,590 ordered candidates; exact prefix totals leave4 — but target-derived prefix totals ARE runes 3–7 (leak; 2026-12-15 crosswalk). | Obtain original ordered constraint ledger; blind new word. |
 | R04 | EXPLORATORY | LP1 plates 1,8,12,14,15 total676; opening LP2 total729. Artwork selection retrospective. 729=676+53. | Authenticate artwork mapping or independent transform. |
 | R05 | NEGATIVE | Direct insertion/inventory; 0/11664 plane matches; LP1 row/mixed differences, affine transforms, gradient, lookup table fail transfer. | Independent predicted layout/operation, not wider retuning. |
-| R06 | EXPLORATORY | Hollow 308→128 after constructed 14×22 peel; 13/64 shift −2 corresponding pairs; no universal transfer; 51 values unconstrained. | Original layout or separate frozen prediction. |
+| R06 | EXPLORATORY | Hollow 308→128 after constructed 14×22 peel; 13/64 shift −2 corresponding pairs; global p≈0.011 over 36 layouts×d×m (2026-12-15); frozen transfer to Spirals 308 interval NEGATIVE (K=3, p .39); no 308-window of p0–53 ≥13. Hollow-local. | Original layout or separate frozen prediction. |
 | R07 | NEGATIVE | Gravity address sweeps, prime potentials, linked symbol maps and ternary shuffles failed heldout. | Independently derived schedule or movement rule. |
-| R08 | ESTABLISHED | mod729 order243 for 1033,3301; 1033^55=3301 mod729; not intent. | Use as address operation only if source specifies. |
+| R08 | ESTABLISHED | mod729 order243 for 1033,3301; 1033^55=3301 mod729; not intent. Automatic: any two order-243 units are powers of each other; anagrams share residue 7 mod 9. | Use as address operation only if source specifies. |
 | R09 | EXPLORATORY | 729 contrast =676+26+26+1; 37,416,960 configs, 34/338 train,17/338 holdout, p=.0308 conditional, dependent coefficients. | New independent module; freeze exact winning rule. |
 | R10 | NEGATIVE | Tag→Hollow contraction 143360 configs, max holdout6/64, p=.05959; tensor ranks largely full. | New authenticated operation. |
 | R11 | ESTABLISHED | Roots length1729; 216 multipliers mod1729, 16 orbits, reversible 16 mean/1713 residual. | Independent mapping to another module. |
@@ -29,6 +29,9 @@ No verified new LP2 plaintext. Read MASTER_HANDOFF.md for detailed methods and a
 | R23 | EXPLORATORY | Community p16/p22 totient addressing; reproduced arithmetic and candidate fragments, but subsequence selection is underdetermined. Fixed literal p0–2 transfer did not yield convincing plaintext. | Independent rule for windows, addresses, masks and subsequence selection; parity-aware null and held-out prediction. |
 
 | R24 | EXPLORATORY | Fixed totient lookup 29→22/17→15 distinct outputs; max fiber4; opening dual checksum 111/419 singles out 377–383 retrospectively. | Source-derived independent selector plus calibrated known pairs and blind new target; no extrapolated plaintext. |
+| R25 | ESTABLISHED | Supplied-report cipher form c_u=c_{u−1}+GP(p_u)+X_u reproduced: U15 blind lag×shift scan ranks (28,24) 1/1740, phase 8 mod 80. Seeded (12,042) and formula (18,441) key streams under this form NEGATIVE with planted controls. | New key source or schedule predicted before testing. |
+| R26 | EXPLORATORY | Lag-11 +15 page parity (odd 4.63% vs even 3.12%) replicated: rank 1/1160 cells, permutation p=.018, 7/9 sections, ciphertext-only. Word-parity lag-5 echo replicated (75 vs 43.4). | Physical page-side mechanism or cross-page prediction fixed in advance. |
+| R27 | NEGATIVE | 2013 ISO /tmp/wisdom=/tmp/folly (3368 B, mtimes 2013-01-03 01:23:42/01:25:10 UTC, last Cicada files): passphrase, XOR, lag, p49–51 block-as-key attacks negative with controls. | Independent key candidate from a source document. |
 
 ## Restart discipline
 Every new experiment must cite the nearest IDs and say what new evidence or method makes it different. Add a new immutable research note with input version, parameters, search size, controls, heldout, output and interpretation. Update this ledger and START_HERE.md in the same session. Record even negative results; mark any missing artifacts. Repeated observations are constraints, not progress.
@@ -51,3 +54,6 @@ Every new experiment must cite the nearest IDs and say what new evidence or meth
 
 ## Red cap restart
 [Red cap coordinate/control audit](research/2026-12-14-red-cap-coordinate-control.md): all 15 LP2 historical oversized-cap glyphs match pinned transcription offsets (not a pixel audit). Raw cap index as positional checksum W of next seven known plaintext runes fails both p56/p57 controls (0/2); no unsolved test or retuning. Next R17: recover original image masks for Algiz p8, independently register folds and test geometric intersections. No verified new plaintext.
+
+## 2026-12-15 Claude session
+- [Claude cicada5 crosswalk](research/2026-12-15-claude-cicada5-crosswalk.md) and [R06 frozen transfer](research/2026-12-15-r06-frozen-transfer.md); code/notes mirrored in archive/claude-cicada5/ (text only). Forks re-checked: all seven pinned heads unchanged.

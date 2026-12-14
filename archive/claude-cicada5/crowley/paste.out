@@ -1,0 +1,10 @@
+CONTROL pasted-order DIVINITY: (-2.851491630243645, 'DIVINITY', 1, False)
+007_sign_post_cross    best -4.599 ('phi(prime)#104', -1, False) rtl=False mirror=False [20s]
+008_spirals            best -4.699 ('lin 19*i+3', -1, True) rtl=False mirror=False [41s]
+009_branches           best -4.687 ('lin 6*i+26', -1, True) rtl=False mirror=True [63s]
+010_mobius             best -4.629 ('phi(every5th prime) from 4', -1, False) rtl=True mirror=True [85s]
+011_mayfly             best -4.707 ('phi(prime)#85', -1, True) rtl=True mirror=True [105s]
+012_wing_tree          best -4.721 ('prime#93', -1, False) rtl=False mirror=True [125s]
+013_cuneiform          best -4.718 ('prime#172', 1, True) rtl=False mirror=True [145s]
+014_spiral_branches    best -4.653 ('phi(prime)#6', -1, False) rtl=False mirror=True [166s]
+015_hollow             best -4.661 ('phi(prime)#133', -1, True) rtl=False mirror=False [183s]

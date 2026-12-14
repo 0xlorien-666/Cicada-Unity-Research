@@ -1,0 +1,10 @@
+combined keys: 10144
+007_sign_post_cross    best -4.526 ('LYING+prime', -1, False)  [52s]
+008_spirals            best -4.694 ('DEBT+phi', -1, False)  [102s]
+009_branches           best -4.632 ('PRIMUS+prime', -1, True)  [152s]
+010_mobius             best -4.617 ('REALIZED+prime', 1, True)  [203s]
+011_mayfly             best -4.653 ('SOUND-prime', 1, True)  [254s]
+012_wing_tree          best -4.622 ('GIVEN-phi', -1, False)  [306s]
+013_cuneiform          best -4.652 ('ACCEPTED+phi', -1, True)  [363s]
+014_spiral_branches    best -4.687 ('TAKING+phi', -1, False)  [420s]
+015_hollow             best -4.644 ('JACK+phi', -1, True)  [461s]

@@ -1,5 +1,5 @@
 # START HERE — current research checkpoint
-Updated 2026-12-14 after archive migration and page-map audit. No verified new LP2 plaintext. User's central premise: Liber Primus may describe distinct reversible operations and coordinate transformations; arrangement may matter before decipherment. Treat this as a working hypothesis.
+Updated 2026-12-15 (Claude session: crosswalk + R06 frozen transfer). Earlier: 2026-12-14 archive migration and page-map audit. No verified new LP2 plaintext. User's central premise: Liber Primus may describe distinct reversible operations and coordinate transformations; arrangement may matter before decipherment. Treat this as a working hypothesis.
 
 ## Read in order
 1. This file (current position).
@@ -8,6 +8,12 @@ Updated 2026-12-14 after archive migration and page-map audit. No verified new L
 4. MASTER_HANDOFF.md (complete earlier checkpoint with newest addendum).
 5. REPOSITORY_NETWORK.md and external_research/CROSSWALK.md (owned forks and overlapping external work).
 6. Research notes relevant to the next task, not every historical experiment.
+
+## 2026-12-15 Claude session — read first
+- [Crosswalk of the Claude cicada5 workspace](research/2026-12-15-claude-cicada5-crosswalk.md): new rows R25 (report's differential-GP cipher form reproduced; seeded/formula keys under it negative), R26 (lag-11 page parity replicated, p=.018), R27 (2013 wisdom/folly). Corrections: R03 prefix-total leak, R08 automatic.
+- [R06 frozen transfer](research/2026-12-15-r06-frozen-transfer.md): Hollow core rule global p≈0.011 but NEGATIVE on the pre-registered Spirals 308 interval and on every 308-window of p0–53.
+- Archive: archive/claude-cicada5/ (text/code only). Forks: all seven pinned heads unchanged at check.
+- Resume at Priority A (R17) below. Under R25, any key test must use the differential form; index-Vigenère negatives do not carry over.
 
 ## Next session: start here, not from scratch
 Priority A — R17: physical page mapping R21 is resolved; use data/LP2_PAGE_MAP.csv. Read research/2026-12-14-page-map-tag-sensitivity.md and njloof external evidence. Map source-linked line/word boundaries, printed digits (p10/15/36/37/38), red rubrication and p33 ornament positions. Independently verify image readings; tag sensitivity completed, no retuning. Derive a fresh frozen rule from physical artifacts before target inspection.

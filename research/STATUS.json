@@ -1,5 +1,5 @@
 {
-  "checkpoint": "2026-12-14",
+  "checkpoint": "2026-12-15",
   "verified_plaintext": false,
   "priorities": [
     {
@@ -36,6 +36,21 @@
       "id": "HIST",
       "status": "open",
       "next": "Direct original Steganographia III table and Polygraphia source comparison; verify reported counts."
+    },
+    {
+      "id": "R06",
+      "status": "exploratory",
+      "next": "Hollow-local (global p~0.011); frozen transfer to Spirals 308 negative. Look for physical counterpart of 14x22/lag 88 (R17) before more statistics."
+    },
+    {
+      "id": "R25",
+      "status": "established",
+      "next": "Use differential-GP form for any key test; seeded/formula streams negative."
+    },
+    {
+      "id": "R26",
+      "status": "exploratory",
+      "next": "Lag-11 +15 page parity replicated (p=.018); needs page-side mechanism and pre-fixed cross-page prediction."
     }
   ]
 }

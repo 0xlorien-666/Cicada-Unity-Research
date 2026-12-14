@@ -1,0 +1,472 @@
+{
+ "seeds": [
+  1325635200,
+  1325721600,
+  1325735163,
+  1325881710,
+  1325922790,
+  1325930871,
+  1325965524,
+  1326062075,
+  1326065944,
+  1326258479,
+  1326266538,
+  1326591582,
+  1326629812,
+  1327031860,
+  1328569180,
+  1334770902,
+  1357171691,
+  1357187609,
+  1357257600,
+  1357271251,
+  1357344000,
+  1357457899,
+  1357458695,
+  1357837635,
+  1357946428,
+  1357980065,
+  1358023191,
+  1358023599,
+  1358141467,
+  1358280342,
+  1358280344,
+  1358454523,
+  1358529318,
+  1358633759,
+  1358633804,
+  1358633868,
+  1359231981,
+  1359619704,
+  1362288778,
+  1362288781,
+  1388793600,
+  1388880000,
+  1388984366,
+  1388993727,
+  1389063631,
+  1389064601,
+  1389064604,
+  1389064608,
+  1389332574,
+  1390007037,
+  1390112886,
+  1390117172,
+  1390117182,
+  1390117190,
+  1390117197,
+  1390638417,
+  1396428591,
+  1420329600,
+  1420416000,
+  1438060359,
+  1451606467,
+  1451865600,
+  1451952000,
+  1483488000,
+  1483574400,
+  1491348208
+ ],
+ "top": [
+  {
+   "target": "014_spiral_branches/p12",
+   "sign": 1,
+   "inv": true,
+   "z": 4.702031002324902,
+   "gen": "np_legacy",
+   "seed": 1358633868
+  },
+  {
+   "target": "013_cuneiform/p2",
+   "sign": -1,
+   "inv": true,
+   "z": 4.649755161294652,
+   "gen": "sha256_ctr_be4",
+   "seed": 1359619704
+  },
+  {
+   "target": "009_branches/p4",
+   "sign": 1,
+   "inv": false,
+   "z": 4.6440919155987235,
+   "gen": "sha1_ctr_str",
+   "seed": 1358280342
+  },
+  {
+   "target": "014_spiral_branches/p8",
+   "sign": -1,
+   "inv": false,
+   "z": 4.556777355813463,
+   "gen": "java",
+   "seed": 1491348208
+  },
+  {
+   "target": "014_spiral_branches/p2",
+   "sign": 1,
+   "inv": false,
+   "z": 4.469770118612636,
+   "gen": "md5_ctr_be4",
+   "seed": 1359231981
+  },
+  {
+   "target": "014_spiral_branches/p1",
+   "sign": -1,
+   "inv": false,
+   "z": 4.468315606625559,
+   "gen": "sha512_ctr_str",
+   "seed": 1483574400
+  },
+  {
+   "target": "012_wing_tree/p0",
+   "sign": 1,
+   "inv": true,
+   "z": 4.460726642918941,
+   "gen": "sha1_int_str",
+   "seed": 1357457899
+  },
+  {
+   "target": "011_mayfly/p3",
+   "sign": -1,
+   "inv": true,
+   "z": 4.4374647093929775,
+   "gen": "sha256_ctr_str",
+   "seed": 1451952000
+  },
+  {
+   "target": "009_branches/p5",
+   "sign": 1,
+   "inv": false,
+   "z": 4.424616793680072,
+   "gen": "sha1_bytes_str",
+   "seed": 1396428591
+  },
+  {
+   "target": "014_spiral_branches/p2",
+   "sign": 1,
+   "inv": true,
+   "z": 4.4106911686013905,
+   "gen": "np_legacy",
+   "seed": 1388984366
+  },
+  {
+   "target": "008_spirals/p2",
+   "sign": 1,
+   "inv": false,
+   "z": 4.40197827845218,
+   "gen": "sha512_int_str",
+   "seed": 1325635200
+  },
+  {
+   "target": "014_spiral_branches/p6",
+   "sign": 1,
+   "inv": true,
+   "z": 4.385595869187205,
+   "gen": "sha512_bytes_be4",
+   "seed": 1389063631
+  },
+  {
+   "target": "010_mobius/p0",
+   "sign": -1,
+   "inv": true,
+   "z": 4.317037091457051,
+   "gen": "sha512_int_str",
+   "seed": 1325735163
+  },
+  {
+   "target": "009_branches/p1",
+   "sign": -1,
+   "inv": true,
+   "z": 4.298046967846664,
+   "gen": "sha256_int_be4",
+   "seed": 1358633804
+  },
+  {
+   "target": "012_wing_tree/p4",
+   "sign": 1,
+   "inv": false,
+   "z": 4.294813297470378,
+   "gen": "sha512_ctr_str",
+   "seed": 1325721600
+  },
+  {
+   "target": "012_wing_tree/p2",
+   "sign": 1,
+   "inv": true,
+   "z": 4.289719574876173,
+   "gen": "sha512_bytes_str",
+   "seed": 1357458695
+  },
+  {
+   "target": "013_cuneiform/p5",
+   "sign": -1,
+   "inv": false,
+   "z": 4.279076842328816,
+   "gen": "py_strseed",
+   "seed": 1362288781
+  },
+  {
+   "target": "010_mobius/p5",
+   "sign": -1,
+   "inv": false,
+   "z": 4.275091894352328,
+   "gen": "py_strseed",
+   "seed": 1325721600
+  },
+  {
+   "target": "010_mobius/p6",
+   "sign": 1,
+   "inv": false,
+   "z": 4.270557705700225,
+   "gen": "py_float",
+   "seed": 1388993727
+  },
+  {
+   "target": "007_sign_post_cross/p2",
+   "sign": -1,
+   "inv": false,
+   "z": 4.256655290662466,
+   "gen": "sha1_int_be4",
+   "seed": 1325930871
+  },
+  {
+   "target": "014_spiral_branches/p1",
+   "sign": 1,
+   "inv": false,
+   "z": 4.239783866610689,
+   "gen": "sha1_ctr_be4",
+   "seed": 1327031860
+  },
+  {
+   "target": "008_spirals/p1",
+   "sign": -1,
+   "inv": true,
+   "z": 4.238657710036327,
+   "gen": "sha512_ctr_str",
+   "seed": 1388793600
+  },
+  {
+   "target": "007_sign_post_cross/p0",
+   "sign": 1,
+   "inv": false,
+   "z": 4.189248714667563,
+   "gen": "sha1_bytes_be4",
+   "seed": 1326258479
+  },
+  {
+   "target": "013_cuneiform/p6",
+   "sign": -1,
+   "inv": false,
+   "z": 4.180269898954715,
+   "gen": "sha256_bytes_be4",
+   "seed": 1389063631
+  },
+  {
+   "target": "014_spiral_branches/p5",
+   "sign": -1,
+   "inv": false,
+   "z": 4.167169529916274,
+   "gen": "md5_bytes_be4",
+   "seed": 1358633804
+  },
+  {
+   "target": "011_mayfly/p2",
+   "sign": -1,
+   "inv": true,
+   "z": 4.1598059497700435,
+   "gen": "md5_bytes_be4",
+   "seed": 1357837635
+  },
+  {
+   "target": "010_mobius/p4",
+   "sign": -1,
+   "inv": true,
+   "z": 4.15800108156026,
+   "gen": "java",
+   "seed": 1358633759
+  },
+  {
+   "target": "013_cuneiform/p2",
+   "sign": 1,
+   "inv": false,
+   "z": 4.129606611462115,
+   "gen": "md5_bytes_str",
+   "seed": 1359619704
+  },
+  {
+   "target": "013_cuneiform/p1",
+   "sign": -1,
+   "inv": false,
+   "z": 4.11924264529244,
+   "gen": "md5_ctr_be4",
+   "seed": 1388880000
+  },
+  {
+   "target": "014_spiral_branches/p8",
+   "sign": -1,
+   "inv": true,
+   "z": 4.11896054639667,
+   "gen": "md5_bytes_be4",
+   "seed": 1483488000
+  },
+  {
+   "target": "013_cuneiform/p4",
+   "sign": 1,
+   "inv": true,
+   "z": 4.109354894295337,
+   "gen": "sha512_int_str",
+   "seed": 1390117172
+  },
+  {
+   "target": "014_spiral_branches/p1",
+   "sign": 1,
+   "inv": true,
+   "z": 4.069781829185476,
+   "gen": "sha256_bytes_be4",
+   "seed": 1358454523
+  },
+  {
+   "target": "013_cuneiform/p2",
+   "sign": -1,
+   "inv": false,
+   "z": 4.068115943238437,
+   "gen": "md5_ctr_str",
+   "seed": 1358280342
+  },
+  {
+   "target": "014_spiral_branches/p13",
+   "sign": 1,
+   "inv": false,
+   "z": 4.041783055834815,
+   "gen": "md5_ctr_str",
+   "seed": 1334770902
+  },
+  {
+   "target": "013_cuneiform/p0",
+   "sign": 1,
+   "inv": true,
+   "z": 4.008257886158787,
+   "gen": "md5_int_str",
+   "seed": 1357187609
+  },
+  {
+   "target": "009_branches/p0",
+   "sign": -1,
+   "inv": true,
+   "z": 4.005951516944959,
+   "gen": "md5_ctr_be4",
+   "seed": 1390638417
+  },
+  {
+   "target": "014_spiral_branches/p3",
+   "sign": 1,
+   "inv": false,
+   "z": 4.003791884675136,
+   "gen": "sha512_ctr_str",
+   "seed": 1325735163
+  },
+  {
+   "target": "014_spiral_branches/p0",
+   "sign": 1,
+   "inv": false,
+   "z": 3.9865318847679325,
+   "gen": "sha512_int_be4",
+   "seed": 1328569180
+  },
+  {
+   "target": "012_wing_tree/p5",
+   "sign": -1,
+   "inv": false,
+   "z": 3.956139604245674,
+   "gen": "sha256_ctr_str",
+   "seed": 1326065944
+  },
+  {
+   "target": "013_cuneiform/p4",
+   "sign": 1,
+   "inv": false,
+   "z": 3.954585698330067,
+   "gen": "sha256_ctr_be4",
+   "seed": 1389332574
+  },
+  {
+   "target": "014_spiral_branches/p11",
+   "sign": -1,
+   "inv": false,
+   "z": 3.9517324951956043,
+   "gen": "sha1_ctr_be4",
+   "seed": 1357187609
+  },
+  {
+   "target": "012_wing_tree/p1",
+   "sign": -1,
+   "inv": true,
+   "z": 3.9316849808304513,
+   "gen": "sha512_bytes_str",
+   "seed": 1358633759
+  },
+  {
+   "target": "007_sign_post_cross/p1",
+   "sign": -1,
+   "inv": true,
+   "z": 3.916862914746589,
+   "gen": "sha256_int_be4",
+   "seed": 1420416000
+  },
+  {
+   "target": "010_mobius/p4",
+   "sign": 1,
+   "inv": false,
+   "z": 3.8948003290698674,
+   "gen": "sha512_ctr_be4",
+   "seed": 1438060359
+  },
+  {
+   "target": "009_branches/p3",
+   "sign": 1,
+   "inv": false,
+   "z": 3.8633154033049673,
+   "gen": "md5_bytes_be4",
+   "seed": 1390112886
+  },
+  {
+   "target": "014_spiral_branches/p9",
+   "sign": 1,
+   "inv": true,
+   "z": 3.8607099130034666,
+   "gen": "sha512_bytes_str",
+   "seed": 1357457899
+  },
+  {
+   "target": "010_mobius/p4",
+   "sign": 1,
+   "inv": true,
+   "z": 3.847619854665642,
+   "gen": "md5_ctr_be4",
+   "seed": 1326065944
+  },
+  {
+   "target": "008_spirals/p3",
+   "sign": 1,
+   "inv": false,
+   "z": 3.8421824785718375,
+   "gen": "py_randrange",
+   "seed": 1327031860
+  },
+  {
+   "target": "012_wing_tree/p0",
+   "sign": -1,
+   "inv": false,
+   "z": 3.837032101904627,
+   "gen": "sha256_bytes_str",
+   "seed": 1491348208
+  },
+  {
+   "target": "013_cuneiform/p3",
+   "sign": 1,
+   "inv": true,
+   "z": 3.830342682548116,
+   "gen": "sha256_bytes_str",
+   "seed": 1325735163
+  }
+ ]
+}
