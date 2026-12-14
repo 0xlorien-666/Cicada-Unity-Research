@@ -1,0 +1,23 @@
+runes 12956 seams 53 odd/even 27 26
+hits by offset 1..11 odd [1 2 1 2 2 0 1 2 3 1 2] even [0 1 1 0 0 1 0 1 1 1 0]
+odd hit pages [19 23 27 29 31 33 35 37 39 43 45 49 55] even hit pages [16 32 46 54]
+half odd/even [(3, 143), (1, 143)]
+half odd/even [(14, 154), (5, 143)]
+tail reassignment p odd hits 0.04809839672010933 contrast 0.011866271124295856 null odd mean 10.9418 null contrast mean 0.5569076923076914
+22 orientation counts odd [17  7 14  4  9 13  7 14 13 14  7 11 11  9 10 11  9 13 13  4 15 13] even [ 6 11  6  9 13  9 15 11 10 15 15  8 10 12 12  7 15 14 14 10  9  9]
+train half 1 26 best (reverse,shift) (1, 3) test counts odd/even 2 9 test contrast -0.04995004995004995 fixed contrast 0.055944055944055944
+train half 27 55 best (reverse,shift) (0, 2) test counts odd/even 3 4 test contrast -0.006993006993006992 fixed contrast 0.013986013986013988
+section boundary [(4, 55), (2, 33)]
+within section [(13, 242), (4, 253)]
+lag 6 even,odd [(10, 156), (2, 162)]
+lag 7 even,odd [(8, 182), (8, 189)]
+lag 8 even,odd [(7, 208), (9, 216)]
+lag 9 even,odd [(15, 234), (11, 243)]
+lag 10 even,odd [(15, 260), (6, 270)]
+lag 11 even,odd [(6, 286), (17, 297)]
+lag 12 even,odd [(13, 312), (7, 324)]
+lag 13 even,odd [(7, 338), (12, 351)]
+lag 14 even,odd [(10, 364), (6, 378)]
+lag 15 even,odd [(12, 390), (10, 405)]
+lag 16 even,odd [(15, 416), (15, 432)]
+lag scan z scores [-2.95  0.19  0.31 -1.05 -2.29  2.24 -1.54  0.89 -0.85 -0.59  0.1 ] lag11 familywise p 0.13662877904069864

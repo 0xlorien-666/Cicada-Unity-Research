@@ -1,0 +1,38 @@
+runes 12956 within page pairs 12351 cross page 583
+page parity 0 all N 6193 zero 191 +15 193
+page parity 0 within word N 14 zero 0 +15 0
+page parity 0 across words N 6179 zero 191 +15 193
+page parity 0 even destination word N 3251 zero 100 +15 104
+page parity 0 odd destination word N 2942 zero 91 +15 89
+page parity 0 echo endpoint N 89 zero 2 +15 3
+cross-page destination parity 0 shift 0 N 286 hits 11 binom p 0.6275868374902073
+cross-page destination parity 0 shift 15 N 286 hits 6 binom p 0.25642820903924995
+page parity 1 all N 6158 zero 172 +15 285
+page parity 1 within word N 21 zero 1 +15 1
+page parity 1 across words N 6137 zero 171 +15 284
+page parity 1 even destination word N 2957 zero 97 +15 120
+page parity 1 odd destination word N 3201 zero 75 +15 165
+page parity 1 echo endpoint N 105 zero 4 +15 5
+cross-page destination parity 1 shift 0 N 297 hits 12 binom p 0.5239259047582978
+cross-page destination parity 1 shift 15 N 297 hits 17 binom p 0.038063560892042804
+paired-page swap shift 0 pairs 27 odd-even rate -0.0027023880864074402 two-sided p 0.37398130093495324
+paired-page swap shift 15 pairs 27 odd-even rate 0.015404813106656617 two-sided p 9.99950002499875e-05
+heldout gain bits shift 0 word parity [-1.058 -1.561] -2.619
+heldout gain bits shift 0 same word [-0.051 -0.415] -0.466
+heldout gain bits shift 0 lag5 echo [-3.468 -3.416] -6.884
+heldout gain bits shift 0 all word features [-4.307 -7.797] -12.104
+heldout gain bits shift 15 word parity [-3.099  0.398] -2.701
+heldout gain bits shift 15 same word [-0.015 -0.067] -0.082
+heldout gain bits shift 15 lag5 echo [0.922 0.462] 1.384
+heldout gain bits shift 15 all word features [-3.055  0.414] -2.641
+echo association 0 0 [[2, 87], [189, 5915]] 1.0
+echo association 0 1 [[4, 101], [168, 5885]] 0.5398834528333488
+echo association 15 0 [[3, 86], [190, 5914]] 0.7570571367981738
+echo association 15 1 [[5, 100], [280, 5773]] 0.8159137483824475
+cross-page parity contrast shift 0 [[np.int64(11), np.int64(275)], [np.int64(12), np.int64(285)]] 1.0
+within vs cross shift 0 parity 0 [[np.int64(191), np.int64(6002)], [np.int64(11), np.int64(275)]] 0.48314171686720675
+within vs cross shift 0 parity 1 [[np.int64(172), np.int64(5986)], [np.int64(12), np.int64(285)]] 0.20866114506377112
+cross-page parity contrast shift 15 [[np.int64(6), np.int64(280)], [np.int64(17), np.int64(280)]] 0.031937529847761756
+within vs cross shift 15 parity 0 [[np.int64(193), np.int64(6000)], [np.int64(6), np.int64(280)]] 0.48001299411661025
+within vs cross shift 15 parity 1 [[np.int64(285), np.int64(5873)], [np.int64(17), np.int64(280)]] 0.39649766678416665
+pooled within-page avoidance nominal one-sided binomial 0.0008263310086651548

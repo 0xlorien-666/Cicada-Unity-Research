@@ -1,0 +1,11 @@
+words 806 nonzero windows [[504, 502], [477, 488]] low-pool words 2 min 67
+pooled net=19 obs 44 null 67.834 z -2.956 family p 0.65284
+odd net=19 obs 19 null 34.571 z -2.749 family p 0.84329
+even last-first=22 obs 20 null 34.558 z -2.512 family p 0.97026
+odd net=21 obs 22 null 36.068 z -2.447 family p 0.985
+even-minus-odd last+first=23 obs -20 null -1.35 z -2.324 family p 0.99675
+even-minus-odd net=21 obs 17 null -1.332 z 2.288 family p 0.9975
+pooled last-first=27 obs 86 null 67.817 z 2.282 family p 0.9975
+odd net=11 obs 50 null 36.852 z 2.278 family p 0.99775
+train 0 odd net=11 train z 2.914 heldout observed 18 expected 17.251 directional p 0.46413
+train 1 even net=2 train z 2.552 heldout observed 15 expected 19.518 directional p 0.89378

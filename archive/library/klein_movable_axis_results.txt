@@ -1,0 +1,20 @@
+p33 tag-derived centres (index, GP, totient sums of two headings and lower first word): [2, 5, 6, 9, 21, 22, 26]
+model uses solved LP1 residue frequencies; conditional null uniform left movement given delta and nonzero endpoints; no claim of iid manuscript data
+
+ Mobius pairs 644 candidates 233
+all train half 0 train/test N 306 321 sign centre (-1, 8) mixture 0.5 train bits 2.806 test bits -4.643 conditional p 0.79536
+tag train half 0 train/test N 306 321 sign centre (1, 5) mixture 0.25 train bits 1.097 test bits 0.269 conditional p 0.25624
+all train half 1 train/test N 321 306 sign centre (-1, 11) mixture 0.5 train bits 1.923 test bits -2.425 conditional p 0.52842
+tag train half 1 train/test N 321 306 sign centre (-1, 22) mixture 0.25 train bits 0.611 test bits -1.017 conditional p 0.64307
+
+ Cuneiform pairs 504 candidates 233
+all train half 0 train/test N 231 251 sign centre (1, 5) mixture 0.5 train bits 1.859 test bits -0.841 conditional p 0.34608
+tag train half 0 train/test N 231 251 sign centre (1, 5) mixture 0.5 train bits 1.859 test bits -0.841 conditional p 0.34503
+all train half 1 train/test N 251 231 sign centre (-1, 21) mixture 1.0 train bits 6.819 test bits -4.014 conditional p 0.26289
+tag train half 1 train/test N 251 231 sign centre (-1, 21) mixture 1.0 train bits 6.819 test bits -4.014 conditional p 0.26209
+
+ Hollow pairs 125 candidates 233
+all train half 0 train/test N 51 55 sign centre (-1, 9) mixture 1.0 train bits 2.401 test bits -3.398 conditional p 0.76086
+tag train half 0 train/test N 51 55 sign centre (-1, 9) mixture 1.0 train bits 2.401 test bits -3.398 conditional p 0.77321
+all train half 1 train/test N 55 51 sign centre (1, 17) mixture 1.0 train bits 4.117 test bits 0.577 conditional p 0.15534
+tag train half 1 train/test N 55 51 sign centre (-1, 5) mixture 1.0 train bits 1.728 test bits 0.507 conditional p 0.16244

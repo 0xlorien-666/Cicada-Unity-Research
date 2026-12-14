@@ -1,0 +1,21 @@
+pages 20 targets 3517 page IDs [0, 1, 2, 8, 9, 10, 11, 12, 13, 14, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32]
+LP1 (28, 24) (4, 4) bits exclusive/independent/shared [ 2.692  2.639 -0.554] gain shared minus independent halves [np.float64(-4.149), np.float64(0.955)]
+LP1 (28, 24) (20, 19) bits exclusive/independent/shared [2.174 2.28  0.562] gain shared minus independent halves [np.float64(0.038), np.float64(-1.755)]
+LP1 (28, 24) (50, 27) bits exclusive/independent/shared [ 3.732  3.561 -0.61 ] gain shared minus independent halves [np.float64(-1.304), np.float64(-2.867)]
+LP1 (4, 4) (20, 19) bits exclusive/independent/shared [ 2.261  2.01  -2.939] gain shared minus independent halves [np.float64(-2.554), np.float64(-2.395)]
+LP1 (4, 4) (50, 27) bits exclusive/independent/shared [3.738 3.962 3.282] gain shared minus independent halves [np.float64(-0.327), np.float64(-0.353)]
+LP1 (20, 19) (50, 27) bits exclusive/independent/shared [ 3.379  2.948 -3.466] gain shared minus independent halves [np.float64(-2.538), np.float64(-3.876)]
+LP1 composite shared vs independent bits -21.124682487933512 page bootstrap 95% [-34.62160379  -7.09136631] halves [np.float64(-10.833657303926902), np.float64(-10.291025184006612)]
+LP1 composite exclusive vs independent bits 0.5759559612127809
+uniform (28, 24) (4, 4) bits exclusive/independent/shared [ 0.414  0.394 -0.124] gain shared minus independent halves [np.float64(-1.075), np.float64(0.558)]
+uniform (28, 24) (20, 19) bits exclusive/independent/shared [0.998 1.016 0.856] gain shared minus independent halves [np.float64(0.335), np.float64(-0.495)]
+uniform (28, 24) (50, 27) bits exclusive/independent/shared [ 0.627  0.541 -0.548] gain shared minus independent halves [np.float64(-0.892), np.float64(-0.197)]
+uniform (4, 4) (20, 19) bits exclusive/independent/shared [2.455 2.421 1.786] gain shared minus independent halves [np.float64(0.129), np.float64(-0.764)]
+uniform (4, 4) (50, 27) bits exclusive/independent/shared [2.095 2.136 2.181] gain shared minus independent halves [np.float64(0.353), np.float64(-0.307)]
+uniform (20, 19) (50, 27) bits exclusive/independent/shared [2.684 2.748 3.001] gain shared minus independent halves [np.float64(0.255), np.float64(-0.001)]
+uniform composite shared vs independent bits -2.10238552171062 page bootstrap 95% [-4.78603805  0.84435677] halves [np.float64(-0.8962366765574761), np.float64(-1.206148845153144)]
+uniform composite exclusive vs independent bits 0.016706874394442697
+optimistic iid triple synthetic power common vs independent 0.58325
+Caveats: hypothesized GP model and fixed .1 rates, zero-movement conditioning, overlapping triples and unmodeled rules; composite scores are not independent evidence. No plaintext inferred.
+EXACT JOINT LP1 bits exclusive/independent/shared [  6.11936951   5.51997492 -27.10026492] shared minus independent -32.62023983806474 95% page bootstrap [-44.49315213 -21.42529552] halves [np.float64(-16.64298199794719), np.float64(-15.97725784011755)] exclusive minus independent 0.5993945875382687
+EXACT JOINT uniform bits exclusive/independent/shared [3.06936367 3.06307648 2.3370096 ] shared minus independent -0.7260668760655137 95% page bootstrap [-4.12294323  3.03927795] halves [np.float64(0.39458036570749033), np.float64(-1.1206472417730042)] exclusive minus independent 0.006287194601677246

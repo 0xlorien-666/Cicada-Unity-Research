@@ -1,0 +1,27 @@
+total runes 12956
+A->G gain [] loss [('TAG', 'TGG'), ('TGA', 'TGG')]
+T->C gain [] loss [('TAA', 'CAA'), ('TAG', 'CAG'), ('TGA', 'CGA')]
+C->T gain [('CAA', 'TAA'), ('CAG', 'TAG'), ('CGA', 'TGA')] loss []
+G->A gain [('TGG', 'TAG'), ('TGG', 'TGA')] loss []
+orbit [2, 14, 15, 27] partners [2, 14, 27]
+half all
+parity 0 N 6193 orbit counts [(2, 201), (14, 173), (15, 193), (27, 183)] partner rate 0.08994025512675602
+parity 1 N 6158 orbit counts [(2, 193), (14, 204), (15, 285), (27, 217)] partner rate 0.09970769730431958
+half early
+parity 0 N 3144 orbit counts [(2, 91), (14, 86), (15, 100), (27, 90)] partner rate 0.08492366412213741
+parity 1 N 3086 orbit counts [(2, 105), (14, 101), (15, 129), (27, 104)] partner rate 0.10045366169799093
+half late
+parity 0 N 3049 orbit counts [(2, 110), (14, 87), (15, 93), (27, 93)] partner rate 0.09511315185306658
+parity 1 N 3072 orbit counts [(2, 88), (14, 103), (15, 156), (27, 113)] partner rate 0.09895833333333333
+known +15 paired page N 27 odd-even 0.015404813106656617 two sided p 3.999920001599968e-05
+new symmetry partners paired page N 27 odd-even 0.009780001578855307 two sided p 0.10273794524109518
+full orbit paired page N 27 odd-even 0.02518481468551194 two sided p 0.0009799804003919922
+regular 24 excluded [0, 1, 12, 17, 28]
+lag 1 page parity 0 identity,negation,inverse,negative inverse,other [38, 183, 184, 171, 4762]
+lag 1 page parity 1 identity,negation,inverse,negative inverse,other [37, 185, 194, 189, 4759]
+lag 5 page parity 0 identity,negation,inverse,negative inverse,other [188, 185, 164, 185, 4529]
+lag 5 page parity 1 identity,negation,inverse,negative inverse,other [183, 184, 180, 181, 4552]
+lag 11 page parity 0 identity,negation,inverse,negative inverse,other [161, 169, 181, 203, 4409]
+lag 11 page parity 1 identity,negation,inverse,negative inverse,other [150, 195, 170, 170, 4447]
+lag 28 page parity 0 identity,negation,inverse,negative inverse,other [163, 177, 168, 152, 4091]
+lag 28 page parity 1 identity,negation,inverse,negative inverse,other [158, 155, 160, 168, 4094]

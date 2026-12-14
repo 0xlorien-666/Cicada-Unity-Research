@@ -1,0 +1,46 @@
+CALIBRATION: section, rune count, matches to archived decoder, exact round trip, active/skip/red counts
+0 184 184 True []
+1 515 515 True [(504, 11, 43)]
+  schedule mismatches: {'page_reset': 195, 'red_does_not_advance': 498, 'all_F_skip': 447, 'count_all_F': 401}
+2 157 157 True []
+3 778 778 True []
+4 755 755 True []
+5 319 319 True [(317, 2, 5)]
+  schedule mismatches: {'page_reset': 71, 'red_does_not_advance': 243, 'all_F_skip': 267, 'count_all_F': 229}
+6 89 89 True []
+16 85 85 True [(84, 1, 5)]
+  schedule mismatches: {'page_reset': 0, 'red_does_not_advance': 83, 'all_F_skip': 49, 'count_all_F': 29}
+17 95 95 True []
+total calibration 2977 2977
+p56 reverse-before vs reverse-after clock mismatches 84 85
+synthetic address/difference/key/reflection round trip PASS 308/308
+collision classes [(2, [('ᚠ', 0, 2, 0), ('ᛁ', 10, 31, 1), ('ᛞ', 23, 89, 3)]), (3, [('ᚢ', 1, 3, 0), ('ᛒ', 17, 61, 2)]), (13, [('ᚳ', 5, 13, 0), ('ᛗ', 19, 71, 2)]), (14, [('ᛈ', 13, 43, 1), ('ᚫ', 25, 101, 3)])]
+forbidden [4, 6, 26, 27, 28]
+GP+quotient injective True
+GP+index parity distinct 25
+GP+quotient parity distinct 25
+GP+quotient bit high distinct 28
+GP+either one bit at most 28
+all solved controls
+words, runes, ambiguous rune positions 736 2977 752
+residue_only uniquely determined words 282 log2 total candidate sequences 956.152
+word_index_parity uniquely determined words 325 log2 total candidate sequences 692.974
+exact_GP_sum uniquely determined words 618 log2 total candidate sequences 196.254
+exact_GP_and_index_sum uniquely determined words 670 log2 total candidate sequences 92.435
+oracle checksums are not supplied by the manuscript; this is a ceiling, not a decode
+encrypted solved controls
+words, runes, ambiguous rune positions 492 1881 461
+residue_only uniquely determined words 190 log2 total candidate sequences 598.466
+word_index_parity uniquely determined words 220 log2 total candidate sequences 414.331
+exact_GP_sum uniquely determined words 422 log2 total candidate sequences 96.309
+exact_GP_and_index_sum uniquely determined words 456 log2 total candidate sequences 45.51
+oracle checksums are not supplied by the manuscript; this is a ceiling, not a decode
+encrypted controls ciphertext GP sum == plaintext GP sum 3 492
+encrypted controls ciphertext index parity == plaintext index parity 275 492
+non-F residue + upper quotient bit distinct 28
+upper quotient bit equals index>=16 True
+quotient low bit determined by residue for non-F True
+known interrupts section 1 all printed F 25 designated 11 designated all F True
+known interrupts section 5 all printed F 5 designated 2 designated all F True
+known interrupts section 16 all printed F 5 designated 1 designated all F True
+upper bit still ambiguous positions (F/I) in solved corpus 232 of 2977

@@ -1,0 +1,12 @@
+invariant classes [(-1, [0]), (2, [1, 28]), (3, [5, 6, 23, 24]), (7, [4, 7, 22, 25]), (11, [8, 11, 18, 21]), (18, [9, 13, 16, 20]), (22, [3, 10, 19, 26]), (26, [2, 14, 15, 27]), (27, [12, 17])]
+raw within page lag 1 n 8745 hits 1106 null mean 1138.658 halves n/hits [(4539, 581), (4206, 525)] z -1.118 family p 0.9551
+raw within page lag 5 n 8367 hits 1079 null mean 1095.868 halves n/hits [(4350, 554), (4017, 525)] z -0.596 family p 0.9995
+raw within page lag 11 n 7852 hits 1064 null mean 1027.51 halves n/hits [(4084, 567), (3768, 497)] z 0.95 family p 0.9833
+raw within page lag 28 n 7531 hits 980 null mean 984.969 halves n/hits [(3932, 511), (3599, 469)] z -0.175 family p 1.0
+within word lag5 parity 0 n 697 hits 83 null mean 89.919 halves n/hits [(375, 44), (322, 39)] z -0.778 family p 0.99685
+within word lag5 parity 1 n 666 hits 83 null mean 88.152 halves n/hits [(348, 44), (318, 39)] z -0.595 family p 0.9995
+308 raw reflection n 207 hits 27 null mean 27.131 halves n/hits [(157, 21), (50, 6)] z -0.027 family p 1.0
+308 differential reflection n 233 hits 32 null mean 30.267 halves n/hits [(177, 28), (56, 4)] z 0.313 family p 1.0
+Cuneiform within corrected differential n 277 hits 37 null mean 35.821 halves n/hits [(171, 21), (106, 16)] z 0.217 family p 1.0
+Cuneiform seam corrected differential n 64 hits 7 null mean 8.375 halves n/hits [(16, 2), (48, 5)] z -0.468 family p 0.99995
+entropy rune 4.856503613708271 invariant 3.0637703129774487 conditional orientation 1.7927333007308222

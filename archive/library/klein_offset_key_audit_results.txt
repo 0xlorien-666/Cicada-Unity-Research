@@ -1,0 +1,32 @@
+Shift-corrected differential invariant, excluding equality and exceptional states. Parity-preserving class randomization. Three-model correction.
+Mobius 644 434 matches 52 null 56.27 family p 0.89441
+Cuneiform 504 337 matches 47 null 43.55 family p 0.94391
+Hollow 125 84 matches 13 null 11.308 family p 0.93441
+
+ uniform GP letters
+Mobius offset 24 pairs 644 nonzero 637
+ train half 0 N 306 321 weights add neg inv neginv [0.000e+00 9.992e-01 8.000e-04 0.000e+00] heldout gain bits -3.47054 conditional p 0.59534
+ train half 1 N 321 306 weights add neg inv neginv [0.4101 0.0017 0.2934 0.2949] heldout gain bits 0.34035 conditional p 0.23618
+Cuneiform offset 15 pairs 504 nonzero 495
+ train half 0 N 231 251 weights add neg inv neginv [3.000e-04 0.000e+00 9.997e-01 0.000e+00] heldout gain bits -1.76267 conditional p 0.65993
+ train half 1 N 251 231 weights add neg inv neginv [0.8924 0.0198 0.0054 0.0824] heldout gain bits -0.13705 conditional p 0.80362
+Hollow offset 12 pairs 125 nonzero 124
+ train half 0 N 51 55 weights add neg inv neginv [0.0781 0.0276 0.     0.8944] heldout gain bits -0.58597 conditional p 0.69453
+ train half 1 N 55 51 weights add neg inv neginv [0.     0.6524 0.3476 0.    ] heldout gain bits -0.25559 conditional p 0.50515
+
+ solved LP1 frequencies
+Mobius offset 24 pairs 644 nonzero 637
+ train half 0 N 306 321 weights add neg inv neginv [0.9167 0.0421 0.0354 0.0059] heldout gain bits 0.06448 conditional p 0.37936
+ train half 1 N 321 306 weights add neg inv neginv [0.8276 0.0205 0.1519 0.    ] heldout gain bits -0.10934 conditional p 0.44746
+Cuneiform offset 15 pairs 504 nonzero 495
+ train half 0 N 231 251 weights add neg inv neginv [7.352e-01 1.794e-01 8.500e-02 5.000e-04] heldout gain bits -0.5023 conditional p 0.51665
+ train half 1 N 251 231 weights add neg inv neginv [0.9259 0.0741 0.     0.    ] heldout gain bits 0.23908 conditional p 0.25557
+Hollow offset 12 pairs 125 nonzero 124
+ train half 0 N 51 55 weights add neg inv neginv [0.42 0.   0.   0.58] heldout gain bits 1.19492 conditional p 0.09139
+ train half 1 N 55 51 weights add neg inv neginv [0.     0.     0.3772 0.6228] heldout gain bits -0.00493 conditional p 0.29797
+Conditional null assumes iid plaintext residues and uniform shared key; conditioning on delta and nonzero movements does not preserve higher-order word correlations. Reverse split is sensitivity check, not independent confirmation.
+
+Oracle synthetic power at nominal 5% (correct alternative known, LP1 frequencies)
+Mobius pairs 321 negation/inversion/negative inversion power % [np.float64(100.0), np.float64(97.93), np.float64(97.4)]
+Cuneiform pairs 251 negation/inversion/negative inversion power % [np.float64(99.8), np.float64(92.0), np.float64(92.9)]
+Hollow pairs 55 negation/inversion/negative inversion power % [np.float64(72.13), np.float64(43.1), np.float64(44.77)]

@@ -1,0 +1,19 @@
+overlap control pool 43 8 355
+overlap control pool 55 7 257
+parity x doublet in five-step window x echo [no,yes] [[[949, 72], [32, 3]], [[959, 27], [31, 0]]]
+control means [[[951.148, 72.453], [29.852, 2.547]], [[959.078, 27.0], [30.922, 0.0]]]
+parity 0 overlap 3 expected 2.5467 two-sided randomization p 1
+parity 1 overlap 0 expected 0.0 two-sided randomization p 1
+U15 zone 0 parity 0 echo 4 of 31
+U15 zone 0 parity 1 echo 2 of 55
+U15 zone 1 parity 0 echo 1 of 49
+U15 zone 1 parity 1 echo 1 of 56
+U15 zone 2 parity 0 echo 8 of 62
+U15 zone 2 parity 1 echo 1 of 39
+U15 delay pairs 644 logLR uniform GP 7.981969333490651
+echo target N 9 contrast 0.02219885955861489 null mean -0.0037122475743272786 two-sided p 0.4730263486825659
+echo source N 2 contrast -0.10734874332881122 null mean -0.001233029332348224 two-sided p 0.18259087045647718
+doublet target or source N 7 contrast 0.02716047057801054 null mean -0.0016240381075723533 two-sided p 0.5294235288235588
+even word target N 328 contrast -0.007607954426305985 null mean -0.0033865717359421637 two-sided p 0.6227188640567971
+5 independent prime-difference sum distribution min max 0.034482724286271665 0.03448279734541486 uniform 0.034482758620689655 TV 2.7522012654296324e-07
+full linked windows in words on both sides 5 echo target 1 source 0 both 0
