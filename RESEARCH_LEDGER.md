@@ -26,10 +26,13 @@ No verified new LP2 plaintext. Read MASTER_HANDOFF.md for detailed methods and a
 | R21 | ESTABLISHED | Physical p50 is numeric-only; stream segment s≥50 maps to physical p=s+1. External image audit and exact 57-segment source cross-diff; data/LP2_PAGE_MAP.csv. | Independently audit glyph/line coordinates if needed; never reuse shifted metadata. |
 | R22 | OPEN | Original audio phase/quantization/codec analysis and section-dependent repeat/F variation. | Read later audio/exclusion/section frontier bundles; avoid treating codec artifacts as puzzle signals. |
 
+| R23 | EXPLORATORY | Community p16/p22 totient addressing; reproduced arithmetic and candidate fragments, but subsequence selection is underdetermined. Fixed literal p0–2 transfer did not yield convincing plaintext. | Independent rule for windows, addresses, masks and subsequence selection; parity-aware null and held-out prediction. |
+
 ## Restart discipline
 Every new experiment must cite the nearest IDs and say what new evidence or method makes it different. Add a new immutable research note with input version, parameters, search size, controls, heldout, output and interpretation. Update this ledger and START_HERE.md in the same session. Record even negative results; mark any missing artifacts. Repeated observations are constraints, not progress.
 
 ### Latest additions
 - R21 and R13: [page map and sensitivity audit](research/2026-12-14-page-map-tag-sensitivity.md). R21 mapping blocker resolved; R13 remains exploratory. Added [page map](data/LP2_PAGE_MAP.csv) and [reproduction script](scripts/tag_sensitivity.py).
 - R17: external red numeral and section-marker research is relevant; see crosswalk. Do not re-run red-only key guesses or numeric tag-as-key/hash/XOR searches already covered.
-- [Archive manifest](archive/MANIFEST.md): 15 migrated historical files; remaining binary dependencies missing.
+- [Verified historical archive](archive/VERIFIED_INDEX.md): 438 files at checkpoint; [recovery notes](archive/RECOVERY.md) identify remaining raw assets and ZIP dependencies.
+- R23: [Community totient-addressing audit](research/2026-12-14-community-totient-addressing.md). Do not present reproduced fragments as decrypted plaintext.
