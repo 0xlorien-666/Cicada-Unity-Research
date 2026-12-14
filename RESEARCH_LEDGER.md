@@ -28,16 +28,20 @@ No verified new LP2 plaintext. Read MASTER_HANDOFF.md for detailed methods and a
 
 | R23 | EXPLORATORY | Community p16/p22 totient addressing; reproduced arithmetic and candidate fragments, but subsequence selection is underdetermined. Fixed literal p0–2 transfer did not yield convincing plaintext. | Independent rule for windows, addresses, masks and subsequence selection; parity-aware null and held-out prediction. |
 
+| R24 | EXPLORATORY | Fixed totient lookup 29→22/17→15 distinct outputs; max fiber4; opening dual checksum 111/419 singles out 377–383 retrospectively. | Source-derived independent selector plus calibrated known pairs and blind new target; no extrapolated plaintext. |
+
 ## Restart discipline
 Every new experiment must cite the nearest IDs and say what new evidence or method makes it different. Add a new immutable research note with input version, parameters, search size, controls, heldout, output and interpretation. Update this ledger and START_HERE.md in the same session. Record even negative results; mark any missing artifacts. Repeated observations are constraints, not progress.
 
 ### Latest additions
 - R21 and R13: [page map and sensitivity audit](research/2026-12-14-page-map-tag-sensitivity.md). R21 mapping blocker resolved; R13 remains exploratory. Added [page map](data/LP2_PAGE_MAP.csv) and [reproduction script](scripts/tag_sensitivity.py).
 - R17: external red numeral and section-marker research is relevant; see crosswalk. Do not re-run red-only key guesses or numeric tag-as-key/hash/XOR searches already covered.
-- [Verified historical archive](archive/VERIFIED_INDEX.md): 438 files at checkpoint; [recovery notes](archive/RECOVERY.md) identify remaining raw assets and ZIP dependencies.
+- [Verified historical archive](archive/VERIFIED_INDEX.md): 628 files at checkpoint; [recovery notes](archive/RECOVERY.md) identify remaining raw assets and ZIP dependencies.
 - R23: [Community totient-addressing audit](research/2026-12-14-community-totient-addressing.md). Do not present reproduced fragments as decrypted plaintext.
 
 - R17/R18 bridge: [known-solution transfer](research/KNOWN_SOLUTION_TRANSFER.md). Use nine known sections as operation/clock controls. Fresh p56/p57 title checks passed, p56 inverse 85/85 (algebraic sanity), wrong clock differs in 29 positions. No predictive unsolved transfer yet. Proposed matrix words not verified.
 
 ### Tensor refresh
 - [R09/R03 anchor rectangle](research/2026-12-14-tensor-anchor-rectangle.md): complement has exact 53-dimensional additive-row/column freedom. Seven anchor cells constrain rank 6 and give one rectangle check. Observed 24, frozen LP1-detail prediction 18 mod29: exact frozen detail identity incompatible, irrespective of complement. No new plaintext. Do not retune on this anchor.
+
+- R24: [cross-thread constraint audit](research/2026-12-14-totient-fibers-cross-thread.md) and [reproduction](scripts/totient_fibers.py); [math map](math/METHOD_MAP.md), [import audit](archive/IMPORT_AUDIT.md), [uploaded-source crosswalk](external_research/UPLOADED_SOURCE_CROSSWALK.md).
