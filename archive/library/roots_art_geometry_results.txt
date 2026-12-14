@@ -1,0 +1,35 @@
+length 1729 baseline 89 page lengths [255 268 263 273 261 272 137]
+page image 8 (2400, 3600)
+page image 9 (2400, 3600)
+page image 10 (2400, 3600)
+page image 11 (2400, 3600)
+page image 12 (2400, 3600)
+page image 13 (2400, 3600)
+page image 14 (2400, 3600)
+tree mask overlap IoU against p8, direct and reflected
+8 1.0 0.06505
+9 0.04224 0.03274
+10 0.74956 0.06306
+11 0.04224 0.03274
+12 0.74956 0.06306
+13 0.04224 0.03274
+14 0.74956 0.06306
+all same side cycles 146 mixed 430
+reading orientations [('identity', 89), ('odd_line_reverse', 72), ('odd_page_reverse', 72), ('odd_line_order_reverse', 79), ('even_line_reverse', 72), ('all_line_reverse', 73)]
+geometry: opportunities, observed, null mean, upper tail, conditional match enrichment
+same side 868 49 28.866 7
+opposite side 860 40 28.247 194
+same page 246 12 8.19 1258
+same printed row 164 7 5.315 2864
+same rune column 79 3 2.594 4831
+same row and column 4 0 0.147 10000
+within one row 406 20 13.113 414
+within one column 235 9 7.554 3418
+reading orientation: observed, null mean, tail
+identity 89 57.113 2
+odd_line_reverse 72 57.162 314
+odd_page_reverse 72 57.045 304
+odd_line_order_reverse 79 57.024 29
+even_line_reverse 72 57.089 300
+all_line_reverse 73 57.152 240
+max orientation tail 3 / 10000
