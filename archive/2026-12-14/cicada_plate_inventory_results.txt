@@ -1,0 +1,7 @@
+lengths [262, 266, 201] total 729 GP 36781 F 34
+three least frequent LP2 [(12, np.int64(17)), (19, np.int64(18)), (24, np.int64(19))]
+identity missing LP2 counts [17, 25, 24]
+raw status 1 objective 18.000000000000075 lower bound 0.0 gap 1.0
+plate maps [(1, (1, 25)), (8, (28, 15)), (12, (1, 23)), (14, (1, 6)), (15, (1, 22))] excess 18.0 missing 71.0 mismatch bins [(3, 4), (4, 1), (8, 4), (12, 1), (16, 1), (17, 1), (22, 1), (24, 3), (26, 1), (27, 1)]
+decoded status 1 objective 21.000000000000167 lower bound 0.0 gap 1.0
+plate maps [(1, (1, 24)), (8, (1, 2)), (12, (1, 5)), (14, (28, 3)), (15, (28, 25))] excess 21.0 missing 74.0 mismatch bins [(5, 3), (9, 4), (10, 1), (13, 3), (18, 2), (22, 2), (24, 1), (27, 1), (28, 4)]
