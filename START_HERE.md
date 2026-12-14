@@ -57,3 +57,6 @@ Read [agent tooling crosswalk](research/AGENT_TOOLING_CROSSWALK.md), [research s
 
 ## Cuneiform and Sumerian/Babylonian research
 Read [Cuneiform and sexagesimal register](research/CUNEIFORM_SEXAGESIMAL_REGISTER.md) before p33–39 or base60 work. Fresh pinned transcription verifies 1680 total/1440 first six; previous numbered fold, gap, mirror, cross-field and Fourier experiments indexed, standalone Fourier result files and original glyph masks still outstanding. No new plaintext. Do not repeat previous negative sweeps.
+
+## Soundform / resonance branch
+Read [Soundform and resonance register](research/SOUNDFORM_RESONANCE_REGISTER.md). Original resonance ZIP recovered; historical reflecting-grid DCT results negative after family correction. Uploaded angle atlas exhibits approximate 180° symmetry, generator unknown. Original image and ZIP still outside Git; wave script/results absent at checked archive paths. Keep audio codec, physical sound fields, rendered shapes and abstract eigenmodes distinct. R22/R17.
