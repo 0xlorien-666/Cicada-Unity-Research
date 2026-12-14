@@ -63,3 +63,6 @@ Every new experiment must cite the nearest IDs and say what new evidence or meth
 
 ## Red operator source controls
 [Original image controls](research/2026-12-14-red-operator-source-controls.md): p3/33/56/57 full-resolution source images visually inspected; p33 lower first word confirmed three runes. Perthro top/bottom symmetry also appears on solved p57; reversing its five written lines changes93/95 indices, so universal literal flip fails. Red stippled marks appear at heading and body ends. Geometric metadata remains a candidate, no independently validated operator.
+
+## Red operator catalogue
+[Red operator catalogue](research/2026-12-14-red-operator-catalog.md) and [CSV](data/RED_OPERATOR_CATALOG.csv): all25 cap records, 15 LP2 caps source-image inspected; five qualitative V4 stabilizer types. Ac occurs in different known local cipher families, ruling out glyph-only classification. LP1 new image masks and directed destination/operand still outstanding. Repeated vine borders already documented; no independent evidence or new plaintext.
