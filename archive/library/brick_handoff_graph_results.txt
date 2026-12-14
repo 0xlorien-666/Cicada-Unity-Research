@@ -1,0 +1,58 @@
+Rune totals unsolved 12956 unsolved image pages 56 nonempty 55
+word sum 251 pages [1, 6, 18, 24, 30, 33, 35, 40, 41, 47] n 10 words 11 possible undirected edges 45
+word sum 257 pages [0, 1, 6, 10, 11, 31, 34, 36, 48] n 9 words 9 possible undirected edges 36
+word sum 449 pages [4, 19, 40, 44, 57] n 5 words 5 possible undirected edges 10
+word sum 503 pages [9, 20, 29] n 3 words 3 possible undirected edges 3
+All prime sums appearing on >=2 LP2 pages 92
+All sums appearing on >=2 pages 465
+All prime sums appearing on >=9 pages 25
+Prime sums with most page coverage [(18, 151), (14, 167), (13, 223), (13, 103), (12, 191), (12, 173), (11, 283), (11, 137), (11, 89), (10, 251), (10, 211), (10, 193), (10, 179), (10, 149), (10, 139)]
+All pair edges via any of four selected values 93
+section lengths [('Cross', 729), ('Spirals', 1145), ('Roots', 1729), ('Mobius', 1903), ('Mayfly', 1021), ('Wing', 1433), ('Cuneiform', 1680), ('Branches', 3008), ('Hollow', 308)] Parable clause sums [1259, 1031, 1229]
+clause 1259 section pair mean []
+clause 1031 section pair mean []
+clause 1229 section pair mean [('Cross', 'Roots')]
+clause pair means matching section lengths [(0, 1, 'Spirals')]
+boundary 4 offset 98 row,column (3, 11) CRT13,23,29 (7, 6, 11)
+boundary 5 offset 359 row,column (12, 11) CRT13,23,29 (8, 14, 11)
+boundary 6 offset 622 row,column (21, 13) CRT13,23,29 (11, 1, 13)
+boundary 7 offset 818 row,column (28, 6) CRT13,23,29 (12, 13, 6)
+boundary 8 offset 1026 row,column (35, 11) CRT13,23,29 (12, 14, 11)
+boundary 9 offset 1281 row,column (44, 5) CRT13,23,29 (7, 16, 5)
+boundary 10 offset 1549 row,column (53, 12) CRT13,23,29 (2, 8, 12)
+boundary 11 offset 1812 row,column (62, 14) CRT13,23,29 (5, 18, 14)
+boundary 12 offset 2085 row,column (71, 26) CRT13,23,29 (5, 15, 26)
+boundary 13 offset 2346 row,column (80, 26) CRT13,23,29 (6, 0, 26)
+boundary 14 offset 2618 row,column (90, 8) CRT13,23,29 (5, 19, 8)
+boundary 15 offset 2755 row,column (95, 0) CRT13,23,29 (12, 18, 0)
+boundary 16 offset 2914 row,column (100, 14) CRT13,23,29 (2, 16, 14)
+boundary 17 offset 3181 row,column (109, 20) CRT13,23,29 (9, 7, 20)
+boundary 18 offset 3454 row,column (119, 3) CRT13,23,29 (9, 4, 3)
+boundary 19 offset 3714 row,column (128, 2) CRT13,23,29 (9, 11, 2)
+boundary 20 offset 3985 row,column (137, 12) CRT13,23,29 (7, 6, 12)
+boundary 21 offset 4254 row,column (146, 20) CRT13,23,29 (3, 22, 20)
+boundary 22 offset 4527 row,column (156, 3) CRT13,23,29 (3, 19, 3)
+boundary 23 offset 4658 row,column (160, 18) CRT13,23,29 (4, 12, 18)
+boundary 24 offset 4871 row,column (167, 28) CRT13,23,29 (9, 18, 28)
+boundary 25 offset 5141 row,column (177, 8) CRT13,23,29 (6, 12, 8)
+boundary 26 offset 5414 row,column (186, 20) CRT13,23,29 (6, 9, 20)
+boundary 27 offset 5679 row,column (195, 24) CRT13,23,29 (11, 21, 24)
+boundary 28 offset 5913 row,column (203, 26) CRT13,23,29 (11, 2, 26)
+boundary 29 offset 6182 row,column (213, 5) CRT13,23,29 (7, 18, 5)
+boundary 30 offset 6459 row,column (222, 21) CRT13,23,29 (11, 19, 21)
+boundary 31 offset 6722 row,column (231, 23) CRT13,23,29 (1, 6, 23)
+boundary 32 offset 6991 row,column (241, 2) CRT13,23,29 (10, 22, 2)
+boundary 33 offset 7112 row,column (245, 7) CRT13,23,29 (1, 5, 7)
+boundary 34 offset 7326 row,column (252, 18) CRT13,23,29 (7, 12, 18)
+boundary 35 offset 7587 row,column (261, 18) CRT13,23,29 (8, 20, 18)
+boundary 36 offset 7858 row,column (270, 28) CRT13,23,29 (6, 15, 28)
+boundary 37 offset 8096 row,column (279, 5) CRT13,23,29 (10, 0, 5)
+boundary 38 offset 8324 row,column (287, 1) CRT13,23,29 (4, 21, 1)
+boundary 39 offset 8552 row,column (294, 26) CRT13,23,29 (11, 19, 26)
+page29 46 totals 14009 14011
+page total values repeated []
+headings [(0, 0, 13), (3, 729, 16), (3, 848, 3), (6, 1541, 11), (7, 1860, 14), (8, 1874, 12), (15, 3603, 9), (15, 3612, 11), (23, 5506, 16), (27, 6527, 19), (33, 7960, 10), (33, 8051, 8), (39, 9519, 3), (40, 9640, 8), (53, 12597, 51), (54, 12648, 9)]
+Parable length 95 step 2755
+all heading origins plus or minus Parable length times 29 hitting section start [(3, 848, 3, 1, 15)]
+span split at page15 2755 5916 rows (95, 204)
+Parable first95 row reductions [index sum, prime sum, XOR, Hollow selector] [4, 5, 4, 0] expected [3.10165, 3.1815, 3.2491, 2.6258] max null 0.57335
