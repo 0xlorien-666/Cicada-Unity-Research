@@ -28,3 +28,6 @@ Historical text/code/data migration substantially expanded; see archive/VERIFIED
 
 ## New community lead R23
 Read research/2026-12-14-community-totient-addressing.md. Arithmetic on physical pages 16 and 22 reproduced; candidate fragments are not verified plaintext. Literal transfer to six directed opening-page pairs yielded no convincing output. If pursuing this, freeze the source-derived window, mask, page transition and selection rule before testing a new target. GP−1 sends 28/29 symbols to even addresses; use a parity-aware null. Review historical roots, totient, prime-position and address experiments first.
+
+## Known-solution bridge
+Read research/KNOWN_SOLUTION_TRANSFER.md before testing operation selection. Fresh p56/p57 positive-control sanity checks passed; p56 fourth-F skip at zero-based index56 changes 29 decoded positions vs no skip. Use nine solved sections as controls, and treat proposed matrix words as unverified. See frontiers/ for audio/anchor checkpoints. Archive index now contains 468 historical entries plus five separately stored frontier notes; original binary bundles remain outside GitHub.
