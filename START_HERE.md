@@ -40,3 +40,5 @@ Read archive/IMPORT_AUDIT.md, archive/VERIFIED_INDEX.md, math/METHOD_MAP.md and 
 
 ## Higher-level research reference
 Read [Higher mathematics and symbolic crosswalk](research/HIGHER_MATH_AND_SYMBOLIC_CROSSWALK.md) before revisiting esoteric, projective, elliptic, zeta, magic-square, historical or symbolic operation hypotheses. Original numerical results are linked by filename. At this audit 628 historical files were observed; older index counts are snapshots. No newly verified plaintext. Symbolic analogies must produce an independent mathematical prediction before being treated as instructions.
+
+Read [Historical cryptography and esoteric source register](research/HISTORICAL_CRYPTOGRAPHY_REGISTER.md) before any Trithemius/Steganographia or comparative-text work. Direct Book III transfer remains unverified; historical registers already tested are documented there.
