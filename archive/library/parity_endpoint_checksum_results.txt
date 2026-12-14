@@ -1,0 +1,63 @@
+eligible words 340 interior echo words 37
+half x predictor(full,omit first,omit last) x parity x (no echo,echo)
+ [[[[75 16]
+   [72  5]]
+
+  [[70 11]
+   [77 10]]
+
+  [[85 12]
+   [62  9]]]
+
+
+ [[[76 11]
+   [80  5]]
+
+  [[91  5]
+   [65 11]]
+
+  [[85 10]
+   [71  6]]]]
+pooled
+ [[[151  27]
+  [152  10]]
+
+ [[161  16]
+  [142  21]]
+
+ [[170  22]
+  [133  15]]]
+heldout LL full,omit first,omit last [-114.60392106 -122.34233272 -118.54969167]
+full-vs-omit-first gain 7.738411666483941 rotation p 0.03644817759112044
+full-vs-omit-last gain 3.9457706146932594 rotation p 0.1800909954502275
+endpoint asymmetry omit-first minus omit-last -3.7926410517906817 two-sided reversal p 0.1289435528223589
+whole parity effect interior echo only, rates [0.15168539 0.0617284 ]
+fisher descriptive only SignificanceResult(statistic=np.float64(0.3679337231968811), pvalue=np.float64(0.008686768920846874))
+endpoint (first,last), whole parity, echo flag, endpoint parity counts
+ [[[[81 70]
+   [10 17]]
+
+  [[72 80]
+   [ 4  6]]]
+
+
+ [[[93 58]
+   [13 14]]
+
+  [[75 77]
+   [ 1  9]]]]
+length counts and interior echoes by parity:
+8 [[78, 5], [74, 2]]
+9 [[33, 6], [34, 4]]
+10 [[19, 7], [23, 2]]
+11 [[12, 2], [13, 1]]
+12 [[6, 4], [8, 0]]
+13 [[1, 2], [0, 1]]
+14 [[2, 1], [0, 0]]
+interior echo parity contrast 0.08995699819669858 rotation p 0.1103944802759862
+all words>=2 endpoint parity given remainder parity [[[766 698]
+  [718 647]]
+
+ [[751 688]
+  [728 662]]]
+heldout LL first,last [-1962.83583191 -1958.32759271] difference last-first 4.508239201908509 reversal p 0.3721813909304535
