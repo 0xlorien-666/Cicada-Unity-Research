@@ -1,0 +1,20 @@
+primitive roots [3, 2, 2]
+decorated permutation count 1729 permutation counts Counter({36: 11, 216: 6, 6: 6, 1: 1})
+distinct template maps 1296
+train0 heldout1 train1 heldout0 totals and model IDs [322, 278, 325, 255, 600, 580, 1048, 1101]
+holdout null means [269.169  266.9015] tails [ 577 1548] B 2000
+combined holdout 533 null mean 536.0705 tail 1122
+809 phase shifts [(1, 4), (1, 2), (1, 4)]
+direction 144 Hollow equal 2 Roots equal 29
+direction 172 Hollow equal 1 Roots equal 37
+direction 235 Hollow equal 2 Roots equal 29
+direction 438 Hollow equal 0 Roots equal 38
+direction 562 Hollow equal 1 Roots equal 50
+direction 638 Hollow equal 0 Roots equal 40
+direction 653 Hollow equal 3 Roots equal 43
+direction 666 Hollow equal 2 Roots equal 36
+direction 809 Hollow equal 0 Roots equal 73
+direction 828 Hollow equal 2 Roots equal 35
+direction 989 Hollow equal 2 Roots equal 50
+direction 1303 Hollow equal 1 Roots equal 44
+direction 1394 Hollow equal 3 Roots equal 38
