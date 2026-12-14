@@ -1,0 +1,6 @@
+LIBER PRIMUS FOLDING RESEARCH — HANDOFF
+All page numbers are LP2 zero-based. Source: supplied 58-page PDF.
+Goal: test whether artwork supplies registration points, creases or complementary shapes, then extract surviving or intersected runes and calculate Gematria Primus values.
+Prior images are exploratory outputs, not proof of decoding. Four-page stacks: (n,55-n,27-n,28+n), n=0..13. Test reflections, rotations, translations, insect and tree interlocking, and oversized rune subtraction. Five-dot pages 7,23,56 share reflected shapes; test the implied fourth orientation.
+New images: new_three_page_registration.png registers the three dot centroids with horizontal/vertical reflections; black=7, red=23, blue=56, purple=triple overlap. new_artwork_into_dots.png tests 0/90/180/270 degree rotations and translation of pages 14,53,55 onto page 7, using the ink centroid of the central lower region (x 251..749, y>950) as an exploratory anchor, not a verified insect landmark. Black=base, red=moving, purple=overlap. No scaling in calculations; montage reduced for display.
+Next: isolate actual insect landmarks and tree junctions, compare against fixed dot coordinates and random controls, then transcribe selected runes. Do not tune geometry to desired prime sums.
