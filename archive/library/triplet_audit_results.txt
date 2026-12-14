@@ -1,0 +1,40 @@
+
+GROUP LP1 raw
+triple counts Counter({'atomic': 184, 'line': 117, 'period': 74}) whole page exactly three blocks [] exact patterns [] four-block exact [] all-three Parable targets raw or fixed []
+7-centered nonduplicate candidate count 4
+SUMMARY Counter({'atomic': 184, 'line': 117, 'period': 74, 'matches': np.int64(0), '3matches': np.int64(0), 'samefixed': 0, 'exactshape': 0})
+
+GROUP LP1 solved
+triple counts Counter({'atomic': 184, 'line': 117, 'period': 74}) whole page exactly three blocks [] exact patterns [] four-block exact [] all-three Parable targets raw or fixed []
+7-centered nonduplicate candidate count 4
+SUMMARY Counter({'atomic': 184, 'line': 117, 'period': 74, 'matches': np.int64(0), '3matches': np.int64(0), 'samefixed': 0, 'exactshape': 0})
+
+GROUP LP2 unsolved
+triple counts Counter({'atomic': 621, 'line': 484, 'period': 112}) whole page exactly three blocks [((7, '0.jpg', 1, 'period'), (13, 141, 108), (662, 6936, 5758), (544, 6851, 5835)), ((9, '9.jpg', 1, 'period'), (19, 178, 71), (1175, 9488, 3668), (872, 8735, 3864)), ((9, '13.jpg', 1, 'period'), (17, 21, 234), (662, 1033, 12537), (1057, 1031, 11330)), ((10, '15.jpg', 1, 'period'), (9, 11, 139), (638, 430, 6840), (379, 575, 6970)), ((10, '18.jpg', 1, 'period'), (71, 115, 74), (3546, 6213, 4119), (3330, 5732, 4017)), ((11, '25.jpg', 1, 'period'), (39, 155, 79), (1891, 7790, 3891), (1915, 7923, 4067)), ((11, '26.jpg', 1, 'period'), (77, 117, 71), (4261, 5935, 3694), (3835, 5430, 3750)), ((13, '35.jpg', 1, 'period'), (42, 36, 193), (2125, 2490, 10102), (1709, 1577, 10191)), ((13, '37.jpg', 1, 'period'), (91, 98, 39), (4411, 5270, 2245), (4366, 5202, 1744)), ((14, '44.jpg', 1, 'period'), (51, 128, 94), (2752, 7265, 5086), (2304, 6373, 4592)), ((14, '49.jpg', 1, 'atomic'), (23, 22, 21), (1322, 1261, 1219), (996, 983, 1063)), ((14, '49.jpg', 1, 'line'), (23, 22, 21), (1322, 1261, 1219), (996, 983, 1063)), ((14, '53.jpg', 1, 'period'), (53, 75, 51), (2747, 3745, 2262), (2744, 4064, 2686))] exact patterns [((9, '13.jpg', 2, 'atomic'), (7, 14, 7), (355, 678, 279))] four-block exact [((9, '13.jpg', 2, 'atomic'), (355, 678, 279, 1229))] all-three Parable targets raw or fixed []
+7-centered nonduplicate candidate count 9
+candidate (9, '13.jpg', 2, 'atomic') (np.int64(17), np.int64(38), np.int64(45), np.int64(68)) (21, 7, 23) (1033, 279, 1229) fixed (1031, 250, 1229) two-target matches 1 full three 0 identity-sum solutions 1 params [[17, 5, 21]]
+candidate (14, '44.jpg', 2, 'atomic') (np.int64(23), np.int64(44), np.int64(51), np.int64(69)) (21, 7, 18) (1186, 273, 866) fixed (998, 346, 868) two-target matches 1 full three 0 identity-sum solutions 1 params [[19, 24, 16]]
+SUMMARY Counter({'atomic': 621, 'line': 484, 'period': 112, 'matches': np.int64(2), 'samefixed': 1, 'exactshape': 1, '3matches': np.int64(0)})
+
+GROUP LP2 solved
+triple counts Counter({'atomic': 10, 'line': 6, 'period': 4}) whole page exactly three blocks [] exact patterns [] four-block exact [] all-three Parable targets raw or fixed [((17, '57.jpg', 2, 'period'), (30, 30, 28), (1259, 1031, 1229), (1379, 1624, 1252))]
+7-centered nonduplicate candidate count 0
+SUMMARY Counter({'atomic': 10, 'line': 6, 'period': 4})
+
+math: Fibonacci mod29 sequence
+[0, 1, 1, 2, 3, 5, 8, 13, 21, 5, 26, 2, 28, 1] period 14 half period 7
+order 7 primitive roots [7, 16, 20, 23, 24, 25]
+order 14 primitive roots [4, 5, 6, 9, 13, 22]
+order 28 primitive roots [2, 3, 8, 10, 11, 14, 15, 18, 19, 21, 26, 27]
+LOCAL 13.jpg [21, 7, 23] (1033, 279, 1229) fixed (1031, 250, 1229) null 265 of 999
+  fit [17, 5, 21] transformed (1031, 250, 1229) fragment score raw/new -3.758188017241776 -3.782641876800556 page score raw/new -3.820414076853039 -3.8471474407642106 section score raw/new -3.8649579632703506 -3.8223280870451335
+LOCAL 14.jpg [21, 7, 16] (1032, 389, 902) fixed (999, 373, 792) null 14 of 999
+LOCAL 29.jpg [23, 7, 16] (1071, 433, 612) fixed (1149, 343, 585) null 25 of 999
+LOCAL 30.jpg [30, 7, 24] (1896, 539, 1035) fixed (1454, 247, 1472) null 36 of 999
+LOCAL 30.jpg [16, 7, 24] (866, 539, 1035) fixed (802, 247, 1472) null 10 of 999
+LOCAL 31.jpg [26, 7, 24] (1190, 441, 1104) fixed (1171, 387, 1106) null 129 of 999
+LOCAL 31.jpg [15, 7, 24] (661, 441, 1104) fixed (727, 387, 1106) null 24 of 999
+LOCAL 41.jpg [17, 7, 21] (713, 369, 1147) fixed (953, 363, 857) null 84 of 999
+LOCAL 44.jpg [21, 7, 18] (1186, 273, 866) fixed (998, 346, 868) null 48 of 999
+  fit [19, 24, 16] transformed (1229, 367, 1031) fragment score raw/new -3.7385850852803673 -3.884623077044194 page score raw/new -3.7807916148374963 -3.868291136306099 section score raw/new -3.8334173178175566 -3.8418461718987897
+SEARCHWIDE null counts >=2 119 >=1 495 mean 0.6356356356356356 fixed >=1 0

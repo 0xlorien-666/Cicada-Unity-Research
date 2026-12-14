@@ -1,0 +1,32 @@
+archive sha256 e4197198ff4edcdcd58f52d3710873584515e9d5d0a2041e7ff0768d7a63b104
+PAGE56 length 85 F positions (1-based) [36 48 52 57 75] line lengths [20, 19, 6, 22, 18] oracle checksums [ 916 1057  262  935  750]
+candidates 64000
+line 1 remaining 224
+line 2 remaining 16
+line 3 remaining 16
+line 4 remaining 2
+survivors [((1, -1, (np.int64(57),)), True), ((1, -1, (np.int64(57), np.int64(75))), False)]
+line 5 remaining 1
+survivors [((1, -1, (np.int64(57),)), True)]
+single checksum counts [224, 96, 544, 124, 143]
+pair 1 2 survivors 16
+pair 1 3 survivors 16
+pair 1 4 survivors 4
+pair 1 5 survivors 10
+pair 2 3 survivors 16
+pair 2 4 survivors 2
+pair 2 5 survivors 3
+pair 3 4 survivors 4
+pair 3 5 survivors 6
+pair 4 5 survivors 2
+ROOTS fragments [(21, 1033), (7, 279), (23, 1229)]
+self-derived targets matches [[1, 0]]
+Parable A,C targets 1031 1229 survivors 0 mappings [] B sums []
+Parable A,C targets 1031 1259 survivors 0 mappings [] B sums []
+Parable A,C targets 1229 1031 survivors 0 mappings [] B sums []
+Parable A,C targets 1229 1259 survivors 0 mappings [] B sums []
+Parable A,C targets 1259 1031 survivors 0 mappings [] B sums []
+Parable A,C targets 1259 1229 survivors 0 mappings [] B sums []
+frequency matrix rank 3 observed symbols 24
+equal nonzero columns [((np.int64(2), np.int64(0), np.int64(2)), [0, 26]), ((np.int64(0), np.int64(0), np.int64(1)), [6, 7, 15, 20, 22]), ((np.int64(1), np.int64(0), np.int64(0)), [8, 9, 11, 13, 24]), ((np.int64(0), np.int64(0), np.int64(2)), [12, 25])]
+minimum unique checksum subset size 3 subsets [(1, 4, 5), (2, 4, 5)]

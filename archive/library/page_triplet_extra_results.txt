@@ -1,0 +1,10 @@
+p53 split A B C [(21, 935, 264), (7, 575, 150), (23, 752, 220)]
+p53 reverse split [(21, 692, 201), (7, 487, 130), (23, 1083, 303)]
+p13 transformed str26 aligned matching positions [13 14 17 24 26 29 31 32 34 36]
+all windows fixed chosen mapping 12333 higher10 0 equal10 1 checksum matches [(4, 'the_loss_of_divinity_2.jpg', 126, 2), (4, 'the_loss_of_divinity_3.jpg', 58, 3), (4, 'the_loss_of_divinity_3.jpg', 125, 2), (9, '11.jpg', 66, 2), (9, '12.jpg', 2, 1), (12, '29.jpg', 69, 2), (14, '40.jpg', 138, 1), (14, '53.jpg', 129, 10)]
+reflection pairs count difference<=1 [(5, 52, 263, 263), (13, 44, 272, 273)]
+three symmetric page groups 19/20/19 and 20/18/20
+(19, 20, 19) [(4562, 235209), (4838, 249730), (3736, 191395)]
+(20, 18, 20) [(4833, 249124), (4339, 223304), (3964, 203906)]
+(7, 44, 7) [(1666, 86205), (10448, 538324), (1022, 51805)]
+LP1 whole pages triplets, equal outer count []

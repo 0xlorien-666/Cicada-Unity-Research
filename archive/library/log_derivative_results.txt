@@ -1,0 +1,32 @@
+Roundtrip: 280 vectors, lengths 1–28, all exact
+section 0 plain False lines 9 raw -3.7859 best -3.76539 model (True, True, 0) null 150 / 199
+section 0 plain True lines 9 raw -2.75852 best -3.7507 model (False, True, 1) null 199 / 199
+section 1 plain False lines 24 raw -3.84365 best -3.72151 model (True, True, 0) null 61 / 199
+section 1 plain True lines 24 raw -2.73084 best -3.74883 model (False, True, 0) null 199 / 199
+section 2 plain False lines 10 raw -2.8541 best -3.74416 model (True, True, 1) null 199 / 199
+section 2 plain True lines 10 raw -2.8541 best -3.74416 model (True, True, 1) null 199 / 199
+section 3 plain False lines 41 raw -3.7943 best -3.73476 model (True, True, 1) null 122 / 199
+section 3 plain True lines 41 raw -2.63609 best -3.6952 model (True, True, 1) null 199 / 199
+section 4 plain False lines 38 raw -2.75398 best -3.68748 model (True, True, 1) null 199 / 199
+section 4 plain True lines 38 raw -2.75398 best -3.68748 model (True, True, 1) null 199 / 199
+section 5 plain False lines 16 raw -3.90088 best -3.75327 model (False, False, 0) null 5 / 199
+section 5 plain True lines 16 raw -2.6389 best -3.74282 model (False, False, 1) null 199 / 199
+section 6 plain False lines 5 raw -2.57105 best -3.65765 model (True, True, 0) null 199 / 199
+section 6 plain True lines 5 raw -2.57105 best -3.65765 model (True, True, 0) null 199 / 199
+section 7 plain False lines 33 raw -3.85581 best -3.82778 model (False, True, 1) null 159 / 199
+section 8 plain False lines 55 raw -3.83627 best -3.77716 model (True, False, 1) null 136 / 199
+section 9 plain False lines 79 raw -3.86025 best -3.77789 model (True, True, 1) null 1 / 199
+section 10 plain False lines 86 raw -3.84762 best -3.77913 model (False, True, 0) null 10 / 199
+section 11 plain False lines 46 raw -3.79056 best -3.80338 model (False, False, 0) null 137 / 199
+section 12 plain False lines 65 raw -3.8041 best -3.78748 model (False, False, 1) null 132 / 199
+section 13 plain False lines 80 raw -3.82376 best -3.82705 model (False, True, 1) null 177 / 199
+section 14 plain False lines 135 raw -3.82759 best -3.81552 model (True, False, 0) null 109 / 199
+section 15 plain False lines 15 raw -3.75333 best -3.67548 model (False, True, 0) null 79 / 199
+section 16 plain False lines 5 raw -4.00473 best -3.70381 model (True, False, 0) null 13 / 199
+section 16 plain True lines 5 raw -2.71042 best -3.69919 model (True, True, 0) null 199 / 199
+section 17 plain False lines 5 raw -2.64176 best -3.67162 model (True, False, 0) null 199 / 199
+section 17 plain True lines 5 raw -2.64176 best -3.67162 model (True, False, 0) null 199 / 199
+focus raw -3.972228029124068 model scores [-3.6505687324052682, -3.81113805278724, -3.7019076589700997, -4.034949889813214, -4.0298783591832965, -4.084144388688602, -3.955510507492323, -3.821882027768254] sums [1273, 1123, 1149, 1164, 1259, 1281, 1036, 1038]
+focus checksum preserved 0 of 8
+artwork raw skeleton endpoints 84 top/bottom relative to page midpoint 45 39
+endpoint coordinates [(550, 188), (581, 205), (540, 212), (605, 221), (600, 222), (588, 223), (594, 224), (562, 227), (597, 227), (528, 228), (615, 228), (595, 231), (611, 231), (624, 233), (568, 246), (555, 248), (567, 248), (566, 253), (565, 255), (562, 273), (561, 277), (561, 305), (562, 330), (562, 332), (562, 343), (562, 344), (537, 359), (561, 359), (561, 367), (546, 369), (551, 370), (548, 373), (552, 387), (554, 393), (555, 397), (562, 398), (581, 398), (557, 401), (562, 401), (558, 405), (584, 405), (580, 421), (579, 423), (575, 429), (575, 430), (561, 527), (562, 537), (551, 569), (545, 573), (544, 580), (544, 581), (563, 593), (563, 600), (562, 605), (562, 611), (562, 615), (577, 617), (579, 621), (587, 629), (559, 656), (558, 663), (558, 682), (559, 685), (582, 738), (583, 740), (583, 744), (584, 747), (496, 751), (618, 751), (616, 757), (607, 760), (504, 765), (585, 765), (585, 768), (603, 768), (510, 769), (585, 769), (561, 771), (591, 773), (548, 774), (574, 774), (537, 775), (527, 777), (542, 780)]

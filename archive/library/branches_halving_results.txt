@@ -1,0 +1,12 @@
+cycles [21, 5, 19, 1, 11, 8, 2, 13, 12, 10, 6] [7, 0, 9, 4, 17, 20, 3, 15, 16, 18, 22]
+models 24 focus raw [-3.97222803 -3.40060156 -3.80929575] joint best (12, 1, False, 0) [-3.50222383 -3.5151898  -3.79397347] target best (12, 1, False, 0) [-3.50222383 -3.5151898  -3.79397347]
+sums [1229 1142 1212] [1229 1142 1212]
+null joint 4222 10000 focus 1938 10000
+other Branches n 14 raw mean -3.9268904351916234 fixed joint rule mean -3.823532832001238 improved 9
+other unsolved n 128 raw mean -3.8386253801746877 fixed joint rule mean -3.8316785801534503 improved 68
+solved plaintext n 21 raw mean -2.5225268427796532 fixed joint rule mean -3.3730946565828837 improved 0
+roots mod29 of 196 [14, 15]
+roots mod29 of 49 [7, 22]
+prime indices [(1033, 174), (1229, 201)]
+gap sum 279 gap F 0 whole span length 51
+paired weave 32 raw -3.8343913700661316 best -3.639961055404747 (True, True, 'middle', False, 'middle') null 9589 10000

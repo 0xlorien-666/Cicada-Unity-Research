@@ -1,0 +1,23 @@
+Leave-one-page-out selected rules and improvement per adjacent pair:
+8 (False, False, 1) 0.01624
+9 (False, False, 0) 0.06735
+10 (True, True, 1) 0.10546
+11 (True, True, 1) 0.08544
+12 (True, True, 1) -0.05176
+13 (True, True, 1) -0.03552
+14 (True, True, 1) 0.11647
+LOPO aggregate 0.03816847030166796 null >= 157 / 999
+focus sums original 1229 1033 279
+focus 1259 control any variant 193 /10000; any nine targets 678 /10000
+geometry 100 0 raw endpoints 84 upper lower 45 39
+geometry 100 1 raw endpoints 77 upper lower 40 37
+geometry 100 2 raw endpoints 64 upper lower 30 34
+geometry 140 0 raw endpoints 65 upper lower 38 27
+geometry 140 1 raw endpoints 59 upper lower 32 27
+geometry 140 2 raw endpoints 51 upper lower 27 24
+geometry 180 0 raw endpoints 51 upper lower 28 23
+geometry 180 1 raw endpoints 45 upper lower 23 22
+geometry 180 2 raw endpoints 41 upper lower 20 21
+geometry 210 0 raw endpoints 44 upper lower 23 21
+geometry 210 1 raw endpoints 38 upper lower 17 21
+geometry 210 2 raw endpoints 35 upper lower 15 20
