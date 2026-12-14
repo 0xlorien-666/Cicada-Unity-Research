@@ -1,0 +1,348 @@
+{
+  "sections": [
+    {
+      "section": "007_sign_post_cross",
+      "pages": 3,
+      "persistent_pixels": 2782
+    },
+    {
+      "section": "008_spirals",
+      "pages": 5,
+      "persistent_pixels": 342
+    },
+    {
+      "section": "009_branches",
+      "pages": 7,
+      "persistent_pixels": 152
+    },
+    {
+      "section": "010_mobius",
+      "pages": 8,
+      "persistent_pixels": 0
+    },
+    {
+      "section": "011_mayfly",
+      "pages": 4,
+      "persistent_pixels": 179
+    },
+    {
+      "section": "012_wing_tree",
+      "pages": 6,
+      "persistent_pixels": 0
+    },
+    {
+      "section": "013_cuneiform",
+      "pages": 7,
+      "persistent_pixels": 0
+    },
+    {
+      "section": "014_spiral_branches",
+      "pages": 14,
+      "persistent_pixels": 1023
+    },
+    {
+      "section": "015_hollow",
+      "pages": 2,
+      "persistent_pixels": 1023
+    },
+    {
+      "section": "016_an_end",
+      "pages": 1,
+      "persistent_pixels": 0
+    },
+    {
+      "section": "017_parable",
+      "pages": 1,
+      "persistent_pixels": 0
+    }
+  ],
+  "pairwise": [
+    [
+      1.0,
+      "spiral_branches",
+      "hollow"
+    ],
+    [
+      0.08807549327995425,
+      "sign_post_cross",
+      "spiral_branches"
+    ],
+    [
+      0.08807549327995425,
+      "sign_post_cross",
+      "hollow"
+    ],
+    [
+      0.027613412228796843,
+      "spirals",
+      "mayfly"
+    ],
+    [
+      0.024934383202099737,
+      "sign_post_cross",
+      "spirals"
+    ],
+    [
+      0.023238380809595203,
+      "spirals",
+      "spiral_branches"
+    ],
+    [
+      0.023238380809595203,
+      "spirals",
+      "hollow"
+    ],
+    [
+      0.023151347615756736,
+      "sign_post_cross",
+      "mayfly"
+    ],
+    [
+      0.021240441801189464,
+      "mayfly",
+      "spiral_branches"
+    ],
+    [
+      0.021240441801189464,
+      "mayfly",
+      "hollow"
+    ],
+    [
+      0.020851433536055605,
+      "branches",
+      "spiral_branches"
+    ],
+    [
+      0.020851433536055605,
+      "branches",
+      "hollow"
+    ],
+    [
+      0.02066115702479339,
+      "spirals",
+      "branches"
+    ],
+    [
+      0.017337031900138695,
+      "sign_post_cross",
+      "branches"
+    ],
+    [
+      0.012232415902140673,
+      "branches",
+      "mayfly"
+    ],
+    [
+      0.0,
+      "wing_tree",
+      "spiral_branches"
+    ],
+    [
+      0.0,
+      "wing_tree",
+      "parable"
+    ],
+    [
+      0.0,
+      "wing_tree",
+      "hollow"
+    ],
+    [
+      0.0,
+      "wing_tree",
+      "cuneiform"
+    ],
+    [
+      0.0,
+      "wing_tree",
+      "an_end"
+    ],
+    [
+      0.0,
+      "spirals",
+      "wing_tree"
+    ],
+    [
+      0.0,
+      "spirals",
+      "parable"
+    ],
+    [
+      0.0,
+      "spirals",
+      "mobius"
+    ],
+    [
+      0.0,
+      "spirals",
+      "cuneiform"
+    ],
+    [
+      0.0,
+      "spirals",
+      "an_end"
+    ],
+    [
+      0.0,
+      "spiral_branches",
+      "parable"
+    ],
+    [
+      0.0,
+      "spiral_branches",
+      "an_end"
+    ],
+    [
+      0.0,
+      "sign_post_cross",
+      "wing_tree"
+    ],
+    [
+      0.0,
+      "sign_post_cross",
+      "parable"
+    ],
+    [
+      0.0,
+      "sign_post_cross",
+      "mobius"
+    ],
+    [
+      0.0,
+      "sign_post_cross",
+      "cuneiform"
+    ],
+    [
+      0.0,
+      "sign_post_cross",
+      "an_end"
+    ],
+    [
+      0.0,
+      "mobius",
+      "wing_tree"
+    ],
+    [
+      0.0,
+      "mobius",
+      "spiral_branches"
+    ],
+    [
+      0.0,
+      "mobius",
+      "parable"
+    ],
+    [
+      0.0,
+      "mobius",
+      "mayfly"
+    ],
+    [
+      0.0,
+      "mobius",
+      "hollow"
+    ],
+    [
+      0.0,
+      "mobius",
+      "cuneiform"
+    ],
+    [
+      0.0,
+      "mobius",
+      "an_end"
+    ],
+    [
+      0.0,
+      "mayfly",
+      "wing_tree"
+    ],
+    [
+      0.0,
+      "mayfly",
+      "parable"
+    ],
+    [
+      0.0,
+      "mayfly",
+      "cuneiform"
+    ],
+    [
+      0.0,
+      "mayfly",
+      "an_end"
+    ],
+    [
+      0.0,
+      "hollow",
+      "parable"
+    ],
+    [
+      0.0,
+      "hollow",
+      "an_end"
+    ],
+    [
+      0.0,
+      "cuneiform",
+      "spiral_branches"
+    ],
+    [
+      0.0,
+      "cuneiform",
+      "parable"
+    ],
+    [
+      0.0,
+      "cuneiform",
+      "hollow"
+    ],
+    [
+      0.0,
+      "cuneiform",
+      "an_end"
+    ],
+    [
+      0.0,
+      "branches",
+      "wing_tree"
+    ],
+    [
+      0.0,
+      "branches",
+      "parable"
+    ],
+    [
+      0.0,
+      "branches",
+      "mobius"
+    ],
+    [
+      0.0,
+      "branches",
+      "cuneiform"
+    ],
+    [
+      0.0,
+      "branches",
+      "an_end"
+    ],
+    [
+      0.0,
+      "an_end",
+      "parable"
+    ]
+  ],
+  "adjacent": [
+    0.024934383202099737,
+    0.02066115702479339,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0
+  ]
+}
