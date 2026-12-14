@@ -1,0 +1,5 @@
+p6 p7 split 114 194 Hollow 232 76 GP sums 16335 15876 index sums 4487 4367 F positions [ 43  75 139] [ 42  66 196 248 258 274]
+models 120 best (14, 22, 'left right', 'id') 23
+direct identity 6 half-turn 8
+selected using p54 (14, 22, 'up down', 'atbash') p54 18 p55 2
+family p 0.0392960703929607 holdout p 0.7338266173382662 expected heldout 2.5794
