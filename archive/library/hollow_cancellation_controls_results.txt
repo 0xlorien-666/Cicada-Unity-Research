@@ -1,0 +1,6 @@
+rune lengths 232 76 core zeros 0
+exact conditional all distinct given 13 matches 0.07580439748070146 max distinct possible 25 possible repeated matches by symbol [(1, 4, 4), (5, 4, 2), (6, 5, 4), (9, 2, 2), (10, 2, 3), (12, 2, 2), (13, 2, 3), (14, 3, 3), (15, 3, 2), (16, 2, 3), (19, 2, 3), (20, 4, 3), (21, 2, 3), (22, 3, 3), (24, 3, 2), (25, 2, 2), (28, 3, 2)]
+conditional exact event numerator 4.423397172441451e-08
+full lag controls page max>=18 2301 5000 fixed88>=18 2 5000 max mean 17.5496 fixed mean 7.5002
+full lag controls local29 max>=18 2334 5000 fixed88>=18 1 5000 max mean 17.5816 fixed mean 7.486
+residual affine language row shuffle holdout -1.971629489352287 null mean -2.454450836304662 tail 1059 5000

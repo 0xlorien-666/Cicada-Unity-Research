@@ -1,0 +1,19 @@
+verified-prefix lengths and F positions for dot pages:
+7 62 [24] rune at page index 1
+23 213 [44, 104, 119, 132, 169, 186, 208] rune at page index 28
+56 85 [35, 47, 51, 56, 74] rune at page index 0
+57 0 [] rune at page index unavailable
+unsolved exact zero-based page address:
+offset -1 eligible 33 F hits []
+offset 0 eligible 34 F hits [27]
+offset 1 eligible 34 F hits []
+F interrupt adjacent prime ordinals / values / shifts [(55, 257, 24), (56, 263, 1), (57, 269, 7), (58, 271, 9)]
+known F index 56: physical ordinal 57, active step before/after 56 56
+orientation H trials 120 best total 19 best training 10 held-out range 8 9 exact count 0
+orientation V trials 120 best total 19 best training 10 held-out range 8 9 exact count 0
+orientation HV trials 120 best total 84 best training 42 held-out range 42 42 exact count 60
+distinct alphabet maps 23
+exact models examples [(5, 6, 0, 'HV', 1, 42, 42, 84), (5, 6, 1, 'HV', 1, 42, 42, 84), (5, 6, 2, 'HV', 1, 42, 42, 84), (5, 6, 3, 'HV', 1, 42, 42, 84), (5, 6, 4, 'HV', 1, 42, 42, 84), (5, 6, 5, 'HV', 1, 42, 42, 84), (5, 6, 6, 'HV', 1, 42, 42, 84), (5, 6, 7, 'HV', 1, 42, 42, 84), (5, 6, 8, 'HV', 1, 42, 42, 84), (5, 6, 9, 'HV', 1, 42, 42, 84)]
+HV and VH y-intercepts 3254.6608 4093.3759999999997 difference 838.7152 H squared displacement -838.7152
+p56 F glyph centers [[1601.0, 918.0], [746.5, 1946.5], [973.0, 1946.5], [1213.5, 1946.5], [1035.0, 2134.5]]
+five F vs five dots best normalized similarity 0.836009 controls >= observed 8396 of 10000 control median 0.944585

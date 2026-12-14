@@ -1,0 +1,30 @@
+rune lengths 232 76 core zeros 0
+grid ranks mod29 16 8 8
+grid bitplane ranks GF2 [15, 16, 16, 16, 15, 15, 15, 16]
+best affine train/holdout [(11, 4, 'interleaved', 2, (np.int64(13), np.int64(19)), 2), (11, 2, '16x16', 1, (np.int64(27), np.int64(27)), 28), (10, 3, 'printed left/right', 1, (np.int64(17), np.int64(17)), 5), (10, 1, 'printed left/right', 3, (np.int64(13), np.int64(10)), 26), (10, 1, 'interleaved', 3, (np.int64(1), np.int64(1)), 23), (10, 1, 'interleaved', 1, (np.int64(25), np.int64(0)), 3), (10, 1, '16x16', 3, (np.int64(2), np.int64(6)), 8), (9, 6, 'interleaved', 0, (np.int64(4), np.int64(16)), 2), (9, 2, 'printed left/right', 0, (np.int64(5), np.int64(12)), 7), (9, 2, '16x16', 2, (np.int64(17), np.int64(21)), 5), (9, 0, 'printed left/right', 2, (np.int64(20), np.int64(8)), 8), (9, 0, '16x16', 0, (np.int64(20), np.int64(4)), 2)]
+missing bits 0 1 completion counts [1, 4, 4, 4, 4, 4, 4, 4] unique patterns 1
+missing bits 0 2 completion counts [2, 3, 4, 4, 4, 4, 4, 4] unique patterns 0
+missing bits 0 3 completion counts [2, 3, 4, 4, 4, 4, 4, 4] unique patterns 0
+missing bits 0 4 completion counts [2, 3, 4, 4, 4, 4, 4, 4] unique patterns 0
+missing bits 1 2 completion counts [2, 3, 4, 4, 4, 4, 4, 4] unique patterns 0
+missing bits 1 3 completion counts [2, 3, 4, 4, 4, 4, 4, 4] unique patterns 0
+missing bits 1 4 completion counts [2, 3, 4, 4, 4, 4, 4, 4] unique patterns 0
+missing bits 2 3 completion counts [3, 3, 3, 4, 4, 4, 4, 4] unique patterns 0
+missing bits 2 4 completion counts [3, 3, 3, 4, 4, 4, 4, 4] unique patterns 0
+missing bits 3 4 completion counts [3, 3, 3, 4, 4, 4, 4, 4] unique patterns 0
+core rank 8 joined ranks 16 15
+grid row/column totals mod29 [11 11 19 18  8  1  9 27 10  0  3 13 14 23 19 21] [23 22 26  0 10 22 17 17  8 14  6  1  1 12 24  4]
+literal folds: matches out of 128, max over four core orientations and five operations
+top/bottom (12, 3, 3) unique modulo128 76 77
+top/bottom mirrored (9, 2, 3) unique modulo128 76 77
+left/right (8, 2, 0) unique modulo128 78 77
+left/right mirrored (9, 1, 1) unique modulo128 78 77
+alternating rows (7, 3, 3) unique modulo128 80 83
+alternating columns (8, 2, 1) unique modulo128 77 80
+factor layouts with area128 after 3 layers [(14, 22), (22, 14)]
+F addresses [41, 65, 195, 247, 257, 273]
+128 core 13/64 multiplier matches 1
+reverse core same relation 13
+row inventory shuffle lower half rank deficiency / either [104 221] 3000
+matched addresses (reverse core) [6, 13, 16, 17, 18, 24, 33, 34, 36, 39, 44, 51, 61]
+matched pairs [(21, 16), (2, 25), (14, 1), (19, 20), (10, 9), (17, 24), (5, 19), (7, 15), (18, 22), (26, 6), (23, 12), (22, 14), (9, 11)]

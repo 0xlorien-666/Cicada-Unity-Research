@@ -1,0 +1,19 @@
+rune lengths 232 76 core zeros 0
+core matches [6, 13, 16, 17, 18, 24, 33, 34, 36, 39, 44, 51, 61]
+tree masks fixed (225, 'filled', 'rot0') 3 best (210, 'outline', 'rot270 flip') 5 unique masks 32
+fixed exact tail 0.523867642069826 best unadjusted 0.08010258313157981
+mask family null tail 64618 100000 mean max 4.89286
+fixed curl zero 0 of49
+curl family max 4 tail 2353 3000
+harmonic 1 12 20 index rank 240 zero residual 5 match 5
+harmonic 1 12 20 GP rank 240 zero residual 8 match 19
+harmonic 2 10 18 index rank 180 zero residual 4 match 4
+harmonic 2 10 18 GP rank 180 zero residual 7 match 5
+harmonic 3 8 16 index rank 128 zero residual 3 match 2
+harmonic 3 8 16 GP rank 128 zero residual 6 match 7
+harmonic 4 6 14 index rank 82 zero residual 1 match None
+harmonic 4 6 14 GP rank 82 zero residual 3 match None
+harmonic 5 4 12 index rank 48 zero residual 0 match 1
+harmonic 5 4 12 GP rank 48 zero residual 1 match 2
+harmonic 6 2 10 index rank 20 zero residual 0 match 1
+harmonic 6 2 10 GP rank 20 zero residual 1 match 0

@@ -1,0 +1,22 @@
+rune lengths 232 76 core zeros 0
+core hits 13
+PGL 24360 max all 13 matrix [1, 0, 0, 14]
+PGL nonhit train/test size 25 26 score 6 3 ties 3 test tie range 0 3 matrix [1, 0, 8, 6]
+PGL null train/test means [6.278 0.828] tails 483 24 500
+cross section windows 4687 pages 52
+cross A (8, 0, 1, 16) (12, 5, 78) reverse False
+cross B (9, 1, 27, 22) (35, 0, 24) reverse False
+cross residual (9, 0, 28, 12) (28, 4, 45) reverse False
+cross residual null mean train/test [8.8  1.04] tails 65 100 100
+art threshold 200 regions 4
+art threshold 210 regions 16
+art threshold 220 regions 17
+art threshold 230 regions 15
+art threshold 240 regions 16
+art matched reference 200 IoU>=.5 4 IoU>=.8 0
+art matched reference 210 IoU>=.5 12 IoU>=.8 11
+art matched reference 220 IoU>=.5 17 IoU>=.8 17
+art matched reference 230 IoU>=.5 14 IoU>=.8 13
+art matched reference 240 IoU>=.5 11 IoU>=.8 4
+stable regions 3 of 17
+core graph vertices 26 edges 13 free dimensions 115

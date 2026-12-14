@@ -1,0 +1,43 @@
+Wisdom block Matrix([[1033, 0, 0, 0, 0], [0, -259, -413, 0, 0], [0, 124, 259, 0, 0], [0, 0, 0, 121, 7], [0, 0, 0, 348, -121]]) 
+ even det -15869 odd det -17077 
+ mod29 Matrix([[2, 22], [8, 27]]) Matrix([[5, 7], [0, 24]]) det mod29 23 4
+char polys lambda**2 - 15869 lambda**2 - 17077
+Instruction block Matrix([[3301, 0, 0, 0, 0], [0, 776, 965, 0, 0], [0, -593, -776, 0, 0], [0, 0, 0, -532, 1033], [0, 0, 0, -867, 532]]) 
+ even det -29931 odd det 612587 
+ mod29 Matrix([[22, 8], [16, 7]]) Matrix([[19, 18], [3, 10]]) det mod29 26 20
+char polys lambda**2 - 29931 lambda**2 + 612587
+Audio block Matrix([[1033, 0, 0, 0, 0, 0, 0], [0, -192, 12, -117, 0, 0, 0], [0, 264, 227, 213, 0, 0, 0], [0, 243, 27, -35, 0, 0, 0], [0, 0, 0, 0, -174, 358, 209], [0, 0, 0, 0, 344, 125, -279], [0, 0, 0, 0, 441, 209, 49]]) 
+ even det 8981481 odd det -57789135 
+ mod29 Matrix([[11, 12, 28], [3, 24, 10], [11, 27, 23]]) Matrix([[0, 10, 6], [25, 9, 11], [6, 6, 20]]) det mod29 7 6
+char polys lambda**3 - 25297*lambda - 8981481 lambda**3 - 181161*lambda + 57789135
+even squares Matrix([[15869, 0], [0, 15869]]) Matrix([[29931, 0], [0, 29931]]) anticommutator Matrix([[-37399, 0], [0, -37399]]) commutator Matrix([[125249, 141106], [-114726, -125249]]) prod Matrix([[43925, 70553], [-57363, -81324]]) mod29 Matrix([[19, 25], [28, 21]])
+scalar values mod29 6 3 11
+rank span 4 det span mod29 9
+projective group size 56 product order 28
+odd squares Matrix([[17077, 0], [0, 17077]]) Matrix([[-612587, 0], [0, -612587]]) anticommutator Matrix([[224671, 0], [0, 224671]]) commutator Matrix([[-365553, 257434], [-160458, 365553]]) prod Matrix([[-70441, 128717], [-80229, 295112]]) mod29 Matrix([[0, 15], [14, 8]])
+scalar values mod29 25 9 8
+rank span 4 det span mod29 24
+projective group size 28 product order 14
+even projective cycles U*V [[0, 15, 13, 5, 22, 21, 29, 10, 9, 26, 18, 16, 2, 14, 25, 20, 28, 24, 4, 23, 1, 8, 27, 7, 3, 11, 6, 17], [12], [19]]
+odd projective cycles U*V [[0, 20, 7, 13, 10, 5, 8, 11, 6, 3, 9, 25, 16, 29], [1, 2, 27, 21, 23, 4, 17, 28, 12, 22, 24, 18, 14, 15], [19], [26]]
+Random projective product orders [(1, 25), (2, 666), (3, 756), (4, 679), (5, 1352), (6, 694), (7, 2046), (10, 1381), (14, 2129), (15, 2810), (28, 4039), (29, 690), (30, 2733)] N 20000
+P(order28) 0.20195 P(order14) 0.10645 joint if independent 0.0214975775
+montage pair 1 5 normalized pixel error 0.153
+montage pair 2 6 normalized pixel error 0.264
+montage pair 3 7 normalized pixel error 0.244
+montage pair 4 8 normalized pixel error 0.263
+montage pair 9 11 normalized pixel error 0.178
+montage pair 10 12 normalized pixel error 0.234
+montage pair 13 15 normalized pixel error 0.178
+montage pair 14 16 normalized pixel error 0.235
+median pairwise montage error 0.6848744529390705
+Audio even projective order 70 characteristic polynomial mod29 (lambda + 5)*(lambda**2 - 5*lambda - 13)
+Audio odd projective order 280 characteristic polynomial mod29 (lambda - 8)*(lambda**2 + 8*lambda + 8)
+page56 active control 84 correct 84
+page56 additional block Wisdom even best active matches/84 5
+page56 additional block Wisdom odd best active matches/84 7
+page56 additional block Instruction even best active matches/84 6
+page56 additional block Instruction odd best active matches/84 5
+page56 additional block Audio even best active matches/84 6
+page56 additional block Audio odd best active matches/84 5
+Audio control 3000 order70 118 order280 222 orders dividing280 895 hist [(3, 109), (14, 107), (28, 354), (35, 94), (67, 106), (70, 118), (105, 89), (120, 105), (168, 106), (210, 107), (280, 222), (420, 216), (812, 89), (840, 294), (871, 884)]

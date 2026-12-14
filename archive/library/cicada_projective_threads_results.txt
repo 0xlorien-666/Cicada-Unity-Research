@@ -1,0 +1,24 @@
+even matrix [[11 12 28]
+ [ 3 24 10]
+ [11 27 23]] cycles Counter({70: 12, 5: 6, 1: 1}) fixed [(np.int64(1), np.int64(10), np.int64(20))] invariant line coefficients [(np.int64(1), np.int64(21), np.int64(6))] charpoly (lambda + 5)*(lambda**2 - 5*lambda - 13)
+odd matrix [[ 0 10  6]
+ [25  9 11]
+ [ 6  6 20]] cycles Counter({280: 3, 10: 3, 1: 1}) fixed [(np.int64(1), np.int64(14), np.int64(7))] invariant line coefficients [(np.int64(1), np.int64(8), np.int64(26))] charpoly (lambda - 8)*(lambda**2 + 8*lambda + 8)
+EO matrix [[ 4  9  4]
+ [22 16 18]
+ [ 1 27 11]] cycles Counter({871: 1}) fixed [] invariant line coefficients [] charpoly lambda**3 - 2*lambda**2 + 2*lambda - 13
+OE matrix [[ 9 25  6]
+ [17  1 28]
+ [14  2 21]] cycles Counter({871: 1}) fixed [] invariant line coefficients [] charpoly lambda**3 - 2*lambda**2 + 2*lambda - 13
+orientation common fixed point grid: counts
+[1, 1, 0, 0]
+[1, 1, 0, 0]
+[0, 0, 0, 0]
+[0, 0, 0, 0]
+random traceless pairs 30000 Singer 8986 0.2995333333333333
+relative conjugation control 30000 Singer 9159 0.3053
+key candidates 390208 full best 16 (('EO', 'forward', 2, ('O', 'T'), 0, 'wheel'), 361, 9, 7) training best 10 held-out scores Counter({0: 2, 1: 1, 2: 1}) ties 4 first selected [(('even', 'forward', 1, ('O', 'T'), 25, 'wheel'), 368), (('even', 'inverse', 1, ('E', 'T'), 25, 'wheel'), 250), (('EO', 'forward', 1, ('O', 'T'), 0, 'wheel'), 184)]
+line at infinity offsets [32, 39, 40, 64, 100, 181, 193, 227, 230, 245, 284, 307, 358, 363, 416, 430, 446, 457, 459, 463, 501, 522, 532, 541, 567, 656, 743, 763, 791, 813]
+difference multiplicities Counter({np.int64(1): 870, np.int64(30): 1}) DFT nonzero min/max 5.3851648071345 5.385164807134506 DC (30+0j)
+page56 F positions [35, 47, 51, 56, 74] maximum overlap 2 hist over phases Counter({np.int64(0): 731, np.int64(1): 130, np.int64(2): 10}) phases marking exactly true F and no other F 26
+random 5 position control Counter({np.int64(2): 7153, np.int64(3): 2803, np.int64(4): 44}) empirical tail 1.0

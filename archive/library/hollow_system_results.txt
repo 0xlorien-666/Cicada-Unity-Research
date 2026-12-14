@@ -1,0 +1,10 @@
+rune lengths 232 76 core zeros 0
+Ranks U V stacked 4 4 8
+Ranks U,V residual, printed p15, printed p49-51 4 4 4 4 16
+Row-space ranks stacked for right maps [('identity', 8), ('grid-0', 8), ('grid-0-inverse', 8), ('grid-1', 8), ('grid-1-inverse', 8), ('grid-2', 8), ('grid-2-inverse', 8), ('grid-3', 8), ('grid-3-inverse', 8), ('grid-4', 8), ('grid-4-inverse', 8), ('grid-5', 8), ('grid-5-inverse', 8), ('grid-6', 8), ('grid-6-inverse', 8), ('grid-7', 8), ('grid-7-inverse', 8)]
+Explicit nonidentity models 1120 best total 8 baseline 13
+train-test ('3301-minus-0-inverse', 'grid-2', 1) 7 1 ties 1
+train-test ('raw-1-inverse', 'grid-4', 1) 5 1 ties 5
+positive control inverse reconstruction 64
+conditional inventory null max median 8.0 tail 1617 2000
+Parable audio tag factors {1031: 1, 1229: 1, 1259: 1} product check 1595277641

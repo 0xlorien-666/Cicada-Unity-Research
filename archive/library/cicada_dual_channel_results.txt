@@ -1,0 +1,29 @@
+art LP1 figure p22 figure {'identity': (np.float64(0.0991), 12, -1), 'H': (np.float64(0.9732), 0, 0), 'V': (np.float64(0.1102), -12, -12), 'HV': (np.float64(0.1062), 12, -1)}
+art p53 cicada p55 cicada {'identity': (np.float64(0.9246), 0, 1), 'H': (np.float64(0.5085), -3, 1), 'V': (np.float64(0.0566), 0, 11), 'HV': (np.float64(0.0039), 8, 12)}
+E O [[19, 25], [28, 21]] [[0, 15], [14, 8]]
+p56 constant readout rank 4 synthetic match 84 actual first8 consistent False actual held matches 2
+p56 constant transition rank 4 synthetic match 84 actual first8 consistent False actual held matches 2
+p56 alternate readout rank 4 synthetic match 84 actual first8 consistent False actual held matches 1
+p56 alternate transition rank 4 synthetic match 84 actual first8 consistent False actual held matches 1
+p56 F pulse readout rank 4 synthetic match 84 actual first8 consistent False actual held matches 2
+p56 F pulse transition rank 4 synthetic match 84 actual first8 consistent False actual held matches 3
+root lines 61 runes 1336 seeds 841
+baseline -3.20649 -3.12653
+roots left plus right minus readout seed [13, 10] train/held [-2.55739, -2.94967] held percentile 0.7741
+roots left plus right minus transition seed [17, 14] train/held [-2.5937, -3.02307] held percentile 0.5684
+roots left minus right plus readout seed [20, 23] train/held [-2.53006, -3.11537] held percentile 0.2925
+roots left minus right plus transition seed [20, 23] train/held [-2.61891, -3.20442] held percentile 0.1165
+roots all plus readout seed [15, 18] train/held [-2.53346, -3.01589] held percentile 0.5886
+roots all plus transition seed [15, 18] train/held [-2.53346, -3.01589] held percentile 0.5886
+roots all minus readout seed [21, 3] train/held [-2.45033, -3.14473] held percentile 0.2176
+roots all minus transition seed [13, 23] train/held [-2.62109, -3.29786] held percentile 0.019
+independent states 707281 line-local transition counts [541, 734]
+full independent art readout best (np.float64(-2.3201063140088762), [10, 22, 10, 8], np.float64(-3.1173683057532724)) held percentile 0.2847326592966586
+full independent opposite art readout best (np.float64(-2.3201063140088762), [10, 22, 19, 21], np.float64(-3.1173683057532724)) held percentile 0.2847326592966586
+full independent constant plus best (np.float64(-2.3005812823936704), [17, 9, 9, 11], np.float64(-3.036479786389326)) held percentile 0.5186538306557082
+full independent constant minus best (np.float64(-2.3005812823936704), [17, 9, 20, 18], np.float64(-3.036479786389326)) held percentile 0.5186538306557082
+sample separated vectors [12, 12] [24, 14] plus [7, 26] minus [17, 27] recovered [12, 12] [24, 14]
+state 1 1 diagonal [1, 1, 1, 1]
+state -1 1 diagonal [-1, 1, 1, -1]
+state 1 -1 diagonal [1, -1, 1, -1]
+state -1 -1 diagonal [-1, -1, 1, 1]

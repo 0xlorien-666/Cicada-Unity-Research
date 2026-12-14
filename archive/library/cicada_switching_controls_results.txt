@@ -1,0 +1,4 @@
+farthest [22, 4, 5] word BBBAAAABABBBBAAAAA distance 18 hist [1, 2, 4, 8, 16, 32, 64, 128, 253, 493, 961, 1801, 3188, 4998, 6051, 4644, 1609, 134, 1]
+actual orbit (24388, 18)
+relative conjugation 128 orbit/distance frequencies [((24388, 17), 70), ((24388, 18), 58)]
+relative conjugation control N 5756 AAB order28 667 ABB order28 670 both 127

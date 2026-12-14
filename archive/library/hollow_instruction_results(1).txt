@@ -1,0 +1,31 @@
+rune lengths 232 76 core zeros 0
+word count including heading 66 boundary count 67 lengths [1, 8, 8, 3, 6, 2, 5, 3, 2, 3, 5, 7, 3, 4, 10, 8, 3, 5, 8, 4, 3, 4, 5, 4, 3, 5, 1, 3, 5, 5, 3, 4, 2, 6, 5, 3, 8, 5, 4, 8, 2, 3, 4, 6, 6, 3, 2, 10, 2, 11, 4, 2, 2, 6, 6, 2, 13, 6, 4, 2, 7, 7, 2, 6, 3, 3]
+parable body length 88 sum 3519 product 1595277641
+Hollow heading/body 232 76 597 15279
+canonical template forward candidate starts 221 counts 0/1/2/3 [221, 0, 0, 0] word aligned 1 aligned hit maximum 0 starts with matches []
+canonical template reverse candidate starts 221 counts 0/1/2/3 [221, 0, 0, 0] word aligned 1 aligned hit maximum 0 starts with matches []
+allow permuted passages and both directions 2652 best 0 locations >=2 []
+lag88 core hits 13
+same word length hits/eligible 5 20 fisher 0.5232192773243607
+same within-word start offset hits/eligible 4 17 fisher 0.7319690010367175
+same within-word end offset hits/eligible 5 18 fisher 0.49017082324856465
+both word starts hits/eligible 1 6 fisher 1.0
+both word ends hits/eligible 2 7 fisher 0.6231215750409802
+word index distances at matches [21, 20, 20, 21, 21, 21, 21, 21, 19, 19, 19, 19, 17]
+word pair lag 88 same-length pairs 2 complete matches [] all [(98, 186, 3, 1), (101, 189, 4, 2)]
+word pair lag 95 same-length pairs 1 complete matches [] all [(94, 189, 4, 0)]
+word pair lag 30 same-length pairs 1 complete matches [] all [(156, 186, 3, 0)]
+word pair lag 28 same-length pairs 1 complete matches [] all [(268, 296, 6, 1)]
+fixed reduced address 1259 27 matches 14 pairs 281
+fixed reduced address 1031 107 matches 6 pairs 201
+fixed reduced address 1229 305 matches 1 pairs 3
+fixed reduced address 449 141 matches 6 pairs 167
+fixed reduced address 761 145 matches 5 pairs 163
+fixed reduced address 1033 109 matches 4 pairs 199
+fixed reduced address 3301 221 matches 3 pairs 87
+within-word bigrams train/test 182 59 raw scores -2.881864154126558 -3.175709905431051
+parable body candidate count 1408 best training -2.2474 heldout -3.3093 heldout percentile 0.2536 retrospective best heldout -1.6409
+parable complete candidate count 1520 best training -2.2069 heldout -2.5926 heldout percentile 0.8059 retrospective best heldout -1.6409
+DIVINITY candidate count 128 best training -2.238 heldout -2.6138 heldout percentile 0.8125 retrospective best heldout -1.7273
+FIRFUMFERENFE candidate count 208 best training -2.4374 heldout -3.9358 heldout percentile 0.0096 retrospective best heldout -1.3704
+parable positive control [(30, 1259), (30, 1031), (28, 1229)]

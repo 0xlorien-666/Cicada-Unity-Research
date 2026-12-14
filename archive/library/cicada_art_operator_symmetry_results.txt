@@ -1,0 +1,39 @@
+Wisdom
+I even [-259, -413, 124, 259] odd [121, 7, 348, -121]
+H even [-259, -413, 124, 259] odd [-121, -7, -348, 121]
+V even [-259, -413, 124, 259] odd [-121, -7, -348, 121]
+R180 even [-259, -413, 124, 259] odd [121, 7, 348, -121]
+transpose even [-29, -68, -221, 29] odd [121, 348, 7, -121]
+R90 even [-29, -68, -221, 29] odd [-121, -348, -7, 121]
+R270 even [-29, -68, -221, 29] odd [-121, -348, -7, 121]
+anti-transpose even [-29, -68, -221, 29] odd [121, 348, 7, -121]
+distinct full arrays 4 distinct block pairs 4 distinct projective block pairs 2
+H action on even/odd combined coordinates is diag(+I,-I)
+transpose metric even Matrix([[3, 2], [2, 3]]) odd Matrix([[1, 0], [0, 1]])
+
+Instruction
+I even [776, 965, -593, -776] odd [-532, 1033, -867, 532]
+H even [776, 965, -593, -776] odd [532, -1033, 867, -532]
+V even [776, 965, -593, -776] odd [532, -1033, 867, -532]
+R180 even [776, 965, -593, -776] odd [-532, 1033, -867, 532]
+transpose even [148, 23, 349, -148] odd [-532, -867, 1033, 532]
+R90 even [148, 23, 349, -148] odd [532, 867, -1033, -532]
+R270 even [148, 23, 349, -148] odd [532, 867, -1033, -532]
+anti-transpose even [148, 23, 349, -148] odd [-532, -867, 1033, 532]
+distinct full arrays 4 distinct block pairs 4 distinct projective block pairs 2
+H action on even/odd combined coordinates is diag(+I,-I)
+transpose metric even Matrix([[3, 2], [2, 3]]) odd Matrix([[1, 0], [0, 1]])
+
+Audio
+I even [-192, 12, -117, 264, 227, 213, 243, 27, -35] odd [-174, 358, 209, 344, 125, -279, 441, 209, 49]
+H even [-192, 12, -117, 264, 227, 213, 243, 27, -35] odd [174, -358, -209, -344, -125, 279, -441, -209, -49]
+V even [-192, 12, -117, 264, 227, 213, 243, 27, -35] odd [174, -358, -209, -344, -125, 279, -441, -209, -49]
+R180 even [-192, 12, -117, 264, 227, 213, 243, 27, -35] odd [-174, 358, 209, 344, 125, -279, 441, 209, 49]
+transpose even [156, 326, 439, 262, 191, 125, -277, -233, -347] odd [-174, 344, 441, 358, 125, 209, 209, -279, 49]
+R90 even [156, 326, 439, 262, 191, 125, -277, -233, -347] odd [174, -344, -441, -358, -125, -209, -209, 279, -49]
+R270 even [156, 326, 439, 262, 191, 125, -277, -233, -347] odd [174, -344, -441, -358, -125, -209, -209, 279, -49]
+anti-transpose even [156, 326, 439, 262, 191, 125, -277, -233, -347] odd [-174, 344, 441, 358, 125, 209, 209, -279, 49]
+distinct full arrays 4 distinct block pairs 4 distinct projective block pairs 2
+H action on even/odd combined coordinates is diag(+I,-I)
+transpose metric even Matrix([[3, 2, 2], [2, 3, 2], [2, 2, 3]]) odd Matrix([[1, 0, 0], [0, 1, 0], [0, 0, 1]])
+

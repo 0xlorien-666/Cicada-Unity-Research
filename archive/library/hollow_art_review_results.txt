@@ -1,0 +1,4 @@
+best fit (np.float64(0.7055222655839758), 210, 245, 'filled', 8, False)
+outline best (np.float64(0.656759243900623), 210, 245, 'outline', 8, False)
+filled best (np.float64(0.7055222655839758), 210, 245, 'filled', 8, False)
+16 identical margin threshold masks

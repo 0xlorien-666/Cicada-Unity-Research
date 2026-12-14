@@ -1,0 +1,20 @@
+E order 28
+O order 14
+C order 12194
+E tensor C order 24388
+O tensor C order 12194
+C^871 [[13, 0, 0], [0, 13, 0], [0, 0, 13]]
+scalar 2 order 3484 871 power 17
+scalar 9 order 6097 871 power 23
+scalar 13 order 6097 871 power 25
+scalar 24 order 1742 871 power 28
+scalar 26 order 24388 871 power 26
+primitive lift orbit length 24388 raw C orbit 12194 unique nonzero vectors 24388
+C nonzero-vector cycles 2 of length 12194
+lift charpoly lambda**3 + 6*lambda**2 - 11*lambda + 3
+consecutive triples 24388 zero triple present False
+scalars producing full period [3, 8, 10, 11, 12, 14, 15, 17, 18, 19, 21, 26]
+primitive coordinate distribution [(np.int64(0), 840), (np.int64(1), 841), (np.int64(2), 841), (np.int64(3), 841), (np.int64(4), 841), (np.int64(5), 841), (np.int64(6), 841), (np.int64(7), 841), (np.int64(8), 841), (np.int64(9), 841), (np.int64(10), 841), (np.int64(11), 841), (np.int64(12), 841), (np.int64(13), 841), (np.int64(14), 841), (np.int64(15), 841), (np.int64(16), 841), (np.int64(17), 841), (np.int64(18), 841), (np.int64(19), 841), (np.int64(20), 841), (np.int64(21), 841), (np.int64(22), 841), (np.int64(23), 841), (np.int64(24), 841), (np.int64(25), 841), (np.int64(26), 841), (np.int64(27), 841), (np.int64(28), 841)]
+boundary marker count x=0 840
+lift readouts 864032 best full 13 best training 9 heldout histogram Counter({2: 8, 0: 7, 1: 3, 4: 1}) winners [('C', 'forward', 0, 'GP totient', 2050), ('C', 'forward', 0, 'GP totient', 9865), ('C', 'forward', 1, 'GP totient', 1668), ('C', 'forward', 1, 'GP totient', 6047), ('C', 'forward', 2, 'GP totient', 2464), ('C', 'forward', 2, 'GP totient', 10279), ('C', 'forward', 3, 'GP totient', 9690), ('C', 'backward', 0, 'raw', 10971), ('C', 'backward', 1, 'raw', 6974), ('C', 'backward', 2, 'raw', 10557)]
+full orbit x=0 counts by projective phase (array([ 0, 28]), array([841,  30]))

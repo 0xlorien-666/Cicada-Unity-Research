@@ -1,0 +1,28 @@
+rune lengths 232 76 core zeros 0
+fixed hit 13 paired index distance [88] physical source addresses zero based [232, 225, 216, 215, 214, 208, 193, 192, 190, 187, 182, 169, 159]
+exact fixed core mean 2.421875 P>=13 6.790139929960915e-07 P=13 5.83527779317496e-07
+affine best [([27, 0], 13), ([6, 10], 10), ([2, 3], 7), ([7, 24], 7), ([12, 12], 7), ([24, 14], 7), ([26, 1], 7), ([28, 27], 7), ([5, 13], 6), ([8, 23], 6), ([10, 20], 6), ([12, 8], 6)]
+split affine training/holdout [([6, 10], 8, 2, 1), ([27, 0], 7, 6, 1)]
+second affine train/test on residual [6, 10] 8 2 26 25
+second affine train/test on residual [14, 1] 5 0 25 26
+structured control within row shuffle mean 2.44446 tail 0 100000 max 11
+structured control independent row cyclic shift mean 2.43406 tail 26 100000 max 14
+structured control shared cyclic shift mean 2.4375 tail 1 16 max 13
+structured control row-pair swap within column mean 4.75641 tail 4 100000 max 13
+exact independent cyclic shifts 16 65536 row zero scores [2, 4, 5, 2] row maxima [3, 4, 5, 2] zero-phase ranks [(2, 2), (1, 1), (1, 1), (1, 4)]
+window scan count 1372 observed max 13 winning multiplier, row, col [(27, 3, 3), (27, 3, 4), (27, 3, 5)] core count 13 core fixed rank 1
+window family control page mean max 7.569333333333334 tail max 1 12000 tail fixed 0 12000 max 13
+window family control local29 mean max 7.595416666666667 tail max 2 12000 tail fixed 0 12000 max 14
+rune lengths 232 76 core zeros 0
+fixed hit 13 paired index distance [88] physical source addresses zero based [232, 225, 216, 215, 214, 208, 193, 192, 190, 187, 182, 169, 159]
+exact union bound all 812 affine maps selected core 0.0002095247520212379 largest individual tail 1.1470836725445459e-06
+all linear lags, either direction union, observed ([16], [25], [67])
+all lag window null page observed 16 mean 13.03125 tail 85 4000
+all lag window null local29 observed 16 mean 13.203 tail 98 4000
+rune lengths 232 76 core zeros 0
+fixed hit 13 paired index distance [88] physical source addresses zero based [232, 225, 216, 215, 214, 208, 193, 192, 190, 187, 182, 169, 159]
+full fitted permutation 26
+permutation train/holdout 21 2 2 25
+permutation train/holdout 18 1 1 22
+lag25 exploratory peak both directions separated 11 5
+residual zeros 13 residual distinct 27

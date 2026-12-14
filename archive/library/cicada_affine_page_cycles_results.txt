@@ -1,0 +1,22 @@
+projective fixed points [[12, 19], [19, 26]]
+affine a,b 26 16 cycles [[0, 16, 26, 25, 28, 19, 17, 23, 5, 1, 13, 6, 27, 22, 8, 21, 11, 12, 9, 18, 20, 14, 3, 7, 24, 2, 10, 15], [4]]
+affine a,b 9 3 cycles [[0, 3, 1, 12, 24, 16, 2, 21, 18, 20, 9, 26, 5, 19], [4, 10, 6, 28, 23, 7, 8, 17, 11, 15, 22, 27, 14, 13], [25]]
+O after inverse E squared [6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 0, 1, 2, 3, 4, 5]
+group size 812
+affine normal form centered at even fixed 4: E=-3x, O=9x+6
+exactly one common fixed point under uniform relative conjugation 0.12873563218390804
+glyph register SHA256 12aa9f28a8ed8a92cca0a67bd3943d91172ed8300ca4121a0a27cddfbe7bdd38
+mapped glyphs 11267 eligible pages 53 missing/small [49, 50, 51, 55, 57]
+two rows of 29 E same section 0.2143 mean Hellinger squared 0.0282 one-sided p [0.5544 0.4412] fixed pages [4, 33]
+two rows of 29 O same section 0.2857 mean Hellinger squared 0.0299 one-sided p [0.1405 0.9686] fixed pages [25, 54]
+two rows of 29 T same section 0.1897 mean Hellinger squared 0.02842 one-sided p [0.7259 0.5501] fixed pages []
+29 pairs E same section 0.0714 mean Hellinger squared 0.02965 one-sided p [0.7528 0.8346] fixed pages [8, 9]
+29 pairs O same section 0.0536 mean Hellinger squared 0.03045 one-sided p [0.8628 0.9701] fixed pages [50, 51]
+29 pairs T same section 0.0345 mean Hellinger squared 0.02881 one-sided p [0.9516 0.5247] fixed pages []
+best individual z 1.241862174469309 family max tail 0.7730113494325284 (independent relabeling per test; approximate)
+affine orbit candidates 94192 best (matches,a,b,seed) {'index': (16, 1, 6, 21), 'reflected index': (16, 1, 23, 7), 'GP': (14, 1, 1, 22), 'totient': (29, 1, 1, 0)}
+E best orbit matches 7
+O best orbit matches 9
+T best orbit matches 16
+E/O best orbit matches 9
+O/E best orbit matches 9

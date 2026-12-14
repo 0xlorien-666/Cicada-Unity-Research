@@ -1,0 +1,18 @@
+Page length GP F own-address (index)
+27 234 12093 11 0 F positions [27, 35, 54, 61, 68, 111, 128, 169, 202, 214, 233]
+28 269 14161 12 12 F positions [42, 68, 79, 110, 128, 130, 145, 151, 164, 182, 188, 207]
+29 277 14009 8 21 F positions [40, 87, 88, 90, 184, 222, 234, 246]
+30 263 14443 8 6 F positions [70, 87, 107, 124, 144, 172, 175, 252]
+31 269 13680 9 14 F positions [11, 90, 104, 116, 129, 134, 147, 190, 210]
+32 121 6045 4 2 F positions [29, 30, 42, 114]
+total 1433 74431 52 prime ordinal 227 ordinal of 227 49 interior pages length 1078 2*octal 1033 1078
+lengths 27-32 [234, 269, 277, 263, 269, 121] p32 GP sum factor {3: 1, 5: 1, 13: 1, 31: 1}
+heading True sentences 23 sums [1109, 6230, 1282, 9227, 5936, 375, 5444, 874, 1513, 587, 14908, 2114, 1637, 1030, 866, 2203, 1190, 4432, 318, 2978, 2029, 3571, 4578] prime count 7 odd 9 prime values [1109, 9227, 587, 1637, 2203, 2029, 3571]
+page_fixed_F mean 2.46385 tail 0.0022998850057497125
+local29_fixed_F mean 2.46 tail 0.0017499125043747813
+heading False sentences 22 sums [6230, 1282, 9227, 5936, 375, 5444, 874, 1513, 587, 14908, 2114, 1637, 1030, 866, 2203, 1190, 4432, 318, 2978, 2029, 3571, 4578] prime count 6 odd 8 prime values [9227, 587, 1637, 2203, 2029, 3571]
+page_fixed_F mean 2.1671 tail 0.007499625018749062
+local29_fixed_F mean 2.16405 tail 0.0066996650167491624
+p32 11x11 center 7 19 F grid [(2, 7), (2, 8), (3, 9), (10, 4)] strongest symmetry anti equal 4 1.84 family p 0.5820261233672895
+clock candidates 327680 best training (-2.4037332726828717, ('reverse section', 'double F', True, 'cumulative totient', -1, True, 437), -3.049864175409632) best held retrospectively -2.2901004379848424 edges 599 507
+p56 control whole adjacencies raw -2.9033724309702627 decoded 0.6076161608416781 uniform expected -3.042219958565258

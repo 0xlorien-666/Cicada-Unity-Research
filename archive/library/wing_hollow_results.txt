@@ -1,0 +1,13 @@
+hollow 8x16 core len / F / page54 / page55 128 0 121 7
+p54-only inner 121 GP 6359
+cross p32-Hollow center GP 19 41 totals 6045 6359 diff 314
+cross scores per orientation equal / atbash / negation [[2, 2, 5], [8, 4, 0], [2, 4, 7], [5, 2, 4], [3, 5, 5], [3, 2, 4], [6, 6, 3], [4, 4, 4]]
+best 1 0 8 3.96025 family p 0.46653334166614585
+p32 centre rune ᚹ Hollow centre rune ᛇ
+wing threshold 70 enclosed areas >=30px 14 [7112, 3100, 2622, 1227, 1015, 888, 885, 871, 788, 654, 652, 271, 237, 41]
+wing threshold 100 enclosed areas >=30px 16 [3940, 3089, 3056, 2345, 1179, 999, 870, 868, 847, 770, 637, 636, 252, 214, 210, 36]
+wing threshold 130 enclosed areas >=30px 16 [3888, 3055, 3019, 2289, 1140, 960, 858, 844, 822, 749, 622, 621, 236, 197, 190, 34]
+wing threshold 160 enclosed areas >=30px 16 [3847, 3010, 2977, 2247, 1110, 943, 832, 830, 798, 732, 612, 607, 216, 184, 178, 30]
+wing threshold 190 enclosed areas >=30px 15 [3785, 2966, 2942, 2188, 1069, 915, 811, 808, 772, 701, 589, 586, 206, 174, 163]
+wing threshold 220 enclosed areas >=30px 15 [3740, 2909, 2888, 2139, 1027, 888, 790, 781, 743, 684, 565, 555, 195, 163, 128]
+p27 heading runes 19 first F body index 8

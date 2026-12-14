@@ -1,0 +1,15 @@
+Source sha256 f5e68a61b1c541234ce8d02cb18ce12af45bf99aae771a15e5de89ba80962cb2 runes 1433 GP 74431 units 23
+period 24388 first terms [1, 0, 0, 26, 18, 4, 9, 23, 7, 10, 6, 24]
+train/test edges 599 507 raw scores -2.801840696885692 -2.8757773970210425
+prime checkpoints train/heldout [0, 3, 9] [12, 15, 20, 21]
+advance all 1 train winner phase 8428 train/test -2.41693 -3.20874 test percentile 14.61 retrospective best test -2.45464 prime winner 14048 train/held prime 3 1 held language -3.16275 exact train >=1/2/3 [194, 0, 0]
+advance all -1 train winner phase 3728 train/test -2.45679 -3.15117 test percentile 24.68 retrospective best test -2.36811 prime winner 18465 train/held prime 3 2 held language -3.09871 exact train >=1/2/3 [201, 0, 0]
+skip all F 1 train winner phase 16165 train/test -2.45492 -3.26984 test percentile 11.35 retrospective best test -2.44644 prime winner 943 train/held prime 3 0 held language -3.32338 exact train >=1/2/3 [193, 0, 0]
+skip all F -1 train winner phase 2091 train/test -2.47862 -3.01301 test percentile 66.43 retrospective best test -2.46332 prime winner 12852 train/held prime 3 0 held language -3.31938 exact train >=1/2/3 [195, 1, 0]
+skip p27 address 27 1 train winner phase 8429 train/test -2.42669 -3.20874 test percentile 14.61 retrospective best test -2.45464 prime winner 20716 train/held prime 3 0 held language -3.04696 exact train >=1/2/3 [194, 0, 0]
+skip p27 address 27 -1 train winner phase 16926 train/test -2.41113 -2.83209 test percentile 90.84 retrospective best test -2.36811 prime winner 16634 train/held prime 3 1 held language -3.03346 exact train >=1/2/3 [201, 0, 0]
+TOTAL 146328 best language (-2.4111278391205535, 'skip p27 address 27', -1, 16926, -2.832085434346378, 0.90835656880433) best prime (3, -2.581135156104283, 'skip all F', 1, 943, 0, -3.32337673995878)
+synthetic positive language winner phase 761 train/test 0.51571 0.34267 matching known 84 max matches 84 exact checksum survivors first one/two/all [68, 2, 1]
+actual prime-clock negative language winner phase 7483 train/test -0.53865 -4.09919 matching known 4 max matches 12 exact checksum survivors first one/two/all [73, 0, 0]
+raw word dictionary hits length>=3 train/test [(0, 139), (2, 123)]
+language winner word dictionary hits length>=3 train/test [(3, 139), (1, 123)]

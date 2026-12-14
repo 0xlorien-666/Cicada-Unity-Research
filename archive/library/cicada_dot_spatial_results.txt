@@ -1,0 +1,27 @@
+p56 actual centroids [[1103.895, 2447.24], [873.268, 2516.987], [1603.926, 2686.512], [921.155, 2708.09], [1408.079, 2747.282]]
+all candidate component counts [(40, 0), (41, 0), (42, 0), (43, 0), (44, 0), (45, 0), (46, 0), (47, 0), (48, 0), (49, 0), (50, 0), (51, 0), (52, 0), (53, 0), (54, 0), (55, 0), (56, 5), (57, 0)]
+p7 inferred [[1296.731, 2866.598], [1527.359, 2936.344], [796.701, 3105.87], [1479.472, 3127.448], [992.548, 3166.64]]
+p23 inferred [[1296.731, 807.421], [1527.359, 737.674], [796.701, 568.149], [1479.472, 546.571], [992.548, 507.379]]
+HV prediction centroid [1182.065, 214.081] VH prediction centroid [1182.065, 1052.796] delta [0.0, 838.715]
+H twice displacement [0.0, -838.715]
+half-turn predictions, fixed location and free translation, all raw scans
+40 HV 0 VH 0 free 0
+41 HV 0 VH 0 free 0
+42 HV 0 VH 0 free 0
+43 HV 0 VH 0 free 0
+44 HV 0 VH 0 free 0
+45 HV 0 VH 0 free 0
+46 HV 0 VH 0 free 0
+47 HV 0 VH 0 free 0
+48 HV 0 VH 0 free 0
+49 HV 0 VH 0 free 0
+50 HV 0 VH 0 free 0
+51 HV 0 VH 0 free 0
+52 HV 0 VH 0 free 0
+53 HV 0 VH 0 free 0
+54 HV 0 VH 0 free 0
+55 HV 0 VH 0 free 0
+56 HV 0 VH 0 free 1
+57 HV 0 VH 0 free 0
+dot-frame key prediction train42, held42, configs, rule (10, 2, 69600, (((0, 1, 2), 4, 0), 1, 0))
+random frame controls median [9.0, 1.0] held >= observed 42 train >= observed 27

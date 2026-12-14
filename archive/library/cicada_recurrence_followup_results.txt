@@ -1,0 +1,40 @@
+D [[17, 2, 17], [21, 10, 4], [26, 6, 25]] polynomial lambda**3 - 52*lambda**2 + 337*lambda - 722 reduced coefficients [1, 6, 18, 3]
+orbit 24388 first 16 [1, 17, 19, 12, 28, 23, 18, 3, 24, 9, 27, 10, 7, 16, 9, 14]
+character correlation zero lag 24388.0 off lag min/max -1.0000000000025722 -0.9999999999983901 max imaginary 2.561666801361604e-12
+F-mask correlation distribution offzero {np.int64(28): 24360, np.int64(840): 27}
+zero runs exactly 1,2,3 784 28 0
+mapped accepted unsolved lines 485 runes 10535
+known prime clock recurrence forward/reverse (2, 81) (2, 81)
+positive control (81, 81)
+all mapped index reverse False 312 9080 0.03436
+all mapped index reverse True 313 9080 0.03447
+all mapped GP residue reverse False 270 9080 0.02974
+all mapped GP residue reverse True 290 9080 0.03194
+all mapped totient residue reverse False 302 9080 0.03326
+all mapped totient residue reverse True 297 9080 0.03271
+wing-tree index reverse False 30 984 0.03049
+wing-tree index reverse True 38 984 0.03862
+wing-tree GP residue reverse False 35 984 0.03557
+wing-tree GP residue reverse True 27 984 0.02744
+wing-tree totient residue reverse False 28 984 0.02846
+wing-tree totient residue reverse True 37 984 0.0376
+rest index reverse False 282 8096 0.03483
+rest index reverse True 275 8096 0.03397
+rest GP residue reverse False 235 8096 0.02903
+rest GP residue reverse True 263 8096 0.03249
+rest totient residue reverse False 274 8096 0.03384
+rest totient residue reverse True 260 8096 0.03211
+control all mapped obs [312, 313, 270, 290, 302, 297] null means [313.81, 312.77, 313.13, 313.44, 312.96, 312.83] max z 0.013422325972757512 family p 0.9825087456271864
+control wing-tree obs [30, 38, 35, 27, 28, 37] null means [33.78, 33.76, 34.06, 33.91, 33.97, 33.92] max z 0.7547928223448802 family p 0.7731134432783608
+audio frames (6397, 6) columns unique counts [6397, 2, 1, 2, 1, 1]
+frame byte lengths {np.int64(626): 393, np.int64(627): 6003} padding counts {np.int64(0): 393, np.int64(1): 6004}
+padding lag 29 agreement 5587 6367
+padding lag 49 agreement 6347 6347
+padding lag 70 agreement 5551 6326
+padding lag 280 agreement 5367 6116
+padding lag 761 agreement 4945 5635
+padding lag 871 agreement 4848 5525
+frame offset recurrence mod29 (218, 6394) padding recurrence (0, 6394)
+annihilator equality synthetic True actual p56 False
+actual p56 residual agreement 2 81
+number nonzero seeds 24388 residual length 81

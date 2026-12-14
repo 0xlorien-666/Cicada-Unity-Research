@@ -1,0 +1,43 @@
+unit start/end inclusive page span length F GP prime ordinal shifts with prime sum / 29, shifts with original exact sum /29
+1 0 18 27-27 19 0 1109 186 8 1
+2 19 143 27-27 125 7 6230 - 2 1
+3 144 165 27-27 22 0 1282 - 2 1
+4 166 346 27-28 181 8 9227 1144 2 1
+5 347 462 28-28 116 8 5936 - 4 1
+6 463 469 28-28 7 0 375 - 7 1
+7 470 560 28-29 91 1 5444 - 3 1
+8 561 578 29-29 18 0 874 - 2 1
+9 579 614 29-29 36 3 1513 - 1 1
+10 615 625 29-29 11 0 587 107 6 2
+11 626 919 29-30 294 8 14908 - 4 1
+12 920 956 30-30 37 3 2114 - 1 1
+13 957 981 30-30 25 0 1637 259 6 1
+14 982 995 30-30 14 0 1030 - 3 1
+15 996 1011 30-30 16 0 866 - 5 1
+16 1012 1054 30-31 43 2 2203 328 5 1
+17 1055 1080 31-31 26 0 1190 - 5 1
+18 1081 1163 31-31 83 3 4432 - 3 1
+19 1164 1171 31-31 8 0 318 - 3 1
+20 1172 1232 31-31 61 3 2978 - 1 1
+21 1233 1273 31-31 41 2 2029 308 6 1
+22 1274 1344 31-32 71 2 3571 500 7 1
+23 1345 1432 32-32 88 2 4578 - 4 1
+prime units [ 1  4 10 13 16 21 22] candidate shifts prime-only counts [8 2 6 6 5 6 7] exact original checksum counts [1 1 2 1 1 1 1]
+Independent shifts seven selected units total possibilities 17249876309 after prime constraints 120960 bits removed 17.12169644678457
+train unit indices [ 1  2  3  4  5  6  7  8  9 10] test [12 13 14 15 16 17 18 19 20 21 22 23] straddle [11]
+affine all 812 identity counts total train test 7 3 4
+affine prime count histogram [39, 118, 169, 192, 144, 90, 36, 17, 7]
+global transformations satisfying all seven observed prime statuses [[1, 0]]
+global transformations satisfying exact original seven sums [[1, 0]]
+highest train 5 number tied 13 test scores [0, 2, 3, 0, 2, 2, 1, 3, 3, 1, 2, 1, 2] keys [[1, 8], [2, 4], [4, 4], [4, 15], [6, 9], [6, 10], [7, 14], [9, 12], [9, 28], [10, 20], [11, 27], [16, 17], [21, 6]] best total 8 number tied 7
+F fixed 56 permutations: histogram [4, 13, 17, 15, 4, 1, 1, 1] all seven [[1, 0]]
+null p total >= observed 0.0023999200026665777 train p 0.14086197126762443 test p 0.004433185560481318
+individual prime null probabilities [0.2875, 0.0, 0.0, 0.222, 0.0, 0.3309, 0.0, 0.0, 0.2578, 0.3114, 0.0, 0.0, 0.2695, 0.0, 0.0, 0.26, 0.0, 0.0, 0.0, 0.0, 0.2547, 0.2525, 0.0]
+exact-checksum erasure example unit 1 length 19 total 1109 sum known remainder 1038 missing GP 71 missing rune index 19
+two erasures unit 1 target 114 ordered pairs 20
+two erasures unit 4 target 110 ordered pairs 12
+two erasures unit 10 target 102 ordered pairs 16
+two erasures unit 13 target 186 ordered pairs 6
+two erasures unit 16 target 138 ordered pairs 12
+two erasures unit 21 target 91 ordered pairs 2
+two erasures unit 22 target 46 ordered pairs 7
