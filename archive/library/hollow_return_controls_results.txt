@@ -1,0 +1,3 @@
+prime count 232 interval 1459 1470 actual ring5 1467
+targets matches all rectangles [((14, 22, 7), 919)]
+conditional ring6 fixed, any shape 809/919, ring7 809/919; ring6+7 fixed, ring5 pi232, ring5 exactly1467, any pi232 [1504  498 1962  159 9482] N 100000 total rings 38

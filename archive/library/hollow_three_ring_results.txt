@@ -1,0 +1,10 @@
+positive control raw56, decoded56, decoded57 -4.011670885782275 -2.700669652243612 -2.6356131788215746
+ring sums [3186, 2830, 1658, 1721, 1467, 1729, 919]
+outer indices [[21, 25, 19, 10, 7, 15, 25, 5, 28, 17, 4, 7, 1, 0, 12, 15], [0, 14, 10, 19, 1, 12, 13, 5, 10, 18, 28, 18, 12, 0, 19, 5], [6, 14, 6, 15, 18, 18, 28, 23, 10, 18, 17, 1, 11, 10, 15, 15]] GP [767 652 802] index [211 184 225] total 2221 620 unique 19 exception count 14
+inner indices [[17, 14, 19, 2, 17, 24, 27, 6], [13, 8, 21, 27, 12, 8, 17, 15], [12, 2, 2, 5, 14, 5, 19, 2]] GP [466 430 200] index [126 121  61] total 1096 308 unique 13 exception count 5
+center indices [[23], [23], [22]] GP [89 89 83] index [23 23 22] total 261 68 unique 2 exception count 0
+3D core 519
+24 paths 1056 best score -3.308152756535653 decoded56 -2.700669652243612
+25 collapse models 16896 best -3.0203198140810756
+null hits [67 30] 200
+missing ordinary [3, 4, 7, 9, 10, 11, 16, 18, 20, 22, 23, 25, 26] exceptions [17, 17, 12, 17, 12]

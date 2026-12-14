@@ -1,0 +1,14 @@
+PGL size 24360 affine 812 old matches 13
+all max 13 matrix [1, 0, 0, 14] ties 1
+affine max 13 matrix [1, 0, 0, 14] ties 1
+nonaffine max 10 matrix [1, 5, 14, 15] ties 1
+global null tails all/nonaffine/affine [13, 1292, 1] 2000
+residual nonaffine max 9 [1, 0, 8, 6]
+30-cycle seeds [(27, 5), (27, 7), (27, 11), (27, 14), (27, 15), (27, 18), (27, 22), (27, 24)]
+positive controls -2.700669652243612 -2.6356131788215746
+p55 models 288 raw -3.904856448165611 best ('baseline', 0, 85, True, True, -1) -3.465102617823784 baseline -3.465102617823784
+p55 null max 49 1000 delta -0.10875732915869252 delta null 996 1000
+residual nonlinear family conditional tail 611 1000
+shift7 orbit [0, 8, 25, 9, 18, 15, 21, 2, 3, 23, 27, 17, 12, 6, 11, 16, 10, 5, 24, 28, 19, 20, 1, 7, 4, 13, 26, 14, 22, 29]
+F neighbors page 54 [(42, 3, 26), (66, 21, 24), (196, 6, 23)]
+F neighbors page 55 [(16, 25, 27), (26, 28, 14), (42, 13, 17)]

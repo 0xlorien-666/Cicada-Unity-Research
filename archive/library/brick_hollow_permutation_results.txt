@@ -1,0 +1,10 @@
+positive control raw56, decoded56, decoded57 -4.011670885782275 -2.700669652243612 -2.6356131788215746
+baseline vertical [(848, 'row', -3.8131073889438722, 322), (848, 'column', -3.820044572831169, 59), (851, 'row', -3.812818655712134, 322), (851, 'column', -3.819333666166837, 59)]
+row shift candidates 96 best (848, 'row', False, 'index', -1) -3.8053039926900114 raw baseline same -3.8131073889438722
+familywise score tail 2899 3000 mean best -3.800047521010217
+max equality actual 321 tail 2889 3000
+heldout selected (851, 'row', False, 'index', -1) (848, 'row', True, 'index', 1) z scores -0.25178765785225027 -0.5945853462489519 combined -0.42318650205060104 tail 1435 2000
+row order candidates 112 best (851, 'row', (True, 'index Josephus', 1)) -3.801357834820963 familywise tail 1790 3000 mean max -3.800168728728104
+best improvement vs same original 0.011460820891171064
+reversible shear True distinct addresses 8671
+span GP 447360 Hollow index sum 4208 Hollow GP 15279

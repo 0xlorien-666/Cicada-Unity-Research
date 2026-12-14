@@ -1,0 +1,23 @@
+all glyph boxes 308 pages [232, 76] ordinary heights median 114.0 width median 45.0
+line counts [(54, 0, 19), (54, 1, 21), (54, 2, 17), (54, 3, 23), (54, 4, 22), (54, 5, 22), (54, 6, 21), (54, 7, 23), (54, 8, 21), (54, 9, 22), (54, 10, 21), (55, 0, 24), (55, 1, 22), (55, 2, 22), (55, 3, 8)]
+gap after counts (array([ 0.,  1.,  2.,  3.,  4.,  5.,  6.,  7.,  8., 17., 18., 19., 20.,
+       21., 22., 23., 24., 31., 52.]), array([ 4, 12, 25, 28, 40, 51, 45, 21,  5,  3,  3,  9,  8, 20,  8,  7,  2,
+        1,  1]))
+glyph width leave-one-out absolute residual median / <=2px fraction 0.0 1.0
+geometry candidate count 28 selected ('page-centered radial glyph-height units', 'right') train 38 test 43 per frame [17, 21, 16, 11, 16] best all ('column number', 'left') 92
+previous GP totient feature support [22, 20, 16, 21, 19]
+null full / heldout tails [17196, 19607] of 20000 means [93.49985 50.87085]
+mirror centre 61 same page 24 same line 4 near page axis 0 median midpoint x error (same page px) 177.625
+mirror centre 111 same page 24 same line 9 near page axis 0 median midpoint x error (same page px) 90.625
+mirror centre 161 same page 24 same line 6 near page axis 0 median midpoint x error (same page px) 270.375
+mirror centre 211 same page 20 same line 0 near page axis 13 median midpoint x error (same page px) 11.5
+mirror centre 261 same page 24 same line 5 near page axis 0 median midpoint x error (same page px) 292.5
+geometric anchors 13 same physical page 12
+horizontal distance anchor median 44.5 other median 33.5
+lower-tail 0.742
+vertical distance anchor median 753.0 other median 753.5
+lower-tail 0.4023
+horizontal reflection error anchor median 399.25 other median 336.0
+lower-tail 0.8438
+axis scan centres >=13 17 of 260 top [(255, 21), (200, 20), (48, 18), (134, 17), (113, 16), (145, 16), (167, 16), (189, 16)]
+centre 211 physical page/line/column [54, 10, 0]

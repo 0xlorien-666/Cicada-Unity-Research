@@ -1,0 +1,19 @@
+unique local arc slots [3, 5, 6, 8, 9, 11, 17, 19, 20, 22, 23, 25] unique unordered intersection-pairs 12 [(3, 11), (3, 25), (5, 9), (5, 23), (6, 8), (6, 22), (8, 20), (9, 19), (11, 17), (17, 25), (19, 23), (20, 22)]
+slots -> rune indices [21, 26, 6, 24, 10, 11, 8, 3, 23, 5, 19, 18]
+four special quarter-turn indices [1, 17, 28, 12]
+intersection pair fixed 2 2.24365 13590 best origin 5 3 9105 B 20000
+allowed diffs [ 2  4  6  8 10 12 16 18 20 22 24 26] observed 26 mean 27.46505 tail 13766
+log delta histogram [ 1  1  2  2  0  5  1  0  2  0  1  3  4  1  3  2  4  2  5  0  1  2  2  2
+  1  1  3 13]
+phase after excluding exponent -1 matches 0.21759946318409878 0.1129256395883231 1095 remaining pairs 51
+phase all 0.31171430014894846
+Legendre 6/7 [(7, 'bad denominator'), (13, 12, 8), (19, 9, 24), (29, 5, 32), (41, 36, 40), (79, 46, 80), (109, 32, 112)]
+Legendre 25/29 [(7, 4, 8), (13, 4, 16), (19, 12, 12), (29, 'bad denominator'), (41, 15, 36), (79, 39, 84), (109, 61, 128)]
+Legendre 31/36 [(7, 3, 4), (13, 7, 20), (19, 13, 24), (29, 21, 24), (41, 2, 32), (79, 25, 88), (109, 16, 96)]
+Legendre 56/65 [(7, 'singular'), (13, 'bad denominator'), (19, 7, 16), (29, 8, 24), (41, 16, 32), (79, 75, 80), (109, 78, 112)]
+grid fixed 28 RMS 0.14254140696512263 fraction shapes 0.104989501049895 best n 28 0.14254140696512263 fraction shape best of family 0.9671032896710329 best 5 [(28, 0.14254140696512263), (120, 0.15091702715391997), (88, 0.1522565131879214), (92, 0.1687602522218021), (116, 0.1974217953784467)]
+quarter-shift partition [1, 2, 4, 10, 12, 13, 15, 16, 18, 24, 26, 27] set() True
+orbit exponents [[3, 11, 17, 25], [5, 9, 19, 23], [6, 8, 20, 22]] rune orbits [[21, 11, 8, 18], [26, 10, 3, 19], [6, 24, 23, 5]]
+orbit exponents [[1, 13, 15, 27], [2, 12, 16, 26], [4, 10, 18, 24]] rune orbits [[27, 15, 2, 14], [4, 7, 25, 22], [16, 9, 13, 20]]
+geometric binary class all same/total 28 46 null mean fraction 0.4998475138551649 two-sided abs dev tail 2804
+geometric binary class without known -1 same/total 23 36 null mean fraction 0.5008020278102245 two-sided abs dev tail 1232

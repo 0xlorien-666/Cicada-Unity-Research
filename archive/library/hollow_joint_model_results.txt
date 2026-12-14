@@ -1,0 +1,23 @@
+raw 13 forward pairs one-based [(72, 160), (82, 170), (95, 183), (100, 188), (103, 191), (105, 193), (106, 194), (121, 209), (127, 215), (128, 216), (129, 217), (138, 226), (145, 233)]
+GP residue diff multiplicities [41, 33, 29, 26, 24, 27, 29, 30, 29, 29, 29, 32, 30, 27, 26, 26, 27, 30, 32, 29, 29, 29, 30, 29, 27, 24, 26, 29, 33]
+body mirror links 127 direct geometry overlap 0
+mirror score all 5.616591043160537
+frame 11 pairs 2 score 0.4447
+frame 61 pairs 25 score 0.8975
+frame 111 pairs 25 score 1.7939
+frame 161 pairs 25 score 0.82
+frame 211 pairs 25 score 0.3025
+frame 261 pairs 25 score 1.3579
+all coverage matched 26.0 unmatched 103.0 score contrast -0.08914433869146197 two sided p 0.10326
+exclude page break coverage matched 24.0 unmatched 103.0 score contrast -0.08914433869146197 two sided p 0.10326
+d matches x14 3 raw anchors d matches 3 unused 0
+d affine holdout 1 out of 51 chosen [[25, 1], [21, 11]]
+holdout shuffle tail 8351 of 10000 mean 1.7745
+mirror fixed likelihood null 0 20000 mean -0.5763559040046019
+possible difference residues 29 min/max multiplicities 24 41
+candidate letter pairs min max 24 41
+frame split [61, 111] selected 12 test score 2.2056396130545624 fixed12 2.2056396130545624 fixed12 rank 2
+frame split [161, 211, 261] selected 19 test score -0.13693102801367965 fixed12 2.909816431769185 fixed12 rank 1
+full frames shift winners and rank12 [(61, 12, 1), (111, 12, 1), (161, 19, 3), (211, 10, 7), (261, 12, 1)]
+combined rank12 1
+heldout frame rotation null selected 12 score 2.2056396130545624 tail 488 100000

@@ -1,0 +1,14 @@
+S, inverse, diagonal [[1, 12], [1, -12]] [[15, 15], [23, 6]] [[18, 0], [0, 13]]
+anchors 13
+diagonal score -3.855737093946865 null mean -3.809079720544117 tail 2211 2921
+real page56 raw/known -4.011670885782275 -2.700669652243612
+p56 real best ('radix', 0, 'primeJ1', 'product', -1) -3.454463969967609 exact False target rank 132
+p56 synthetic best ('CRT', 1, 'primeJ2', 'sum', -1) -2.700669652243612 exact True target rank 1
+Hollow body models 176 unique 176 selected ('radix', 1, 'digit2', 'sum', 1) train -3.692224501680007 test -3.8055822571419102 raw test -3.904856448165611 holdout tail 110 250 full best tail 203 250
+Roots models 176 unique 176 selected ('radix', 0, 'mobius', 'sum', 1) train -3.752703424582011 test -3.8770730694260047 raw test -3.822547159853575 holdout tail 244 250 full best tail 211 250
+CRT 299 (13, 23) idempotents [92, 208] 809/919 residues [[3, 4], [9, 22]] phi 264
+CRT 308 (4, 7, 11) idempotents [77, 176, 56] 809/919 residues [[1, 4, 6], [3, 2, 6]] phi 120
+CRT 1729 (7, 13, 19) idempotents [988, 1197, 1274] 809/919 residues [[4, 3, 11], [2, 9, 7]] phi 1296
+CRT 8671 (13, 23, 29) idempotents [6670, 6786, 3887] 809/919 residues [[3, 4, 26], [9, 22, 20]] phi 7392
+CRT transfer Hollow body mult 185 inv 139 order3 1 pairs [264, 266] observed [12, 8] expected [9.106, 9.202] max corrected tail 1468 4000
+CRT transfer marker span (excluding Roots) mult 4670 inv 1335 order3 1 pairs [4738, 4747] observed [182, 153] expected [168.917, 169.448] max corrected tail 1164 4000

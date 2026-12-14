@@ -1,0 +1,13 @@
+interior exact forward x14 13
+interior rows (4, 16) models 288 best all (0, 1, 0, 1, 0, 2, -1) 5 per row [1, 0, 1, 3] selected (1, 0, 0, 2, 0, 1, 1) training 4 heldout 0 per row [2, 0, 2, 0]
+fixed index/raw difference [0, 3, 0, 0] fixed GP/raw difference [1, 0, 1, 1]
+null tails full search / trained heldout / fixed selected [9993, 10000, 10000] of 10000 means [6.3873 0.9841 0.9281]
+mirror raw rows (5, 24) models 288 best all (0, 0, 0, 0, 0, 2, -1) 10 per row [1, 1, 0, 2, 6] selected (0, 1, 1, 0, 0, 2, 1) training 7 heldout 3 per row [3, 4, 1, 2, 0]
+fixed index/raw difference [2, 1, 0, 1, 0] fixed GP/raw difference [2, 1, 2, 0, 1]
+null tails full search / trained heldout / fixed selected [5447, 3955, 4047] of 10000 means [9.7515 2.2492 2.3102]
+mirror differential rows (5, 24) models 288 best all (1, 0, 1, 0, 1, 2, -1) 11 per row [3, 2, 0, 3, 3] selected (0, 1, 0, 2, 0, 2, 1) training 7 heldout 2 per row [3, 4, 0, 1, 1]
+fixed index/raw difference [3, 1, 1, 1, 0] fixed GP/raw difference [1, 0, 1, 2, 0]
+null tails full search / trained heldout / fixed selected [2220, 6711, 6777] of 10000 means [9.7398 2.2885 2.3036]
+mirror +12 cancellation endpoint support models 24 selected (1, 2, 1) train 42 heldout 56 of 72 best all 98 of 120
+endpoint null full/heldout [199, 555] of 10000 means [91.6991 49.3696]
+endpoint conditional D-fixed null full/heldout [1288, 1326] of 10000 means [94.8509 51.3106]

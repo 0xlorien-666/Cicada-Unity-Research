@@ -1,0 +1,10 @@
+T^4 [[25, 0], [0, 25]]
+orbit histogram {1: 1, 28: 29, 14: 2}
+anchor count 13 slope counts [(14, 13, 0), (26, 5, 5), (2, 2, 2), (10, 0, 0)]
+new slope orbit 7 of 51 conditional null 5008 14558 mean 5.700714383843935
+horizontal unused blocks 20 orbit hits 1 fixed powers [0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+horizontal block-shuffle tail 50162 100000 mean 0.68214
+vertical unused blocks 19 orbit hits 1 fixed powers [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+vertical block-shuffle tail 50617 100000 mean 0.69432
+J4 equality index 6 51 tail 11527 14558 mean 7.600494573430416
+J4 equality GP 8 51 tail 7586 14558 mean 7.738219535650502

@@ -1,0 +1,13 @@
+positive control raw56, decoded56, decoded57 -4.011670885782275 -2.700669652243612 -2.6356131788215746
+page55 paired positions 7 0
+old rule matches 13
+fixed models [exact,residue,collision-only] [('identity', [1, 2, 1]), ('add7', [3, 4, 1]), ('sub7', [1, 3, 2]), ('mul27', [13, 13, 0]), ('mul14', [1, 2, 1])]
+unconditional tails [[44812, 39232, 24036], [21784, 20881, 29646], [44936, 31352, 12231], [0, 0, 50000], [44934, 40781, 27866]] 50000
+conditional tails [[6347, 6740, 7484], [4529, 3522, 3122], [6176, 3805, 1940], [7484, 7484, 7484], [6380, 5439, 3613]] 7484
+crosspage best exact start 18 reverse False rule mul27 count 11
+crosspage best residue start 18 reverse False rule mul27 count 11
+crosspage best collision-only start 76 reverse True rule identity count 8
+crosspage standardized maxima [5.910197252615805, 4.363402477007632, 5.543080657401759] family tails [11, 381, 127] 1500
+triple 0,+7,-7 29
+pair collision 7 [(np.int64(10), np.int64(23), (2, 3))]
+pair collision -7 [(np.int64(1), np.int64(17), (3, 2))]

@@ -1,0 +1,7 @@
+positive control raw56, decoded56, decoded57 -4.011670885782275 -2.700669652243612 -2.6356131788215746
+ring sums [3186, 2830, 1658, 1721, 1467, 1729, 919]
+actual 308 1096 261
+fixed centers False hits index, GP, both, inner+outer indices, inner+center GP [1870  890  100    7    0] 200000
+fixed centers True hits index, GP, both, inner+outer indices, inner+center GP [2360 1221  166 2360 2360] 200000
+all deletion hits [(35, 20, 308, 1096), (36, 12, 308, 1096), (37, 19, 308, 1096), (40, 27, 308, 1096), (41, 13, 308, 1096), (42, 0, 308, 1096)]
+external anchored windows 110 index hits [(2, 'start', 308, 1080)] GP hits []

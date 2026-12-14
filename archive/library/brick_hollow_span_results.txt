@@ -1,0 +1,15 @@
+lengths 12956 299
+markers [13 23  2] [27  5 15]
+Hollow body GP sum 15279 index sum 4208
+marker span sum 447360
+fixed row layout [('848 row reversed=False index sum', 13), ('848 row reversed=False GP sum', 10), ('848 row reversed=False XOR', 8), ('848 row reversed=False distinct', 10), ('848 row reversed=False first', 10), ('848 row reversed=False last', 14)]
+top [('848 row reversed=False column 2', 19), ('848 column reversed=False last', 18), ('851 column reversed=False column 13', 18), ('848 column reversed=False column 28', 18), ('848 column reversed=True column 15', 18), ('848 row reversed=True column 23', 16), ('851 column reversed=False column 3', 16), ('851 row reversed=True column 20', 16)]
+null all max >= 8658 of 10000 mean 20.1056
+fixed index sum null >= 2129 mean 10.056
+selected output index histogram [14, 6, 13, 3, 10, 8, 19, 15, 6, 6, 10, 12, 9, 13, 9, 12, 9, 9, 7, 11, 17, 10, 8, 10, 12, 9, 10, 11, 11]
+selected zero 14 self 10
+rows complete alphabet 0 mean distinct 18.872909698996654
+expected distinct iid 18.503146932483656
+selector zero null >= 1169 mean 9.827
+selector self null >= 6605 mean 10.9764
+page28 GP 14161 twin totals 14009 14011

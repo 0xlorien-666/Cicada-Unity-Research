@@ -1,0 +1,9 @@
+pair min/max 24 41
+actual frame scores [-2.0354858  -2.05109627 -1.96222661 -2.023735   -1.99849817]
+null means [-2.06491764 -1.97649568 -1.97965037 -2.00662433 -1.92754811] individual tails [253 972 328 617 966] combined tail 875 1000 actual mean -2.0142083694416923
+pooled null 95th -1.8900769490743285
+planted fidelity 1 mean score -1.9555582834439922 mean best score -1.9275860575494874 letter accuracy 0.2953125 exact recovered 0 of 120 detected 31
+planted fidelity 0.95 mean score -1.9579063249903157 mean best score -1.9346035138993944 letter accuracy 0.27586805555555555 exact recovered 0 of 120 detected 27
+planted fidelity 0.9 mean score -1.9759133121432142 mean best score -1.9382293914377313 letter accuracy 0.2548611111111111 exact recovered 0 of 120 detected 26
+planted fidelity 0.8 mean score -1.9985568594863183 mean best score -1.9643180158055704 letter accuracy 0.21336805555555555 exact recovered 0 of 120 detected 16
+planted fidelity 0 mean score -2.088560504593858 mean best score -2.017640064741252 letter accuracy 0.06354166666666666 exact recovered 0 of 120 detected 1

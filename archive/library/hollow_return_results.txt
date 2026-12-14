@@ -1,0 +1,21 @@
+ring, raw length, remaining length, GP, index, GP prime count
+1 68 58 3186 871 450
+2 60 52 2830 780 410
+3 52 38 1658 467 260
+4 44 35 1721 480 268
+5 36 31 1467 414 232
+6 28 27 1729 464 269
+7 20 17 919 253 157
+inner rectangle 4x12 [[21 10 19 21 26 24 25 21  4 26 11  9]
+ [25  7 14 15 23  5  1 16 22  8 12  9]
+ [ 9  6  3 18 20 19 17  2 26 27 22 12]
+ [ 4 23 26 14 23 21 26 13 15 18 14  7]]
+inner ordinary length, GP, index 44 2648 717
+inner excluded global one-based positions and GP [(144, 1, 3), (148, 12, 41), (166, 17, 61), (171, 12, 41)]
+all 27 cube roots [1, 144, 172, 191, 235, 438, 562, 638, 653, 666, 729, 809, 828, 900, 919, 932, 989, 1075, 1166, 1236, 1303, 1394, 1569, 1626, 1654, 1660, 1717]
+809 919 product mod1729 1
+conditional ring7 mean GP,count,index [894.235435  17.317135 246.997975]
+tails fixed919, fixed809or919, any remaining ring809or919, fixed any nonidentity cube root, any remaining ring any root, fixed919and17, fixed919and17and253, fixed919and17and same removed multiset [ 474  948  948 4151 7548  264   55   20] N 200000
+header seven indices [21 25 19 10  7 15 17] GP [ 79 101  71  31  19  53  61]
+inner ring counts for header under identity, neg, inv, neginv, mult14, mult27 [4 6 6 6 4 4]
+header null means [4.18331 5.17877 4.77541 5.36281 5.48041 4.17858] fixed tails [63831 41840 33322 45776 85329 63715] max z corrected 87879 N 100000

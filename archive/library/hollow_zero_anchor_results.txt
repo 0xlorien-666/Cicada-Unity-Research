@@ -1,0 +1,42 @@
+anchor count 13 F [41, 65, 195, 247, 257, 273] mirror edges 127 unique endpoint count 250
+anchor index,d,possible zero-key plaintext indices,mirror partners
+230 2 [0, 10, 23] [(192, -12)]
+231 20 [27] [(191, -12)]
+297 23 [8] []
+298 11 [4] []
+299 9 [18] []
+300 15 [20] []
+301 9 [18] []
+302 9 [18] []
+303 17 [6] []
+304 19 [7] []
+305 16 [26] []
+306 1 [16] []
+307 21 [21] []
+F index,d,previous,following,mirror partners
+41 26 3 26 [(81, 12)]
+65 8 21 24 [(57, -12)]
+195 23 6 23 [(227, 12)]
+247 4 25 27 [(275, 12)]
+257 1 28 14 [(265, 12)]
+273 16 13 17 [(249, -12)]
+prior uniform entropy 4.85798099512757
+a,b,f 230 192 0 H 3.951 4.84 top a [(23, np.float64(0.186)), (0, np.float64(0.186)), (10, np.float64(0.186))] top b [(28, np.float64(0.067)), (27, np.float64(0.033)), (26, np.float64(0.033))]
+a,b,f 230 192 0.6 H 3.844 3.986 top a [(23, np.float64(0.192)), (0, np.float64(0.192)), (10, np.float64(0.192))] top b [(2, np.float64(0.359)), (28, np.float64(0.038)), (26, np.float64(0.035))]
+a,b,f 230 192 0.8 H 3.777 3.46 top a [(23, np.float64(0.194)), (0, np.float64(0.194)), (10, np.float64(0.194))] top b [(2, np.float64(0.473)), (26, np.float64(0.035)), (6, np.float64(0.035))]
+a,b,f 230 192 1 H 3.664 2.768 top a [(23, np.float64(0.196)), (0, np.float64(0.196)), (10, np.float64(0.196))] top b [(2, np.float64(0.588)), (6, np.float64(0.036)), (26, np.float64(0.036))]
+a,b,f 231 191 0 H 3.723 4.84 top a [(27, np.float64(0.431)), (28, np.float64(0.02)), (26, np.float64(0.02))] top b [(22, np.float64(0.067)), (27, np.float64(0.033)), (26, np.float64(0.033))]
+a,b,f 231 191 0.6 H 3.672 4.291 top a [(27, np.float64(0.425)), (25, np.float64(0.044)), (13, np.float64(0.044))] top b [(11, np.float64(0.268)), (7, np.float64(0.049)), (22, np.float64(0.038))]
+a,b,f 231 191 0.8 H 3.619 3.95 top a [(27, np.float64(0.424)), (25, np.float64(0.052)), (13, np.float64(0.052))] top b [(11, np.float64(0.346)), (7, np.float64(0.055)), (0, np.float64(0.039))]
+a,b,f 231 191 1 H 3.521 3.496 top a [(27, np.float64(0.422)), (25, np.float64(0.06)), (13, np.float64(0.06))] top b [(11, np.float64(0.422)), (7, np.float64(0.06)), (23, np.float64(0.04))]
+prior LP1 frequency entropy 4.285973128436186
+a,b,f 230 192 0 H 3.494 4.302 top a [(10, np.float64(0.304)), (23, np.float64(0.201)), (0, np.float64(0.081))] top b [(18, np.float64(0.123)), (3, np.float64(0.089)), (24, np.float64(0.072))]
+a,b,f 230 192 0.6 H 3.153 3.404 top a [(10, np.float64(0.34)), (23, np.float64(0.225)), (0, np.float64(0.091))] top b [(2, np.float64(0.427)), (24, np.float64(0.087)), (18, np.float64(0.051))]
+a,b,f 230 192 0.8 H 2.968 2.751 top a [(10, np.float64(0.353)), (23, np.float64(0.233)), (0, np.float64(0.095))] top b [(2, np.float64(0.565)), (24, np.float64(0.092)), (1, np.float64(0.047))]
+a,b,f 230 192 1 H 2.691 1.776 top a [(10, np.float64(0.367)), (23, np.float64(0.242)), (0, np.float64(0.098))] top b [(2, np.float64(0.707)), (24, np.float64(0.097)), (1, np.float64(0.046))]
+a,b,f 231 191 0 H 4.285 4.288 top a [(27, np.float64(0.114)), (18, np.float64(0.11)), (3, np.float64(0.08))] top b [(18, np.float64(0.124)), (3, np.float64(0.089)), (24, np.float64(0.073))]
+a,b,f 231 191 0.6 H 4.327 4.095 top a [(3, np.float64(0.153)), (7, np.float64(0.072)), (10, np.float64(0.064))] top b [(15, np.float64(0.147)), (16, np.float64(0.102)), (3, np.float64(0.101))]
+a,b,f 231 191 0.8 H 4.158 3.886 top a [(3, np.float64(0.185)), (7, np.float64(0.09)), (20, np.float64(0.077))] top b [(15, np.float64(0.182)), (16, np.float64(0.118)), (7, np.float64(0.115))]
+a,b,f 231 191 1 H 3.701 3.483 top a [(3, np.float64(0.223)), (7, np.float64(0.111)), (20, np.float64(0.092))] top b [(15, np.float64(0.223)), (7, np.float64(0.143)), (16, np.float64(0.137))]
+zero compatible 13 of 13 p55 11 of 11 body 248 of 307
+anchor enrichment null 3216 100000 p55 only 4862

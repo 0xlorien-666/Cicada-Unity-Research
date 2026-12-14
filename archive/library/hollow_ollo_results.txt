@@ -1,0 +1,17 @@
+O,L 7 73
+word literal [('HOLLOW', np.int64(202), 61), ('HOOW', np.int64(56), 21), ('HLLW', np.int64(188), 55), ('HW', np.int64(42), 15)]
+actual heading indices [24 19 21 23 27  2 14 10 19]
+54 O,L 11 6 [(221, np.int64(12148), np.int64(3318)), (226, np.int64(11787), np.int64(3231)), (215, np.int64(11710), np.int64(3198)), (184, np.int64(10196), np.int64(2792))]
+55 O,L 0 1 [(76, np.int64(3651), np.int64(1016)), (75, np.int64(3578), np.int64(996)), (75, np.int64(3578), np.int64(996)), (56, np.int64(2726), np.int64(764))]
+all O,L 11 7 [(297, np.int64(15799), np.int64(4334)), (301, np.int64(15365), np.int64(4227)), (290, np.int64(15288), np.int64(4194)), (240, np.int64(12922), np.int64(3556))]
+1 O,L 1 0 [(67, np.int64(3506), np.int64(958)), (68, np.int64(3513), np.int64(961)), (67, np.int64(3506), np.int64(958)), (57, np.int64(3179), np.int64(868))]
+2 O,L 3 3 [(57, np.int64(3167), np.int64(869)), (57, np.int64(2969), np.int64(818)), (54, np.int64(2948), np.int64(809)), (46, np.int64(2590), np.int64(711))]
+3 O,L 2 0 [(50, np.int64(2387), np.int64(655)), (52, np.int64(2401), np.int64(661)), (50, np.int64(2387), np.int64(655)), (36, np.int64(1644), np.int64(461))]
+4 O,L 2 1 [(42, np.int64(2206), np.int64(607)), (43, np.int64(2147), np.int64(593)), (41, np.int64(2133), np.int64(587)), (32, np.int64(1634), np.int64(454))]
+5 O,L 2 2 [(34, np.int64(1746), np.int64(489)), (34, np.int64(1614), np.int64(455)), (32, np.int64(1600), np.int64(449)), (27, np.int64(1307), np.int64(368))]
+6 O,L 0 0 [(28, np.int64(1770), np.int64(476)), (28, np.int64(1770), np.int64(476)), (28, np.int64(1770), np.int64(476)), (27, np.int64(1729), np.int64(464))]
+7 O,L 1 1 [(19, np.int64(1017), np.int64(280)), (19, np.int64(951), np.int64(263)), (18, np.int64(944), np.int64(260)), (15, np.int64(839), np.int64(230))]
+literal consecutive patterns [((3, 20, 20, 3), []), ((3, 3), []), ((20, 20), [])]
+all ordinary pairs 276 remove18 20 remove18 and one in p55 5 one in p55 20
+conditional controls N 100000 ring2 ix809, any ix809, any ix809/919, ring5 GP1600, joint, frozen ring6 any O/L [ 632  824 1551  132    0    0]
+phi/pi verification [(3186, 175, 120), (2830, 188, 160), (1658, 144, 96), (1721, 267, 132), (1467, 164, 112), (1729, 210, 268), (919, 156, 156)]

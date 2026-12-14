@@ -1,0 +1,15 @@
+a,b,m,C,area 432.37464001395443 160.86454728702677 0.8615795504714348 1962.6625768415554 218509.55230487543
+dot gaps area [0.195805 0.094799 0.394666 0.110752 0.203978]
+dot gaps arc [0.251447 0.104879 0.381335 0.123328 0.13901 ]
+dot gaps period [0.137723 0.077782 0.415003 0.090639 0.278853]
+equal-area eighth angle 45 equal-arc eighth angle 55.78237738737077 arc at area eighth 0.09161380907819815
+weights mod29 {'equal-polar area': array([12, 28,  2, 23, 23,  2, 28, 12, 12, 28,  2, 23, 23,  2, 28, 12]), 'equal-polar arc': array([10, 11, 13,  3,  3, 13, 11, 10, 10, 11, 13,  3,  3, 13, 11, 10]), 'equal-polar period': array([16, 14, 21, 15, 15, 21, 14, 16, 16, 14, 21, 15, 15, 21, 14, 16]), 'equal-area arc': array([ 6, 24, 13, 23, 23, 13, 24,  6,  6, 24, 13, 23, 23, 13, 24,  6]), 'equal-area period': array([ 6,  4, 17, 11, 11, 17,  4,  6,  6,  4, 17, 11, 11, 17,  4,  6]), 'five-dot area': array([ 1, 28,  2,  4,  3,  1, 28,  2,  4,  3,  1, 28,  2,  4,  3,  1]), 'five-dot arc': array([17,  2, 27,  8, 13, 17,  2, 27,  8, 13, 17,  2, 27,  8, 13, 17]), 'five-dot period': array([12, 23,  9, 27, 26, 12, 23,  9, 27, 26, 12, 23,  9, 27, 26, 12]), 'uniform': array([2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2])}
+max novel weighted edge matches 7 ('equal-polar arc', 'five-dot arc') top [(('equal-polar arc', 'five-dot arc'), 7), (('five-dot arc', 'uniform'), 6), (('five-dot area', 'five-dot arc'), 6), (('uniform', 'five-dot arc'), 5), (('five-dot period', 'equal-area period'), 4)]
+conditional controls 2262 exceed 574 mean max 5.887267904509284 original matches 13
+ring 1 length 68 F anchors [23] alternating index sum 79 alternating GP sum 275 reconstructed 68
+ring 2 length 60 F anchors [18, 41] alternating index sum -24 alternating GP sum -114 reconstructed 60
+ring 3 length 52 F anchors [23, 30, 40] alternating index sum -89 alternating GP sum -337 reconstructed 52
+ring 4 length 44 F anchors [] alternating index sum -5 alternating GP sum -44 reconstructed 44
+ring 5 length 36 F anchors [] alternating index sum 85 alternating GP sum 356 reconstructed 36
+ring 6 length 28 F anchors [] alternating index sum -36 alternating GP sum -162 reconstructed 28
+ring 7 length 20 F anchors [] alternating index sum -5 alternating GP sum -36 reconstructed 20

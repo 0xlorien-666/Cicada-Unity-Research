@@ -1,0 +1,23 @@
+positive control raw56, decoded56, decoded57 -4.011670885782275 -2.700669652243612 -2.6356131788215746
+ring sums [3186, 2830, 1658, 1721, 1467, 1729, 919]
+square outer 48 log product 164.4534707803641 mod products [17, 0, 875, 686, 1482, 2442] factor counts [(np.int64(2), 3), (np.int64(3), 3), (np.int64(11), 1), (np.int64(13), 3), (np.int64(17), 2), (np.int64(19), 2), (np.int64(31), 5), (np.int64(37), 1), (np.int64(41), 3), (np.int64(43), 1), (np.int64(47), 2), (np.int64(53), 5), (np.int64(61), 2), (np.int64(67), 5), (np.int64(71), 3), (np.int64(79), 1), (np.int64(89), 1), (np.int64(101), 2), (np.int64(109), 3)]
+square inner 24 log product 82.67858135314518 mod products [21, 59, 139, 15, 13, 1324] factor counts [(np.int64(5), 4), (np.int64(13), 2), (np.int64(17), 1), (np.int64(23), 2), (np.int64(41), 2), (np.int64(43), 1), (np.int64(47), 2), (np.int64(53), 1), (np.int64(61), 3), (np.int64(71), 2), (np.int64(79), 1), (np.int64(97), 1), (np.int64(107), 2)]
+square center 3 log product 13.396113347260878 mod products [13, 64, 358, 455, 423, 544] factor counts [(np.int64(83), 1), (np.int64(89), 2)]
+Hollow filtered ring 1 n 58 log product 215.00209372411774 mod products [17, 13, 841, 891, 0, 1931]
+Hollow filtered ring 2 n 52 log product 194.8055610380699 mod products [10, 35, 510, 238, 0, 477]
+Hollow filtered ring 3 n 38 log product 129.4515081686243 mod products [0, 56, 36, 115, 0, 1133]
+Hollow filtered ring 4 n 35 log product 126.01310338873489 mod products [4, 62, 905, 299, 0, 2530]
+Hollow filtered ring 5 n 31 log product 110.2891735828373 mod products [21, 27, 742, 147, 364, 596]
+Hollow filtered ring 6 n 27 log product 107.58511397538686 mod products [0, 93, 40, 474, 1615, 1531]
+Hollow filtered ring 7 n 17 log product 62.32312826286821 mod products [14, 80, 356, 912, 0, 2687]
+three squares index peak (np.int64(1), np.int64(2), np.int64(4)) power 0.045268710782773475 tail 16114 20000
+three squares prime peak (np.int64(1), np.int64(2), np.int64(4)) power 0.0463870388151075 tail 15388 20000
+three squares logprime peak (np.int64(1), np.int64(2), np.int64(4)) power 0.045937401177878256 tail 15588 20000
+family peak adjusted 13445 15000
+Hollow interior index peak (np.int64(3), np.int64(1)) power 0.04965293807421623 tail 2438 20000
+ lag64 corr -0.36097859963535905 two sided tail 91 20000
+Hollow interior prime peak (np.int64(3), np.int64(1)) power 0.05008805068178918 tail 2344 20000
+ lag64 corr -0.3423198289110564 two sided tail 148 20000
+Hollow interior logprime peak (np.int64(3), np.int64(1)) power 0.0409687871941717 tail 6222 20000
+ lag64 corr -0.36830084176838873 two sided tail 75 20000
+family peak adjusted 2616 15000

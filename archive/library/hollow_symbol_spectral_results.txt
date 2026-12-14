@@ -1,0 +1,47 @@
+positive control raw56, decoded56, decoded57 -4.011670885782275 -2.700669652243612 -2.6356131788215746
+ring sums [3186, 2830, 1658, 1721, 1467, 1729, 919]
+dot cross normalized RMS (np.float64(0.6230937835723984), (0, 1, 4, 2, 3))
+D4 orbit keys [(0, 0), (0, 1), (0, 2), (1, 1), (1, 2), (2, 2)]
+(0, 0) size 1 GP [89, 89, 83] index [23, 23, 22]
+(0, 1) size 4 GP [166, 206, 36] index [46, 58, 14]
+(0, 2) size 4 GP [224, 254, 240] index [60, 70, 66]
+(1, 1) size 4 GP [300, 224, 164] index [80, 63, 47]
+(1, 2) size 8 GP [333, 321, 410] index [94, 91, 114]
+(2, 2) size 4 GP [210, 77, 152] index [57, 23, 45]
+cross inner plus GP [255, 295, 119] 669 index [69, 81, 36] 186
+cross full plus GP [479, 549, 359] 1387 index [129, 151, 102] 382
+cross inner diagonal X GP [389, 313, 247] 949 index [103, 86, 69] 258
+cross full diagonal X GP [599, 390, 399] 1388 index [160, 109, 114] 383
+D4 exact matches identity per transform [4, 2, 4, 2, 4, 6] null means [1.89, 1.89, 1.97, 1.9, 2.3, 2.32]
+D4 adjusted tail 5146 15000
+phase all observed 0.3117143001489485 null mean 0.11355758142401949 tail 53 20000 angle 0.4008676278795055
+phase left observed 0.27981409421186954 null mean 0.1584122643789909 tail 1688 20000 angle 0.022494726164338022
+phase right observed 0.3778212057663922 null mean 0.15971052896004306 tail 218 20000 angle 0.677984839257601
+phase first 32 observed 0.3985261892118084 null mean 0.15759421870831417 tail 109 20000 angle 0.4192619043585936
+phase last 32 observed 0.22508921773437338 null mean 0.15713367354002744 tail 4022 20000 angle 0.3682961708156494
+phase geometry vertical translate 0.3117143001489485 0.11355758142401949 53 20000
+phase geometry horizontal translate 0.12792529770671215 0.1156525681098015 7676 20000
+phase geometry top-bottom mirror 0.06214648659542232 0.11460510136716916 15885 20000
+phase geometry left-right mirror 0.0407417864937398 0.11440586999168559 18147 20000
+phase geometry half turn 0.09430043011130945 0.11385843728765153 11675 20000
+phase frequency 23 0.10208492201197313 10283 20000
+phase frequency 24 0.07485787034873506 14057 20000
+phase frequency 24.5 0.17232282304282354 3077 20000
+phase frequency 25 0.3106832171251475 53 20000
+phase frequency 25.01085758014569 0.31171430014894846 53 20000
+phase frequency 25.5 0.24472881109899491 389 20000
+phase frequency 26 0.0983384678915222 10868 20000
+phase frequency 27 0.2067393652133691 1304 20000
+phase frequency 30.424876125859512 0.24685746348853307 567 20000
+section nonoverlap phase 7 5 0.13478331035463376
+section nonoverlap phase 8 8 0.29394460428871916
+section nonoverlap phase 9 13 0.2205923831031718
+section nonoverlap phase 10 14 0.2515626920155914
+section nonoverlap phase 11 7 0.1933795923099106
+section nonoverlap phase 12 11 0.2525049957467283
+section nonoverlap phase 13 13 0.23038068768770545
+section nonoverlap phase 14 23 0.33034261048848107
+section nonoverlap phase 15 2 0.10932172670969682
+difference full diagonal minus plus 1 1
+cross null preserving rings: GP diff+1, index diff+1, both+1, both within1, both abs1 [710, 1545, 48, 326, 209] 200000
+magic full plus, X 5793 5793

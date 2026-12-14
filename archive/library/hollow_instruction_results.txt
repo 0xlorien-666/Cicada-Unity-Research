@@ -1,0 +1,9 @@
+positive control raw56, decoded56, decoded57 -4.011670885782275 -2.700669652243612 -2.6356131788215746
+ring sums [3186, 2830, 1658, 1721, 1467, 1729, 919]
+ring models 384 best (3, 1, False, 'F', 'carry0', -1) -3.686091195701914 raw same path -3.804063272407592
+best raw ring traversal -3.7942732200895466
+ring null maximum score, maximum gain 707 1262 2000 bestgain 0.11797207670567778
+square magic sums [3301 3301 3301 3301 3301] [3301 3301 3301 3301 3301] ring sums 10404 5292 809
+square ring totients [3264, 1512, 808]
+page fold counts rows orientation, cols id neg inv both 14 27 [[5, 6, 1, 8, 10, 9], [8, 9, 6, 3, 13, 6], [11, 8, 11, 8, 12, 7], [9, 9, 10, 7, 10, 14], [5, 6, 1, 8, 9, 10], [8, 7, 7, 3, 5, 10], [4, 5, 9, 6, 11, 11], [8, 10, 6, 13, 11, 11]]
+page fold strongest (np.int64(3), np.int64(5)) count 14 mean 8.46 z 1.917954200088479 max adjusted tail 5810 8000

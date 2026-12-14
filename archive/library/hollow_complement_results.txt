@@ -1,0 +1,21 @@
+positive control raw56, decoded56, decoded57 -4.011670885782275 -2.700669652243612 -2.6356131788215746
+pair cardinalities [('prime totient', 24), ('index totient', 29), ('quotient', 29), ('reflected', 29), ('inverse', 29)]
+shift 0 collisions [(np.int64(0), np.int64(10), (np.int64(2), np.int64(2))), (np.int64(0), np.int64(23), (np.int64(2), np.int64(2))), (np.int64(1), np.int64(17), (np.int64(3), np.int64(3))), (np.int64(5), np.int64(19), (np.int64(13), np.int64(13))), (np.int64(10), np.int64(23), (np.int64(2), np.int64(2))), (np.int64(13), np.int64(25), (np.int64(14), np.int64(14)))]
+shift 7 collisions [(np.int64(10), np.int64(23), (np.int64(2), np.int64(3)))]
+shift 22 collisions [(np.int64(1), np.int64(17), (np.int64(3), np.int64(2)))]
+unique fixed maps 24
+incl inverse 47
+models 4512 raw -3.7228682788468372 -3.904856448165611
+train54 (232, False, True, 1, 0, ('inverse map', ('quotient', True, False, True))) -3.6089366555833235 heldout -3.947356317202386
+top10 holdout mean -3.860243680446581
+train55 (85, True, True, -1, 0, ('rank', 'quotient', False)) -3.465102617823784 heldout -3.833793781695583
+top10 holdout mean -3.8491083414216893
+null observed [-3.6089366555833235, -3.465102617823784, -3.947356317202386] hits [62, 123, 270] N 300 means [-3.6222631892179113, -3.4661459445060707, -3.8225775150883936]
+ambiguity 54 0 nonF 229 degenerate shifts 23 ambiguous observed [(17, 0, [5, 19]), (101, 0, [5, 19]), (209, 0, [1, 17])]
+ambiguity 54 84 nonF 229 degenerate shifts 23 ambiguous observed [(144, 7, [1, 17]), (154, 7, [1, 17]), (165, 0, [5, 19]), (189, 0, [13, 25])]
+ambiguity 54 85 nonF 229 degenerate shifts 23 ambiguous observed [(8, 22, [10, 23]), (14, 0, [1, 17]), (75, 0, [0, 10, 23]), (216, 0, [5, 19])]
+ambiguity 54 229 nonF 229 degenerate shifts 24 ambiguous observed [(61, 22, [10, 23]), (70, 7, [1, 17]), (89, 0, [13, 25]), (91, 22, [10, 23]), (186, 0, [0, 10, 23])]
+ambiguity 55 0 nonF 73 degenerate shifts 10 ambiguous observed [(73, 0, [1, 17])]
+ambiguity 55 84 nonF 73 degenerate shifts 8 ambiguous observed [(15, 0, [13, 25]), (39, 22, [10, 23]), (74, 7, [1, 17])]
+ambiguity 55 85 nonF 73 degenerate shifts 9 ambiguous observed [(30, 7, [1, 17]), (73, 7, [1, 17]), (76, 0, [0, 10, 23])]
+ambiguity 55 229 nonF 73 degenerate shifts 9 ambiguous observed [(7, 7, [1, 17]), (13, 22, [10, 23]), (19, 0, [1, 17])]

@@ -1,0 +1,19 @@
+Hollow total length 308
+full GP (np.float64(15812.0), np.float64(150.2315239990875)) index (np.float64(4350.0), np.float64(150.69425417676607)) geometric midpoint 153.5 ends [24 10]
+body GP (np.float64(15210.0), np.float64(146.11764705882354)) index (np.float64(4189.5), np.float64(147.5)) geometric midpoint 149.0 ends [27 10]
+p54 GP (np.float64(12125.0), np.float64(115.0579834156424)) index (np.float64(3326.0), np.float64(115.39879566128762)) geometric midpoint 115.5 ends [24 26]
+p55 GP (np.float64(3596.0), np.float64(36.85273909378299)) index (np.float64(1000.5), np.float64(37.081559480312315)) geometric midpoint 37.5 ends [21 10]
+ring 1 closed area 3513.0 raw sum 3513
+ring 2 closed area 3188.0 raw sum 3188
+ring 3 closed area 2401.0 raw sum 2401
+ring 4 closed area 2220.0 raw sum 2220
+ring 5 closed area 1760.0 raw sum 1760
+ring 6 closed area 1770.0 raw sum 1770
+ring 7 closed area 1024.0 raw sum 1024
+fixed metrics raw, mean, diff, novel mean, novel diff, pair midpoint compatible [13  4  3  1  0 52]
+ring/page preserve N 20000 means [ 2.34135  2.0569   2.08045  1.97535  1.9989  53.04785] exceed [    0  3033  6908 17308 20000 14146]
+freeze matched lower cells N 2306 means [13.          4.23156982  4.38464874  1.23156982  1.38464874 51.12359063] exceed [2306 1662 2306 1662 2306 1050]
+weighted midpoint full observed 150.2315239990875 null mean 150.1403860844721 abs distance from null mean tail 0.9833
+weighted midpoint body observed 146.11764705882354 null mean 146.02904387668036 abs distance from null mean tail 0.9833
+weighted midpoint p54 observed 115.0579834156424 null mean 116.03585673534302 abs distance from null mean tail 0.8413
+weighted midpoint p55 observed 36.85273909378299 null mean 38.114010847391654 abs distance from null mean tail 0.6314

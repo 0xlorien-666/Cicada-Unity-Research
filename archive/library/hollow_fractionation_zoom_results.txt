@@ -1,0 +1,20 @@
+orbit table [[2, 27, 15, 14], [3, 26, 10, 19], [4, 25, 22, 7], [5, 24, 6, 23], [8, 21, 11, 18], [9, 20, 13, 16]]
+planted 95 models 408 exact models 1 best ('shift-7', 1, 2) exact rank 1 best exact True raw -3.6916956562337124 plain -2.6356131788215746
+Hollow selected ('shift-13', 0, 0) train -3.6558660448580698 test -3.910289579550599 raw scores [-3.7228682788468372, -3.904856448165611] test best -3.611729318835559 models 408
+Hollow control 397 600 best test corrected 223 600
+section | ordinary pairs | same orbit obs/exp | same state obs/exp | both obs/exp | neither obs/exp
+7 495 [60, np.float64(82.34)] [112, np.float64(123.24)] [3, np.float64(20.27)] [326, np.float64(309.69)]
+8 783 [99, np.float64(130.13)] [194, np.float64(195.73)] [6, np.float64(32.54)] [496, np.float64(489.68)]
+9 1164 [163, np.float64(194.82)] [255, np.float64(290.74)] [7, np.float64(48.51)] [753, np.float64(726.95)]
+10 1314 [178, np.float64(218.78)] [302, np.float64(329.01)] [9, np.float64(54.82)] [843, np.float64(821.04)]
+11 688 [100, np.float64(114.17)] [163, np.float64(171.48)] [10, np.float64(28.32)] [435, np.float64(430.67)]
+12 965 [125, np.float64(160.35)] [215, np.float64(240.85)] [9, np.float64(39.78)] [634, np.float64(603.58)]
+13 1197 [178, np.float64(199.25)] [269, np.float64(298.84)] [11, np.float64(49.48)] [761, np.float64(748.4)]
+14 2030 [246, np.float64(338.55)] [480, np.float64(507.54)] [17, np.float64(84.74)] [1321, np.float64(1268.64)]
+15 213 [33, np.float64(36.12)] [45, np.float64(53.72)] [3, np.float64(8.76)] [138, np.float64(131.92)]
+16 61 [6, np.float64(10.19)] [16, np.float64(15.11)] [2, np.float64(2.37)] [41, np.float64(38.07)]
+17 74 [3, np.float64(12.33)] [15, np.float64(20.85)] [1, np.float64(5.43)] [57, np.float64(46.24)]
+pooled adjacent stats [1181, 2028, 75, 8820] null means [1467.0533333333333, 2199.8758333333335, 363.075, 8820.0] null sd [33.18080000375049, 41.59956429225616, 18.71045273815327, 0.0] lower tails [0, 0, 0, 1200] B 1200
+conditional label control excluding repeats: observed [1106, 1953] mean [1140.72465, 1901.18605] sd [29.604913990375096, 36.51862860784219] lower tails [2475, 18517] upper tails [17656, 1562] B 20000
+LP1 plaintext same orbit/state/both/total [276, 572, 69, 2312]
+LP2 solved plaintext same orbit/state/both/total [13, 32, 4, 148]
