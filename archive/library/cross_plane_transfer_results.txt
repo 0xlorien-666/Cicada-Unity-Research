@@ -1,0 +1,34 @@
+plane pair counts Cross [32, 32, 32] span [308, 168, 132]
+0 identity Cross 2 1.19 0.703 span 9 10.64 -0.506
+0 Atbash sum28 Cross 0 1.1 -1.073 span 14 10.55 1.095
+0 negation sum0 Cross 1 1.15 -0.148 span 11 10.66 0.105
+0 times14 Cross 0 1.02 -0.998 span 11 10.75 0.078
+0 times27 Cross 1 1.06 -0.055 span 12 10.64 0.424
+0 shift12 Cross 1 1.08 -0.082 span 9 10.58 -0.495
+0 shift15 Cross 2 1.12 0.822 span 7 10.7 -1.166
+0 shift24 Cross 2 1.12 0.945 span 9 10.59 -0.497
+1 identity Cross 1 1.08 -0.078 span 7 5.81 0.502
+1 Atbash sum28 Cross 1 1.12 -0.113 span 11 5.73 2.242
+1 negation sum0 Cross 1 1.19 -0.178 span 7 5.82 0.503
+1 times14 Cross 4 1.06 2.914 span 5 5.79 -0.332
+1 times27 Cross 1 1.06 -0.059 span 6 5.83 0.072
+1 shift12 Cross 0 1.11 -1.066 span 9 5.75 1.386
+1 shift15 Cross 1 1.13 -0.118 span 5 5.8 -0.334
+1 shift24 Cross 0 1.09 -1.068 span 7 5.8 0.502
+2 identity Cross 0 1.03 -1.037 span 3 4.52 -0.732
+2 Atbash sum28 Cross 2 1.08 0.921 span 5 4.55 0.213
+2 negation sum0 Cross 0 1.14 -1.095 span 3 4.56 -0.753
+2 times14 Cross 1 1.08 -0.073 span 3 4.57 -0.746
+2 times27 Cross 1 1.12 -0.119 span 6 4.63 0.648
+2 shift12 Cross 2 1.16 0.8 span 1 4.55 -1.704
+2 shift15 Cross 0 1.14 -1.097 span 4 4.55 -0.263
+2 shift24 Cross 1 1.06 -0.063 span 3 4.57 -0.748
+Cross best 1 times14 count 4 family p 0.20088995550222488
+Fixed transfer to span 5 expected 5.78625 p 0.688515574221289
+308-pair plane strongest Atbash sum28 14 10.54795 family p 0.6605169741512924
+Cross zero counts by central-plane class [(0, 512, 27), (1, 192, 7), (2, 24, 0), (3, 1, 0)]
+Controls rotate each physical page independently, retain its rune sequence and inventory. These are conditional exploratory tests, not evidence of authorship.
+art page 0 full-page 180 degree IoU 0.9861173189947898
+art page 1 full-page 180 degree IoU 0.9847238227963444
+art page 2 full-page 180 degree IoU 0.9847238227963444
+page1 vs page2 left cross exact mask True right True
