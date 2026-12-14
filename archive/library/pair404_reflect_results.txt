@@ -1,0 +1,18 @@
+page 6 lines [20, 44, 68, 71, 89, 108, 128, 152, 174, 196] sentences [71, 82, 189, 196]
+page 7 lines [20, 41, 62, 84, 106, 129, 150, 173, 194, 208] sentences [19, 162, 194, 200, 208]
+page 21 lines [22, 45, 69, 93, 117, 139, 161, 185, 204, 226, 249, 273] sentences [240, 273]
+page 22 lines [22, 46, 69, 92, 111, 131] sentences [35, 103, 117, 131]
+context ᚫᚻᛡᚠᛠᚣᚪᚦ|ᛚᛏᛒᚢᛝᛖᛋᛗ
+word boundaries around 60 [(54, '-'), (65, '-')]
+X 71 4070 {2: 1, 5: 1, 11: 1, 37: 1} 1440 index 1176 F 1
+Y 71 3650 {2: 1, 5: 2, 73: 1} 1440 index 1072 F 3
+X rem 333 17762 {2: 1, 83: 1, 107: 1} 8692 index 5210 F 3
+Y rem 333 16406 {2: 1, 13: 1, 631: 1} 7560 index 4839 F 11
+reflect 71 match 6 hist 49
+book fixed 71 masks 108 phi1440 [(6, 'prefix', 4070), (22, 'suffix', 3650), (35, 'suffix', 3472)]
+null fixed reflected suffix 49999 phi1440 1827 sum3650 35 mean 3291.5493909878196
+404 repeated length within section shuffle 2 4762 19999 mean 0.9634481724086205
+plus 4 block sums [10972, 10332, 10119, 10465] 4 stride sums [10175, 10549, 10713, 10451] sum 41888
+minus 4 block sums [596, -150, 813, 517] 4 stride sums [3, 197, 1149, 427] sum 1776
+reflect plus 4 block sums [10758, 9744, 10707, 10679] 4 stride sums [10101, 10155, 11107, 10525] sum 41888
+reflect minus 4 block sums [810, 438, 225, 303] 4 stride sums [77, 591, 755, 353] sum 1776

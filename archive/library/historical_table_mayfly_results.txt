@@ -1,0 +1,16 @@
+file-size arithmetic (sizes reported in user inventory, bytes not inspected)
+4010732 {2: 2, 11: 1, 91153: 1} 0o17231354 0x3d32ec prime index -
+3992970 {2: 1, 3: 1, 5: 1, 167: 1, 797: 1} 0o17166612 0x3ced8a prime index -
+118818811 {118818811: 1} 0o705203773 0x71507fb prime index 6778258
+1183811 {1183811: 1} 0o4410103 0x121043 prime index 91774
+3368 {2: 3, 421: 1} 0o6450 0xd28 prime index -
+117635000 {2: 3, 5: 4, 7: 1, 3361: 1} 0o700573670 0x702f7b8 prime index -
+17762 {2: 1, 83: 1, 107: 1} 0o42542 0x4562 prime index -
+table missing sum 110948 retained sum 589949
+10-wide missing column sums [10582, 10698, 10820, 10904, 11026, 11132, 11262, 11402, 11502, 11620]
+pause columns missing rectangle [89, 139, 193, 251, 311, 373, 433, 491, 569, 619, 683, 757, 827, 887, 971, 1033, 1097, 1181] sum 10904
+pause row delta 290 29
+Mayfly separator transpositions 48 chosen on pp23-24 (1, 0, 'even odd') train improvement 0.0939085905208365 test pp25-26 0.005894944465491572 overall 0.04752185081025154
+Mayfly shuffle full selection controls train 43 holdout 94 / 199
+bookwide strongest missing-mask lag 11 1 observed 80 expected 96.92392392392392 z -2.522723212493558 global max control 645 / 999
+Mayfly lag 1..10 [80, 103, 96, 85, 104, 90, 99, 98, 87, 103] [96.92, 95.74, 95.51, 95.11, 95.01, 95.07, 94.51, 94.05, 93.78, 93.48] [-2.523, 1.088, 0.073, -1.457, 1.403, -0.768, 0.669, 0.598, -0.968, 1.435]

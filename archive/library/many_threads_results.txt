@@ -1,0 +1,24 @@
+source sizes 3368 3368 equal True
+square residue multiplicities Counter({np.int64(2): 420, np.int64(1): 1})
+rotation equivariance True
+pair displacement counts Counter({(np.int64(15), np.int64(14)): 210, (np.int64(-14), np.int64(15)): 210})
+layout 0 0 extra bytes [191, 149, 214, 222] center bytes [17, 190, 239, 165]
+layout 0 1 extra bytes [177, 15, 140, 60] center bytes [12, 37, 245, 71]
+layout 1 0 extra bytes [191, 83, 192, 204] center bytes [214, 27, 24, 128]
+layout 1 1 extra bytes [15, 238, 49, 60] center bytes [234, 252, 38, 15]
+pair metrics equality,corr,bit difference [[0.006547619047619048, 0.04401369100851504, 0.4973958333333333], [0.006547619047619048, 0.04375178957545402, 0.4973214285714286], [0.004166666666666667, -0.037523275587466806, 0.4984375], [0.004166666666666667, -0.03902130455325088, 0.49828869047619045]]
+pair omnibus 1.804024499169649 521 999
+cuneiform cut 746 1680
+double cover keys 320 winner ((0, 0), 'xor', 29, 'block', -1) heldout -0.26213242402904113 raw -0.20507648224365235 controls 189 199
+mask row sums [9, 29, 29, 29, 29, 29, 26, 0, 0, 0, 0, 0, 0, 0, 0, 0] column sums [6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 7, 7, 7, 7, 7, 7, 6, 6, 6]
+mask rank real 3 row transition positions [ 20 200]
+NTT 1638 6553 3447 order 1638
+NTT zero bins [[287], [], [36], []]
+NTT controls [24, 99, 21, 99] 99 means [0.2727272727272727, 0.24242424242424243, 0.24242424242424243, 0.1919191919191919] max 61
+cancellation coords 47 7x39 (2, 8) 7x3x13 (2, 1, 8) checksum 376 runes ᚹᛠᛖᛠᛁᛇ
+cancellation coords 134 7x39 (4, 17) 7x3x13 (4, 2, 4) checksum 340 runes ᛡᚩᚦᚫᚣᚷ
+cancellation coords 227 7x39 (6, 32) 7x3x13 (6, 3, 6) checksum 316 runes ᛇᛠᚹᚩᛠᛁ
+middle reflection coordinate 137 center value 318
+missing components 47 [109, 109] 218 158
+missing components 134 [107, 101, 103] 311 29
+missing components 227 [109, 109] 218 98

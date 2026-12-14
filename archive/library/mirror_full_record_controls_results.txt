@@ -1,0 +1,17 @@
+U33B full records 18 pairs 504
+f 0.9 observed [-12.483 -12.576 -18.6   -19.749] p iid 0.4355644355644356 p shuffle 0.8861138861138861 cut -5.076 heldout LP2 snippet detection [1. 1. 1. 1.]
+f 1.0 observed [-15.911 -16.196 -22.727 -24.185] p iid 0.44555444555444557 p shuffle 0.9010989010989011 cut -7.164 heldout LP2 snippet detection [1. 1. 1. 1.]
+U54 full records 5 pairs 125
+f 0.9 observed [-10.41  -10.408  -4.976  -4.675] p iid 0.8351648351648352 p shuffle 0.7252747252747253 cut 1.967 heldout LP2 snippet detection [0.996 0.997 0.995 0.997]
+f 1.0 observed [-12.081 -11.932  -5.938  -5.572] p iid 0.7912087912087912 p shuffle 0.7172827172827173 cut 1.371 heldout LP2 snippet detection [1. 1. 1. 1.]
+U06 full records 4 pairs 112
+f 0.9 observed [-3.383 -4.796 -7.689 -8.932] p iid 0.7192807192807192 p shuffle 0.6633366633366633 cut 1.362 heldout LP2 snippet detection [0.998 0.996 0.996 0.996]
+f 1.0 observed [ -3.969  -5.716  -8.825 -10.526] p iid 0.6393606393606394 p shuffle 0.6623376623376623 cut 1.87 heldout LP2 snippet detection [1. 1. 1. 1.]
+U03A full records 1 pairs 25
+f 0.9 observed [-3.672 -3.458 -2.623 -1.868] p iid 0.951048951048951 p shuffle 0.03596403596403597 cut 1.853 heldout LP2 snippet detection [0.353 0.327 0.324 0.344]
+f 1.0 observed [-4.324 -4.091 -3.008 -2.068] p iid 0.945054945054945 p shuffle 0.04995004995004995 cut 1.951 heldout LP2 snippet detection [0.42  0.417 0.424 0.422]
+pair candidate counts min/max 24 41 counts [41, 33, 29, 26, 24, 27, 29, 30, 29, 29, 29, 32, 30, 27, 26, 26, 27, 30, 32, 29, 29, 29, 30, 29, 27, 24, 26, 29, 33] mean uniform 29.0
+U33B median compatible pairs 29.0 log2 count product 2451.7261460489935 mean per pair 4.864536004065464
+U54 median compatible pairs 29.0 log2 count product 664.0063191659033 mean per pair 4.918565327154839
+U06 median compatible pairs 29.0 log2 count product 547.9989133232581 mean per pair 4.892847440386233
+U03A median compatible pairs 30.0 log2 count product 207.5762144361422 mean per pair 4.9422908199081474

@@ -1,0 +1,70 @@
+SOLVED CLOCKS: known key, known interruptions, change clock boundaries only; exact rune matches
+1 515 section 515 1
+1 515 page 320 2
+1 515 line 158 25
+1 515 word 106 125
+1 515 sentence 80 15
+1 515 heading-start 398 3
+1 515 heading-end 18 4
+learned periodicity 1 8 [23, 10, 1, 10, 9, 10, 16, 26] holdout 464 464
+compatible interruption paths given key and plaintext 1 1
+5 319 section 319 1
+5 319 page 248 2
+5 319 line 64 15
+5 319 word 65 88
+5 319 sentence 97 9
+5 319 heading-start 319 2
+5 319 heading-end 79 3
+learned periodicity 5 13 [0, 10, 4, 0, 1, 19, 0, 18, 4, 18, 9, 0, 18] holdout 277 277
+compatible interruption paths given key and plaintext 5 1
+16 85 section 85 1
+16 85 page 85 1
+16 85 line 23 5
+16 85 word 8 26
+16 85 sentence 8 5
+16 85 heading-start 48 3
+16 85 heading-end 8 4
+compatible interruption paths given key and plaintext 16 1
+FOUR LAYER ORBITS j, pages, lengths, primes, alternating contrast length
+0 [0, 28, 29, 57] [262, 269, 277, 95] [13356, 14161, 14009, 3968] -189
+1 [1, 27, 30, 56] [266, 234, 263, 85] [13539, 12093, 14443, 4184] -146
+2 [2, 26, 31, 55] [201, 265, 269, 76] [9886, 13890, 13680, 3651] -257
+3 [3, 25, 32, 54] [217, 273, 121, 232] [11462, 13572, 6045, 12225] 55
+4 [4, 24, 33, 53] [261, 270, 214, 179] [12998, 13678, 10765, 8754] -44
+5 [5, 23, 34, 52] [263, 213, 261, 263] [14383, 10884, 13133, 13727] 52
+6 [6, 22, 35, 51] [196, 131, 271, 92] [10581, 6051, 14717, 5296] -114
+7 [7, 21, 36, 50] [208, 273, 238, 0] [11251, 14005, 12058, 0] -303
+8 [8, 20, 37, 49] [255, 269, 228, 66] [12771, 14194, 11926, 3802] -176
+9 [9, 19, 38, 48] [268, 271, 228, 271] [14331, 13915, 12511, 13869] 40
+10 [10, 18, 39, 47] [263, 260, 240, 274] [13496, 13878, 11786, 14095] 37
+11 [11, 17, 40, 46] [273, 273, 231, 270] [13031, 13571, 11857, 14011] 39
+12 [12, 16, 41, 45] [261, 267, 273, 270] [12947, 14085, 14142, 13396] -9
+13 [13, 15, 42, 44] [272, 159, 272, 273] [14232, 7908, 13360, 15103] 114
+CENTERS [137, 274] [7503, 14169]
+length orbit metrics [0 0 3 0] null means [2.06420642e-01 7.93079308e-02 3.34023402e+00 2.00020002e-04] tail counts [9999 9999 4274 9999]
+length contrast zeros [] two-orbit zeros [] total contrast [1061, 979, -901]
+prime contrast zeros [] two-orbit zeros [] total contrast [53636, 50730, -45972]
+index contrast zeros [] two-orbit zeros [] total contrast [14688, 14082, -12588]
+equal length complete orbits []
+equal triple orbits []
+center data 137 274 7503 14169
+center best training (np.int64(10), np.int64(5), 'interleaved', True, True, -1, np.int64(16), np.int64(9))
+fixed winner (np.int64(10), np.int64(0), 'halves', True, False, -1, np.int64(13), np.int64(12))
+numeric grid 50 13 [8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8]
+numeric grid 51 9 [8, 8, 8, 8, 8, 8, 8, 8, 8]
+alphabet 0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz
+base 58 valid False range 0 246 sum 22178 rows [947, 1063, 1002, 759, 1074, 790, 1109, 962, 1324, 1158, 1307, 1234, 1111, 797, 828, 855, 832, 862, 856, 1197, 983, 1128] cols [2877, 3276, 2770, 2628, 2732, 2162, 2948, 2785] byte-fit True
+base 60 valid True range 0 254 sum 22760 rows [971, 1089, 1028, 779, 1104, 808, 1139, 988, 1362, 1190, 1345, 1268, 1139, 817, 846, 879, 854, 880, 878, 1229, 1009, 1158] cols [2955, 3362, 2846, 2696, 2802, 2212, 3026, 2861] byte-fit True
+byte histogram unique 128 printable 67 first16 [142, 58, 201, 193, 173, 28, 111, 65, 211, 220, 198, 49, 236, 84, 56, 35] first/last table sum 14210 8550
+base60 row/column XOR [35, 91, 122, 101, 242, 220, 147, 140, 34, 118, 219, 254, 47, 51, 216, 85, 210, 80, 138, 223, 201, 216] [167, 166, 122, 80, 32, 114, 40, 33]
+binary entries ['iddqd-master/2013/02/folly', 'iddqd-master/2013/02/wisdom']
+wisdom length 3368
+wisdom XOR all offsets best printable 89 offset 1462 of 176
+wisdom offset XOR null 437 999
+base 62 valid True range 0 262 sum 23342 rows [995, 1115, 1054, 799, 1134, 826, 1169, 1014, 1400, 1222, 1383, 1302, 1167, 837, 864, 903, 876, 898, 900, 1261, 1035, 1188] cols [3033, 3448, 2922, 2764, 2872, 2262, 3104, 2937] byte-fit False
+alphabet 0123456789abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ
+base 58 valid False range 0 272 sum 22412 rows [973, 1063, 1106, 785, 1126, 790, 1135, 962, 1350, 1158, 1333, 1260, 1059, 823, 750, 959, 884, 810, 830, 1145, 1087, 1024] cols [2825, 3172, 3056, 2576, 2706, 2162, 2948, 2967] byte-fit False
+base 60 valid False range 0 280 sum 22994 rows [997, 1089, 1132, 805, 1156, 808, 1165, 988, 1388, 1190, 1371, 1294, 1087, 843, 768, 983, 906, 828, 852, 1177, 1113, 1054] cols [2903, 3258, 3132, 2644, 2776, 2212, 3026, 3043] byte-fit False
+base 62 valid True range 0 288 sum 23576 rows [1021, 1115, 1158, 825, 1186, 826, 1195, 1014, 1426, 1222, 1409, 1328, 1115, 863, 786, 1007, 928, 846, 874, 1209, 1139, 1084] cols [2981, 3344, 3208, 2712, 2846, 2262, 3104, 3119] byte-fit False
+numeric row 1229 control all rows 264 9999 fixed row 9 9999 actual row ['1k', '3s', '3G', '21', '3w', '0W', '29', '2r'] [106, 234, 196, 121, 238, 32, 129, 173]
+p15 4x4 [[3258, 3222, 3152, 3038], [3278, 3299, 3298, 2838], [3288, 3294, 3296, 2472], [4516, 1206, 708, 1820]] row sums [12670, 12713, 12350, 8250] column sums [14340, 11021, 10454, 10168] total 45983

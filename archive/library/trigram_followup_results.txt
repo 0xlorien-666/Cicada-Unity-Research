@@ -1,0 +1,13 @@
+sum27 [('TH', 12, 'F'), ('EO', 23, 'D'), ('NG', 8, 'W'), ('OE', 23, 'D'), ('AE', 18, 'Y'), ('IA', 5, 'A'), ('EA', 18, 'Y')]
+difference27 [('TH', 6, 'X'), ('EO', 3, 'H'), ('NG', 13, 'E'), ('OE', 24, 'N'), ('AE', 19, 'Z'), ('IA', 22, 'V'), ('EA', 8, 'W')]
+tritadd [('TH', 12, 'F'), ('EO', 23, 'D'), ('NG', 8, 'W'), ('OE', 23, 'D'), ('AE', 15, 'S'), ('IA', 5, 'A'), ('EA', 15, 'S')]
+tritsub [('TH', 15, 'S'), ('EO', 3, 'H'), ('NG', 16, 'Q'), ('OE', 6, 'X'), ('AE', 19, 'Z'), ('IA', 7, 'J'), ('EA', 11, 'G')]
+random letters count distribution [19, 244, 1284, 4261, 11820, 22532, 24399, 35440] all7 35440 all7+TH=F 1656 N 99999
+cross 128 base -0.21655998241354785 best -0.1541408972458565 ('tritadd', 0, 1, 0, 'direct', 1)
+cross null 977 999
+wisdom 3368 equal True
+wisdom models 280 train 746 winner ('pairs', 'le', True, 4, 1) train -0.11653991609170758 holdout -0.21212780026519756 holdout baseline -0.20507648224365235
+wisdom holdout null 287 499
+matrix models 96
+matrix winner ('interleaved', 1, 1, 0, -1) train -0.11562861249142396 holdout -0.18172769863005114 baseline -0.20507648224365235
+matrix null 248 499

@@ -1,0 +1,16 @@
+U33B length 1468 records [(28, 78, 79), (28, 158, 159), (28, 238, 239), (28, 318, 319), (28, 398, 399), (28, 478, 479), (28, 558, 559), (28, 638, 639), (28, 718, 719), (28, 798, 799), (28, 878, 879), (28, 958, 959), (28, 1038, 1039), (28, 1118, 1119), (28, 1198, 1199), (28, 1278, 1279), (28, 1358, 1359), (28, 1438, 1439)] pairs 504 link LLR 10.829 null mean -12.825 p 0.0002
+  fidelity 1.0 scores [-15.911, -16.196, -22.727, -24.185] max iid p 0.5894 shuffled p 0.8971 95% cutoff -7.138 model-based power [1.0, 1.0, 1.0, 1.0] shuffle cutoff -10.913
+  fidelity 0.9 scores [-12.483, -12.576, -18.6, -19.749] max iid p 0.6164 shuffled p 0.9241 95% cutoff -3.708 model-based power [1.0, 0.999, 1.0, 1.0] shuffle cutoff -8.259
+  fidelity 0.7 scores [-7.409, -7.327, -12.233, -12.885] max iid p 0.7572 shuffled p 0.9271 95% cutoff -0.324 model-based power [0.987, 0.989, 0.986, 0.986] shuffle cutoff -4.775
+U54 length 308 records [(10, 10, 12), (25, 60, 62), (25, 110, 112), (25, 160, 162), (25, 210, 212), (25, 260, 262)] pairs 135 link LLR 10.367 null mean -2.946 p 0.0002
+  fidelity 1.0 scores [-13.51, -13.433, -7.99, -7.214] max iid p 0.99 shuffled p 0.7822 95% cutoff 1.792 model-based power [0.88, 0.862, 0.88, 0.864] shuffle cutoff -5.173
+  fidelity 0.9 scores [-11.712, -11.765, -6.73, -6.119] max iid p 0.986 shuffled p 0.7842 95% cutoff 2.05 model-based power [0.82, 0.79, 0.797, 0.804] shuffle cutoff -4.381
+  fidelity 0.7 scores [-8.709, -8.841, -4.696, -4.363] max iid p 0.998 shuffled p 0.8062 95% cutoff 2.599 model-based power [0.537, 0.527, 0.495, 0.506] shuffle cutoff -3.264
+U06 length 333 records [(28, 37, 38), (28, 117, 118), (28, 197, 198), (28, 277, 278)] pairs 112 link LLR 5.879 null mean -2.785 p 0.0006
+  fidelity 1.0 scores [-3.969, -5.716, -8.825, -10.526] max iid p 0.8861 shuffled p 0.6703 95% cutoff 2.334 model-based power [0.764, 0.79, 0.774, 0.775] shuffle cutoff -2.204
+  fidelity 0.9 scores [-3.383, -4.796, -7.689, -8.932] max iid p 0.8951 shuffled p 0.6703 95% cutoff 2.24 model-based power [0.71, 0.724, 0.704, 0.736] shuffle cutoff -1.916
+  fidelity 0.7 scores [-2.474, -3.344, -5.729, -6.357] max iid p 0.955 shuffled p 0.6444 95% cutoff 2.534 model-based power [0.432, 0.46, 0.438, 0.441] shuffle cutoff -1.577
+U03A length 119 records [(17, 17, 19), (25, 67, 69)] pairs 42 link LLR 2.907 null mean -0.955 p 0.0034
+  fidelity 1.0 scores [-6.017, -6.168, -7.634, -6.266] max iid p 1.0 shuffled p 0.9131 95% cutoff 2.471 model-based power [0.364, 0.364, 0.348, 0.343] shuffle cutoff -4.467
+  fidelity 0.9 scores [-5.215, -5.303, -6.715, -5.642] max iid p 1.0 shuffled p 0.9141 95% cutoff 2.371 model-based power [0.281, 0.27, 0.274, 0.299] shuffle cutoff -3.949
+  fidelity 0.7 scores [-3.853, -3.869, -5.084, -4.471] max iid p 1.0 shuffled p 0.8981 95% cutoff 2.166 model-based power [0.159, 0.153, 0.165, 0.133] shuffle cutoff -3.154

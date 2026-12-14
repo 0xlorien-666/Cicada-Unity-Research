@@ -1,0 +1,20 @@
+CROSS 720 axis perms raw -3.858986788341623 best -3.7809744076912333 axes (0, 2, 3, 4, 5, 1) known solved [(0, -2.6272), (1, -2.5422), (2, -2.7172), (3, -2.4112), (4, -2.5487), (5, -2.476), (6, -2.4852), (16, -2.579), (17, -2.5378)]
+CROSS controls 74 199
+digraph sums [5, 41, 79, 83, 101, 107, 109] 525 955
+SECTION counts [(7, 729, 176), (8, 1145, 302), (9, 1729, 430), (10, 1903, 484), (11, 1021, 237), (12, 1433, 342), (13, 1680, 395), (14, 3008, 739), (15, 308, 70)]
+page40 [(231, 11857, 48)]
+wisdom candidates ['iddqd-master/2013/02/wisdom']
+bytes 3368
+XOR 27 n 3341 same 8 printable 0.3604
+XOR 31 n 3337 same 9 printable 0.3668
+XOR 58 n 3310 same 16 printable 0.3695
+XOR 111 n 3257 same 13 printable 0.3749
+XOR 220 n 3148 same 8 printable 0.3787
+XOR 231 n 3137 same 17 printable 0.3666
+XOR 273 n 3095 same 18 printable 0.368
+XOR 418 n 2950 same 11 printable 0.379
+XOR 421 n 2947 same 13 printable 0.3682
+XOR 500 n 2868 same 9 printable 0.3577
+XOR 777 n 2591 same 12 printable 0.3751
+XOR 913 n 2455 same 10 printable 0.3711
+XOR 1680 n 1688 same 6 printable 0.372

@@ -1,0 +1,22 @@
+CONTROL 1 F 25 skip 11 exact models 0
+CONTROL 5 F 5 skip 2 exact models 6
+CONTROL 16 F 5 skip 1 exact models 8
+models 336 universal exact 0
+holdout 1 train 0.875 tied 1 chosen ('five', 'line', 1, False, 'toggle') test BA 0.461038961038961 correct 11 range BA 0.461038961038961 0.461038961038961
+holdout 5 train 0.814935064935065 tied 1 chosen ('six', 'section', 1, False, 'toggle') test BA 0.6666666666666666 correct 3 range BA 0.6666666666666666 0.6666666666666666
+holdout 16 train 0.7792207792207793 tied 2 chosen ('nine', 'section', 0, False, 'toggle') test BA 0.25 correct 2 range BA 0.25 0.25
+best pooled descriptive ('six', 'section', 1, False, 'toggle') [0.62987013 0.66666667 1.        ]
+section high-mask count / adjacent missing pairs / previous missing before F / following missing after F / parity-selected F; null standardized deviations and two-sided empirical probabilities
+7 729 234 [71, 10, 10, 21] mean [74.77, 11.6, 11.76, 16.95] z [-0.66, -0.58, -0.66, 1.36] p [0.572, 0.592, 0.598, 0.172]
+8 1145 384 [119, 8, 10, 14] mean [127.75, 8.95, 8.96, 13.02] z [-1.17, -0.39, 0.44, 0.39] p [0.25, 0.831, 0.661, 0.827]
+9 1729 548 [159, 22, 22, 31] mean [172.75, 21.2, 21.07, 32.74] z [-1.55, 0.21, 0.25, -0.42] p [0.131, 0.899, 0.883, 0.727]
+10 1903 621 [199, 22, 24, 34] mean [201.71, 23.97, 24.09, 36.15] z [-0.28, -0.5, -0.02, -0.49] p [0.784, 0.699, 1.0, 0.649]
+11 1021 316 [80, 15, 13, 16] mean [96.55, 11.77, 11.99, 18.55] z [-2.49, 1.17, 0.38, -0.87] p [0.012, 0.281, 0.718, 0.422]
+12 1433 457 [133, 18, 15, 23] mean [145.07, 16.76, 16.24, 25.52] z [-1.44, 0.38, -0.4, -0.69] p [0.144, 0.752, 0.763, 0.508]
+13 1680 542 [183, 14, 6, 22] mean [174.35, 12.52, 12.82, 20.04] z [0.98, 0.53, -2.31, 0.58] p [0.337, 0.711, 0.029, 0.672]
+14 3008 959 [292, 39, 46, 53] mean [302.74, 41.67, 41.18, 61.62] z [-0.91, -0.53, 0.97, -1.52] p [0.359, 0.616, 0.351, 0.14]
+15 308 89 [27, 3, 4, 5] mean [26.05, 1.55, 1.57, 2.94] z [0.27, 1.35, 2.36, 1.63] p [0.899, 0.341, 0.033, 0.138]
+Roots chronological split 4 pages training 3 heldout, candidate count 48 winner ('historical_page', False, 21, -1) train -0.2327998966733914 test -0.3615799731186041
+Roots split null train 566 test 914 / 999
+prior Roots fixed model per page adjusted [-0.3739, -0.249, -0.1718, -0.2485, -0.1926, -0.3215, -0.2201]
+prior Roots fixed model train/test -0.2602012464655038 -0.2505892998225869
