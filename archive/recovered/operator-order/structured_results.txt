@@ -1,0 +1,5 @@
+rune lengths 232 76 core zeros 0
+within 32-byte blocks observed 16 null mean 12.7665 p 0.015492253873063468
+within byte parity observed 16 null mean 12.862 p 0.022988505747126436
+original fixed component counts [4, 11]
+corrected fixed component counts [5, 11]

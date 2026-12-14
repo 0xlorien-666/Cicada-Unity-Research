@@ -1,0 +1,11 @@
+lengths [262, 266, 201] total 729 GP 36781 F 34
+distinct operator matrices 112
+row/column operator candidate maps 9821952 train test positions 312 312 best (32, 10, 0, 1, 22, ('decoded', 0, 0, 'K inverse'), [5, 17])
+operator family raw (30, 11, 1, 0, 4, ('raw', 1, 3, 'K'), [26, 24])
+operator family decoded (32, 10, 0, 1, 22, ('decoded', 0, 0, 'K inverse'), [5, 17])
+operator family raw GP (31, 13, 0, 0, 20, ('raw GP', 0, 0, 'K'), [24, 17])
+operator family decoded GP (31, 15, 1, 0, 0, ('decoded GP', 1, 3, 'K inverse'), [1, 14])
+operator family difference (29, 11, 1, 1, 12, ('difference', 1, 3, 'K'), [7, 6])
+full-rank arbitrary operator interpolation 107 of 108 layouts; not a prediction
+max equality of fitted operator to supplied LP1 operator 43 of 676
+synthetic row advance exact 676 of 676

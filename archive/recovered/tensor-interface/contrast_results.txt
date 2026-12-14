@@ -1,0 +1,5 @@
+lengths [262, 266, 201] total 729 GP 36781 F 34
+tensor contrast arrangements 720 LP1 source arrangements 64 DC index/GP [9] train/test 338 338
+fixed direct max/676 47 affine configurations 37416960 best train 34 ties 1 heldout [17] first rule [(('index', (2, 4, 0), (5, 3, 1)), ('decoded', (1, 8, 12, 14, 15), 'index', 3), 7, 18)]
+heldout conditional max p (independent shuffles by distinct tensor view; ignores their dependence) 0.030796920307969204 mean 10.2661
+positive control: 676 coefficient input plus 53 complementary channels roundtrip exact
