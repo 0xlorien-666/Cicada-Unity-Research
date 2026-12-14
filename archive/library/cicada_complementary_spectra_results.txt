@@ -1,0 +1,46 @@
+order 5 roots [(17, 12), (17, 17), (26, 2), (26, 27)]
+order 7 roots [7, 16, 20, 23, 24, 25]
+centered finite spectrum 5 [[26, 27, 0, 6, 4], [8, 3, 0, 25, 22], [0, 0, 3, 0, 0], [22, 25, 0, 3, 8], [4, 6, 0, 27, 26]]
+axis nonDC zero 0 0
+centered finite spectrum 5 [[10, 0, 0, 9, 17], [28, 19, 0, 12, 25], [0, 0, 4, 0, 0], [25, 12, 0, 19, 28], [17, 9, 0, 0, 10]]
+axis nonDC zero 0 0
+centered finite spectrum 7 [[25, 11, 23, 0, 17, 4, 15], [22, 23, 4, 0, 4, 21, 22], [28, 7, 10, 0, 22, 24, 7], [0, 0, 0, 10, 0, 0, 0], [7, 24, 22, 0, 10, 7, 28], [22, 21, 4, 0, 4, 23, 22], [15, 4, 17, 0, 23, 11, 25]]
+axis nonDC zero 0 0
+fixed low modes [22, 25, 3, 8, 4, 6, 27, 26] [25, 12, 19, 28, 17, 9, 0, 10] [24, 22, 10, 7, 21, 4, 4, 23]
+fixed best matches 3 exact 0
+fixed first4 train 2 ties 6 held distribution Counter({np.int64(0): 5, np.int64(1): 1})
+distinct predictions over root/orientation/coeff choices 24865
+expanded best 4 of8
+b candidate results (b,fixed matches,expanded matches,high frequency energy)
+(10, 3, 4, 19288792.250439122)
+(11, 3, 4, 19265776.631789297)
+(12, 3, 4, 19244381.157742977)
+(13, 3, 4, 19224605.828300223)
+(14, 2, 4, 19206450.643461004)
+(15, 3, 4, 19189915.60322529)
+(16, 3, 4, 19175000.707593158)
+(17, 3, 4, 19161705.95656456)
+(18, 3, 4, 19150031.3501395)
+(19, 3, 4, 19139976.888317972)
+(20, 2, 5, 19131542.57109998)
+(21, 3, 4, 19124728.39848554)
+(22, 3, 4, 19119534.37047462)
+(23, 3, 4, 19115960.487067267)
+(24, 3, 4, 19114006.748263434)
+(25, 3, 4, 19113673.154063135)
+(26, 3, 4, 19114959.704466388)
+(27, 3, 4, 19117866.39947319)
+(28, 3, 4, 19122393.23908353)
+(29, 4, 5, 19128540.223297358)
+(30, 3, 4, 19136307.352114797)
+(31, 3, 4, 19145694.62553574)
+best fixed b [29]
+best expanded b [20, 29]
+min high energy b 25
+actual b=23 high-energy rank 4
+synthetic exact matches 8 coefficients [[3, 7]]
+A/B fixed nonzero offaxis vectors 8 7
+ratio B/A [13, 26, 16, 18, 26, 16, 0, 16]
+fixed random low-mode maxima {np.int64(2): 4455, np.int64(3): 14212, np.int64(4): 1290, np.int64(5): 43} tail 15545 / 20000
+independent A/B ratios [13, 26, 16, 18, 16, 0] max multiplicity 2
+same-size independent ratio collision null 42730 /100000

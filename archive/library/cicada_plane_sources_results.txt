@@ -1,0 +1,38 @@
+lengths [262, 266, 201] total 729 GP 36781 F 34
+plate 1 n 184 GP 11417 index 3063 F 1
+plate 4 n 157 GP 7028 index 1942 F 5
+plate 8 n 141 GP 7418 index 2039 F 5
+plate 12 n 169 GP 7887 index 2173 F 0
+plate 14 n 93 GP 4951 index 1359 F 0
+plate 15 n 89 GP 3329 index 946 F 2
+five plates (1, 4, 8, 12, 14) count 744
+five plates (1, 4, 8, 12, 15) count 740
+five plates (1, 4, 8, 14, 15) count 664
+five plates (1, 4, 12, 14, 15) count 692
+five plates (1, 8, 12, 14, 15) count 676
+five plates (4, 8, 12, 14, 15) count 649
+LP2 plane targets [[3937, 1086], [3915, 1082], [4304, 1178], [4388, 1194], [3817, 1069], [4135, 1126], [3909, 1065], [3983, 1099], [4393, 1202]]
+FORM raw
+raw plate 1 184 11417 3063
+raw plate 4 157 7028 1942
+raw plate 8 141 7418 2039
+raw plate 12 169 7887 2173
+raw plate 14 93 4951 1359
+raw plate 15 89 3329 946
+direct within-plate exact matches [(8, 0, 43, 117), (12, 7, 32, 114)] word bounded [] planes matched 2
+676 mapping raw (1, 8, 12, 14, 15) (0, 0) crop exact dual 0 missing residual feasible planes 5 residual GP,index [[272, 78], [-111, -29], [-52, 2], [200, 62], [33, 44], [242, 60], [505, 111], [-65, -4], [755, 197]]
+676 mapping raw (1, 8, 12, 14, 15) (0, 1) crop exact dual 0 missing residual feasible planes 6 residual GP,index [[204, 60], [198, 65], [282, 63], [128, 42], [-275, -39], [151, 53], [-44, -13], [820, 203], [315, 87]]
+676 mapping raw (1, 8, 12, 14, 15) (1, 0) crop exact dual 0 missing residual feasible planes 4 residual GP,index [[-2, 7], [-77, -10], [820, 211], [377, 109], [326, 87], [-257, -56], [-249, -57], [307, 92], [534, 138]]
+676 mapping raw (1, 8, 12, 14, 15) (1, 1) crop exact dual 0 missing residual feasible planes 3 residual GP,index [[-43, -10], [228, 62], [230, 65], [829, 214], [-138, 1], [782, 176], [-439, -108], [-177, -23], [507, 144]]
+FORM decoded
+decoded plate 1 184 7409 2089
+decoded plate 4 157 7028 1942
+decoded plate 8 141 6612 1810
+decoded plate 12 169 7887 2173
+decoded plate 15 89 3329 946
+decoded plate 14 93 4357 1202
+direct within-plate exact matches [(8, 5, 31, 114), (12, 7, 32, 114)] word bounded [] planes matched 2
+676 mapping decoded (1, 8, 12, 14, 15) (0, 0) crop exact dual 0 missing residual feasible planes 3 residual GP,index [[427, 123], [506, 125], [1121, 288], [1311, 331], [828, 237], [457, 120], [738, 176], [774, 208], [1025, 273]]
+676 mapping decoded (1, 8, 12, 14, 15) (0, 1) crop exact dual 0 missing residual feasible planes 3 residual GP,index [[465, 132], [391, 117], [1006, 245], [1273, 322], [666, 190], [1189, 306], [393, 101], [818, 210], [986, 258]]
+676 mapping decoded (1, 8, 12, 14, 15) (1, 0) crop exact dual 0 missing residual feasible planes 3 residual GP,index [[930, 239], [617, 164], [1136, 298], [1187, 308], [489, 134], [920, 231], [616, 156], [670, 182], [622, 169]]
+676 mapping decoded (1, 8, 12, 14, 15) (1, 1) crop exact dual 0 missing residual feasible planes 3 residual GP,index [[247, 69], [871, 224], [944, 243], [1226, 318], [718, 211], [1016, 243], [582, 142], [512, 148], [1071, 283]]

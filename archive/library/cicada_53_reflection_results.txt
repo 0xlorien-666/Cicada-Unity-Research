@@ -1,0 +1,12 @@
+lengths [262, 266, 201] total 729 GP 36781 F 34
+p 1 mod53 1 axis cycles [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1] grid cycles {1: 729} fold rank 676 LP1 matches [26, 25]
+p 2 mod53 2 axis cycles [1, 26] grid cycles {1: 1, 26: 28} fold rank 727 LP1 matches [28, 29]
+p 3 mod53 3 axis cycles [1, 26] grid cycles {1: 1, 26: 28} fold rank 727 LP1 matches [16, 24]
+p 1033 mod53 26 axis cycles [1, 26] grid cycles {1: 1, 26: 28} fold rank 727 LP1 matches [24, 22]
+p 3301 mod53 15 axis cycles [1, 13, 13] grid cycles {1: 1, 13: 56} fold rank 727 LP1 matches [17, 15]
+p 99 mod53 46 axis cycles [1, 13, 13] grid cycles {1: 1, 13: 56} fold rank 727 LP1 matches [16, 25]
+p 110 mod53 4 axis cycles [1, 13, 13] grid cycles {1: 1, 13: 56} fold rank 727 LP1 matches [21, 26]
+best training (p,q) (17, 22) 23 test 6 full best 36
+best training (p,q) (9, 1) 22 test 13 full best 38
+zero axes checksum 2591 F count 4
+mod53 discrete logs 15 38 15

@@ -1,0 +1,17 @@
+word boundary mode False candidates 0 length counts {} max and reach53 (0, False)
+word boundary mode True candidates 0 length counts {} max and reach53 (0, False)
+obs [0, 0, 0, 0] null mean [1.35033333 2.67566667 0.06133333 0.14      ] max [ 7 14  2  4] p [1. 1. 1. 1.]
+ALL expansions multiset counts [(3, 14), (4, 16), (5, 31), (6, 30), (7, 63), (8, 83), (9, 100), (10, 157), (11, 161), (12, 208), (13, 224), (14, 277), (15, 324), (16, 324), (17, 413), (18, 470), (19, 495), (20, 525), (21, 555), (22, 528), (23, 547), (24, 575), (25, 525), (26, 487), (27, 439), (28, 379), (29, 326), (30, 266), (31, 204), (32, 156), (33, 111), (34, 74), (35, 48), (36, 28), (37, 17), (38, 9), (39, 4), (40, 2)] number target runes 25 maxlen 40
+expansions with max length [(27, (0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1)), (28, (0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2))]
+path False 11 False candidate/max reduction [3, 4]
+path False 11 True candidate/max reduction [3, 4]
+path False 99 False candidate/max reduction [0, 0]
+path False 99 True candidate/max reduction [0, 0]
+path False 110 False candidate/max reduction [0, 0]
+path False 110 True candidate/max reduction [0, 0]
+path True 11 False candidate/max reduction [3, 6]
+path True 11 True candidate/max reduction [3, 6]
+path True 99 False candidate/max reduction [1, 2]
+path True 99 True candidate/max reduction [1, 2]
+path True 110 False candidate/max reduction [0, 0]
+path True 110 True candidate/max reduction [0, 0]

@@ -1,0 +1,12 @@
+left best ending fit corr 0.03132063247862778 lag samples 7155645 seconds 162.2595238095238
+ heldout 0.25 corr -0.0016968776844927464
+ heldout 4.25 unavailable
+ heldout 6.25 unavailable
+mid best ending fit corr -0.030057402886712357 lag samples 7147823 seconds 162.08215419501133
+ heldout 0.25 corr -0.0026834800085708825
+ heldout 4.25 unavailable
+ heldout 6.25 unavailable
+side best ending fit corr 0.0432163189852104 lag samples 6229861 seconds 141.26668934240362
+ heldout 0.25 corr -0.0024657379695945435
+ heldout 4.25 corr -0.0019218771541038174
+ heldout 6.25 corr 0.009427850632386698

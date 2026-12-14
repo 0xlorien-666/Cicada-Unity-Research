@@ -1,0 +1,17 @@
+lengths [262, 266, 201] total 729 GP 36781 F 34
+scalar bucket sizes {np.int64(1): 623, np.int64(2): 53} target bucket sizes [1, 1, 1, 1, 1, 1, 1] target retained in singleton 7
+coordinate bucket sizes {np.int64(1): 625, np.int64(2): 50, np.int64(4): 1} target bucket sizes [1, 2, 2, 1, 1, 1, 1] target retained in singleton 5
+prime1033 bucket sizes {np.int64(1): 625, np.int64(2): 50, np.int64(4): 1} target bucket sizes [1, 1, 2, 1, 1, 1, 1] target retained in singleton 6
+prime3301 bucket sizes {np.int64(1): 625, np.int64(2): 50, np.int64(4): 1} target bucket sizes [1, 1, 2, 1, 1, 1, 1] target retained in singleton 6
+views scalar coordinate rank 728 free 1 recovered by peeling 727 target [13, 24, 22, 2, 4, 21, 25]
+views scalar prime1033 rank 729 free 0 recovered by peeling 729 target [13, 24, 22, 2, 4, 21, 25]
+views scalar prime3301 rank 729 free 0 recovered by peeling 729 target [13, 24, 22, 2, 4, 21, 25]
+views coordinate prime1033 rank 729 free 0 recovered by peeling 729 target [13, 24, 22, 2, 4, 21, 25]
+views coordinate prime3301 rank 729 free 0 recovered by peeling 729 target [13, 24, 22, 2, 4, 21, 25]
+views prime1033 prime3301 rank 723 free 6 recovered by peeling 671 target [13, 24, -1, 2, 4, 21, 25]
+sum + difference channels 676 53 recovered 729 word [13, 24, 22, 2, 4, 21, 25]
+fixed fold comparison scalar [('raw', 27), ('decoded', 22)]
+fixed fold comparison coordinate [('raw', 26), ('decoded', 25)]
+fixed fold comparison prime1033 [('raw', 26), ('decoded', 22)]
+fixed fold comparison prime3301 [('raw', 22), ('decoded', 16)]
+word [13, 24, 22, 2, 4, 21, 25] integer 8240583707 ternary 0210021022010000200222 base27 [0, 21, 7, 8, 3, 0, 18, 26] roundtrip [13, 24, 22, 2, 4, 21, 25]

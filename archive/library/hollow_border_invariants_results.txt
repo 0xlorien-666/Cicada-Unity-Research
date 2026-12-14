@@ -1,0 +1,6 @@
+left [[181.73, 72.67], [122.97, 115.74], [238.8, 118.3], [229.56, 186.81], [149.82, 200.45]] right [[517.13, 73.02], [576.08, 115.68], [460.25, 118.24], [469.44, 186.81], [549.55, 200.28]]
+crop resolution (260, 700)
+reflection from three filled pairs [6.99034342e+02 3.66916195e-02] solid residual [0.02899843 0.02112251 0.05012094] hollow residual [0.42810687 0.3609252 ] relative to dot diameter 48
+affine heldout errors [0.4965369  0.41551713]
+best normalized similarity error: border right versus p56 0.4394330395589097
+normalized similarity error border mirror partners 0.0032354680366625897

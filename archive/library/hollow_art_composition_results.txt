@@ -1,0 +1,29 @@
+rune lengths 232 76 core zeros 0
+cicada image bboxes [(np.int64(639), np.int64(2712), np.int64(1759), np.int64(3103)), (np.int64(705), np.int64(2779), np.int64(1825), np.int64(3170))] translation [66 67]
+shapes (391, 1120) (391, 1120)
+threshold 64 ink counts 63551 63603 F1 0.9956430784717744 IoU 0.9913239577786827 exclusive 554
+threshold 100 ink counts 74809 74783 F1 0.9965639873790042 IoU 0.9931515062689034 exclusive 514
+threshold 128 ink counts 83699 83689 F1 0.9970846177742729 IoU 0.99418618504134 exclusive 488
+threshold 160 ink counts 93661 93681 F1 0.9972350033628338 IoU 0.9944852549771106 exclusive 518
+threshold 192 ink counts 104551 104511 F1 0.9974553003415255 IoU 0.9949235188030192 exclusive 532
+threshold 224 ink counts 119554 119508 F1 0.9957500564707064 IoU 0.9915360841059989 exclusive 1016
+grayscale exact 0.6118674643770552 MAE 0.6878904822798685 RMSE 1.2758569730618836 correlation 0.9998918828690853
+best integer shifts [(np.float64(0.9970846177742729), 0, 0), (np.float64(0.9473080507563266), 1, 0), (np.float64(0.9469615504098263), -1, 0)]
+fold / translation forward multiplier 14:
+translate 13 1
+horizontal reflection 1 2
+vertical reflection 1 2
+half turn 6 3
+candidate count 60 best train ('raw alignment/detail/level3 common', -1) [ 0.96803772 -0.89260468] baseline A/B [[-2.38348771 -2.98510005]
+ [-2.81872901 -3.3716365 ]
+ [-2.93025008 -2.72317267]
+ [-3.17922511 -2.68388505]]
+all candidate scores [(('raw alignment/common', 1), [-2.8332, -2.6646]), (('raw alignment/common', -1), [-3.0534, -2.8867]), (('raw alignment/common/level1 detail', 1), [-3.4557, -2.5464]), (('raw alignment/common/level1 detail', -1), [-3.637, -2.8327]), (('raw alignment/common/level1 common', 1), [-1.4712, -0.9427]), (('raw alignment/common/level1 common', -1), [-1.4671, -0.9553]), (('raw alignment/common/level2 detail', 1), [-3.2271, -3.5548]), (('raw alignment/common/level2 detail', -1), [-2.0213, -4.8329]), (('raw alignment/common/level2 common', 1), [-3.9201, -2.8321]), (('raw alignment/common/level2 common', -1), [-4.3489, -3.0408]), (('raw alignment/common/level3 detail', 1), [-5.984, -3.5894]), (('raw alignment/common/level3 detail', -1), [-3.8497, -3.7557]), (('raw alignment/common/level3 common', 1), [-2.2817, -5.7329]), (('raw alignment/common/level3 common', -1), [-5.2426, -7.8469]), (('raw alignment/detail', 1), [-3.3015, -2.892]), (('raw alignment/detail', -1), [-3.2937, -3.522]), (('raw alignment/detail/level1 detail', 1), [-3.211, -2.573]), (('raw alignment/detail/level1 detail', -1), [-2.4114, -2.3486]), (('raw alignment/detail/level1 common', 1), [-4.0004, -2.2872]), (('raw alignment/detail/level1 common', -1), [-3.4891, -3.4901]), (('raw alignment/detail/level2 detail', 1), [-1.2971, -3.1871]), (('raw alignment/detail/level2 detail', -1), [-1.0635, -3.1465]), (('raw alignment/detail/level2 common', 1), [-5.0994, -3.3957]), (('raw alignment/detail/level2 common', -1), [-4.6297, -5.9964]), (('raw alignment/detail/level3 detail', 1), [-5.3921, -0.4613]), (('raw alignment/detail/level3 detail', -1), [-1.38, -0.0528]), (('raw alignment/detail/level3 common', 1), [-3.2739, -4.6256]), (('raw alignment/detail/level3 common', -1), [0.968, -0.8926]), (('scale alignment/common', 1), [-3.3757, -2.2375]), (('scale alignment/common', -1), [-3.5487, -2.2048]), (('scale alignment/common/level1 detail', 1), [-4.8237, -2.8899]), (('scale alignment/common/level1 detail', -1), [-4.3108, -2.6172]), (('scale alignment/common/level1 common', 1), [-3.2383, -4.5633]), (('scale alignment/common/level1 common', -1), [-3.7562, -3.6183]), (('scale alignment/common/level2 detail', 1), [-4.2729, -3.4001]), (('scale alignment/common/level2 detail', -1), [-5.4466, -5.9971]), (('scale alignment/common/level2 common', 1), [-1.8553, -1.7185]), (('scale alignment/common/level2 common', -1), [-4.3025, -2.6559]), (('scale alignment/common/level3 detail', 1), [-1.2295, -3.4918]), (('scale alignment/common/level3 detail', -1), [-6.5398, -4.8258]), (('scale alignment/common/level3 common', 1), [-4.068, 1.7304]), (('scale alignment/common/level3 common', -1), [-1.5027, -2.7066]), (('scale alignment/detail', 1), [-4.3314, -3.5988]), (('scale alignment/detail', -1), [-4.0934, -3.4123]), (('scale alignment/detail/level1 detail', 1), [-2.503, -2.6515]), (('scale alignment/detail/level1 detail', -1), [-2.9502, -2.4094]), (('scale alignment/detail/level1 common', 1), [-2.7344, -2.5939]), (('scale alignment/detail/level1 common', -1), [-2.3219, -2.1203]), (('scale alignment/detail/level2 detail', 1), [-2.8016, -0.8853]), (('scale alignment/detail/level2 detail', -1), [-2.6952, -1.3761]), (('scale alignment/detail/level2 common', 1), [-1.8282, -4.9091]), (('scale alignment/detail/level2 common', -1), [-2.9638, -4.214]), (('scale alignment/detail/level3 detail', 1), [-1.9613, -8.2495]), (('scale alignment/detail/level3 detail', -1), [-2.2763, -3.2227]), (('scale alignment/detail/level3 common', 1), [-2.4882, -0.0218]), (('scale alignment/detail/level3 common', -1), [-8.7655, 2.1931]), (('baseline A', 1), [-2.3835, -2.9851]), (('baseline A', -1), [-2.8187, -3.3716]), (('baseline B', 1), [-2.9303, -2.7232]), (('baseline B', -1), [-3.1792, -2.6839])]
+joint pair shuffle null count 10000 train tail 6411 withheld tail 2185 null withheld mean -2.916929768634236
+full rectangle horizontal fold equality 7 14-multiplier 2
+scale matched / detail zeros 13 common at holes [11, 14, 12, 6, 22, 15, 19, 24, 9, 20, 1, 25, 16]
+common at holes 13 -1.3749243225931636
+common at nonholes 51 -2.6058674543418805
+nonzero detail 51 -4.005930457981389
+restricted candidate count 28 winner ('raw alignment/common/level1 common', -1) [-1.46712652 -0.95531968]
+restricted null tails [5021, 132] 10000 hole extraction score -1.3749243225931636 hole extraction null tail 210 10000

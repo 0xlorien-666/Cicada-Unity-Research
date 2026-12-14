@@ -1,0 +1,56 @@
+lengths [262, 266, 201] total 729 GP 36781 F 34
+cube F,G,difference,normal [1 2 0] [1 3 2] [0 1 2] [4 7 1]
+plane totals (GP,index,F) [(3937, 1086, 4), (3915, 1082, 4), (4304, 1178, 3), (4388, 1194, 3), (3817, 1069, 2), (4135, 1126, 4), (3909, 1065, 8), (3983, 1099, 4), (4393, 1202, 2)]
+target coords and plane [(377, [4, 5, 7], 4), (378, [4, 5, 8], 5), (379, [4, 6, 0], 4), (380, [4, 6, 1], 5), (381, [4, 6, 2], 6), (382, [4, 6, 3], 7), (383, [4, 6, 4], 8)]
+word 534..540 plane [7, 8, 0, 1, 2, 3, 4]
+distinct plane count in all seven words Counter({7: 8, 5: 8, 6: 1})
+FIND lines (81, 9) GP min/max 215 737 distinct dual sums 79
+FOLLOW lines (81, 9) GP min/max 219 693 distinct dual sums 79
+difference lines (81, 9) GP min/max 230 667 distinct dual sums 79
+x lines (81, 9) GP min/max 218 743 distinct dual sums 80
+y lines (81, 9) GP min/max 183 741 distinct dual sums 78
+z lines (81, 9) GP min/max 255 645 distinct dual sums 79
+word count 158 dual collision pairs 9 different lengths 5
+collision 9 13 479 483 sum 85 315 lengths 5 5 same multiset False
+collision 123 124 190 192 sum 15 48 lengths 2 3 same multiset False
+collision 123 124 352 353 sum 15 48 lengths 2 2 same multiset True
+collision 178 183 390 394 sum 72 257 lengths 6 5 same multiset False
+collision 190 192 352 353 sum 15 48 lengths 3 2 same multiset False
+collision 255 257 462 465 sum 44 161 lengths 3 4 same multiset False
+collision 303 304 719 720 sum 28 111 lengths 2 2 same multiset True
+collision 395 397 484 486 sum 39 139 lengths 3 3 same multiset False
+collision 438 440 707 708 sum 44 170 lengths 3 2 same multiset False
+plane prime count obs 0.0 mean 1.6952 upper p 1.0 lower p 0.14117
+plane GP SD obs 211.1118 mean 285.1872 upper p 0.85303 lower p 0.14717
+plane index SD obs 51.8738 mean 69.5887 upper p 0.84463 lower p 0.15597
+plane F SD obs 1.6851 mean 1.6851 upper p 1.0 lower p 1.0
+FIND GP SD obs 113.2019 mean 103.0157 upper p 0.09458 lower p 0.90562
+FIND index SD obs 27.2987 mean 25.1229 upper p 0.12517 lower p 0.87502
+FIND dual collision pairs obs 2.0 mean 1.4446 upper p 0.41992 lower p 0.82324
+FOLLOW GP SD obs 100.327 mean 103.3074 upper p 0.65187 lower p 0.34833
+FOLLOW index SD obs 24.5621 mean 25.2285 upper p 0.64027 lower p 0.35993
+FOLLOW dual collision pairs obs 2.0 mean 1.445 upper p 0.42372 lower p 0.82763
+difference GP SD obs 98.0641 mean 101.9954 upper p 0.69566 lower p 0.30454
+difference index SD obs 24.2556 mean 24.8531 upper p 0.62268 lower p 0.37752
+difference dual collision pairs obs 2.0 mean 1.4266 upper p 0.41192 lower p 0.83143
+x GP SD obs 103.4993 mean 103.6274 upper p 0.4983 lower p 0.5019
+x index SD obs 24.8767 mean 25.3309 upper p 0.58848 lower p 0.41172
+x dual collision pairs obs 1.0 mean 1.4382 upper p 0.76825 lower p 0.57888
+y GP SD obs 111.3877 mean 102.3997 upper p 0.11518 lower p 0.88502
+y index SD obs 27.1732 mean 24.9755 upper p 0.11498 lower p 0.88522
+y dual collision pairs obs 3.0 mean 1.4408 upper p 0.17556 lower p 0.94241
+z GP SD obs 80.4716 mean 101.6157 upper p 0.997 lower p 0.0032
+z index SD obs 19.2408 mean 24.7469 upper p 0.998 lower p 0.0022
+z dual collision pairs obs 2.0 mean 1.4158 upper p 0.40632 lower p 0.83043
+word collision pairs obs 9.0 mean 5.3316 upper p 0.09758 lower p 0.95081
+word different-length collision pairs obs 5.0 mean 1.146 upper p 0.0086 lower p 0.9978
+family two-sided max z 3.493425079472152 p 0.04539092181563687
+blind line checksum FIND complete training lines 15 single-hidden lines 29 unique predictions 3 correct 0
+blind line checksum FOLLOW complete training lines 11 single-hidden lines 32 unique predictions 6 correct 0
+blind line checksum difference complete training lines 32 single-hidden lines 14 unique predictions 3 correct 0
+blind line checksum x complete training lines 15 single-hidden lines 30 unique predictions 4 correct 0
+blind line checksum y complete training lines 30 single-hidden lines 16 unique predictions 4 correct 1
+blind line checksum z complete training lines 57 single-hidden lines 1 unique predictions 1 correct 0
+blind vote coverage and hits 19 1 of 119
+word exact candidate count 377 383 111 419 7387590
+word exact candidate count 534 540 116 419 7350623

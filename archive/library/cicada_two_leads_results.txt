@@ -1,0 +1,25 @@
+lengths [262, 266, 201] total 729 GP 36781 F 34
+FIND YOUR TRUTH 12 99 353 [0, 10, 9, 23, 26, 3, 1, 4, 16, 4, 1, 2]
+FOLLOW YOUR TRUTH 14 110 383 [0, 3, 20, 20, 3, 7, 26, 3, 1, 4, 16, 4, 1, 2]
+FOUR 4 8 23 [0, 3, 1, 4]
+H 1 8 23 [8]
+UNREASONABLE THINGS 14 186 676 [1, 9, 4, 28, 15, 3, 9, 24, 17, 20, 18, 2, 21, 15]
+8/6 [(8, np.int64(93), np.int64(338)), (6, np.int64(93), np.int64(338))]
+index 376 rune index 13 GP 43 grid row col (13, 25) boundary before True
+index 377 rune index 24 GP 97 grid row col (13, 26) boundary before False
+index 378 rune index 22 GP 83 grid row col (14, 0) boundary before False
+index 379 rune index 2 GP 5 grid row col (14, 1) boundary before False
+index 380 rune index 4 GP 11 grid row col (14, 2) boundary before False
+index 381 rune index 21 GP 79 grid row col (14, 3) boundary before False
+index 382 rune index 25 GP 101 grid row col (14, 4) boundary before False
+index 383 rune index 5 GP 13 grid row col (14, 5) boundary before True
+index 384 rune index 15 GP 53 grid row col (14, 6) boundary before False
+lag 99 equal times14 times27 [24 19 23] null means [21.3876 21.016  21.0976] p upper [0.30873825 0.70545891 0.36412717]
+lag 88 equal times14 times27 [23 16 20] null means [21.5564 21.3056 21.2894] p upper [0.40431914 0.90621876 0.64547091]
+lag 53 equal times14 times27 [22 31 21] null means [23.942  23.3772 23.3306] p upper [0.70025995 0.06138772 0.73585283]
+1-based 377..383 [13, 24, 22, 2, 4, 21, 25] index sum 111 GP 419 prime ordinal 81 boundaries True True
+26x26 crop 0 0 GP 34027 index 9349 F 33
+26x26 crop 0 1 GP 33993 index 9350 F 31
+26x26 crop 1 0 GP 34322 index 9420 F 32
+26x26 crop 1 1 GP 34190 index 9398 F 30
+7-rune candidates with same sums alone 7387590

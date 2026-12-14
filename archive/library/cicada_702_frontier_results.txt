@@ -1,0 +1,35 @@
+lengths [262, 266, 201] total 729 GP 36781 F 34
+sections [(0, 2, 729), (3, 7, 1145), (8, 14, 1729), (15, 22, 1903), (23, 26, 1021), (27, 32, 1433), (33, 39, 1680), (40, 53, 3008), (54, 55, 308), (56, 57, 180)]
+target 676 whole-page matches [] nearest [(2, 52, 54, 674), (3, 2, 4, 679), (3, 20, 22, 673), (6, 12, 14, 670), (8, 1, 3, 684)]
+target 702 whole-page matches [] nearest [(1, 47, 51, 703), (3, 15, 17, 699), (3, 38, 40, 699), (6, 37, 39, 696), (8, 36, 38, 694)]
+target 729 whole-page matches [(0, 2)] nearest [(0, 0, 2, 729), (2, 7, 9, 731), (8, 35, 37, 737), (9, 4, 6, 720), (12, 3, 5, 741)]
+target 1404 whole-page matches [(1, 6)] nearest [(0, 1, 6, 1404), (1, 29, 34, 1405), (4, 3, 8, 1400), (5, 30, 35, 1399), (9, 28, 33, 1413)]
+target 2809 whole-page matches [] nearest [(3, 39, 51, 2806), (3, 42, 55, 2812), (7, 4, 15, 2816), (10, 22, 33, 2799), (11, 35, 45, 2798)]
+p 1033 rank 727 free addresses [np.int64(54), np.int64(704)] basis supports [[1, 27, 28, 54], [1, 2, 703, 704]]
+basis entries [(1, 1, 1), (2, 0, 28), (27, 28, 0), (28, 28, 0), (54, 1, 0), (703, 0, 28), (704, 0, 1)]
+exactly determined 722 target377..383 ambiguities []
+third fold rank gains, all 676 {0: 2, 1: 98, 2: 576} same-axis [(1, 0), (2, 2), (3, 2), (4, 2), (5, 2), (6, 2), (7, 2), (8, 2), (9, 2), (10, 2), (11, 2), (12, 2), (13, 2), (14, 2), (15, 2), (16, 2), (17, 2), (18, 2), (19, 2), (20, 2), (21, 2), (22, 2), (23, 2), (24, 2), (25, 2), (26, 0)]
+third operator 2 remaining candidates 1
+third operator 3 remaining candidates 1
+third operator 1033 remaining candidates 841
+third operator 3301 remaining candidates 1
+third operator 99 remaining candidates 1
+third operator 110 remaining candidates 1
+remove row0 known coordinates 702 kernel rank 2
+remove col0 known coordinates 702 kernel rank 2
+p 3301 rank 727 free addresses [np.int64(648), np.int64(726)] basis supports [[1, 27, 622, 648], [1, 24, 703, 726]]
+basis entries [(1, 1, 1), (24, 0, 28), (27, 28, 0), (622, 28, 0), (648, 1, 0), (703, 0, 28), (726, 0, 1)]
+exactly determined 722 target377..383 ambiguities []
+third fold rank gains, all 676 {0: 2, 1: 98, 2: 576} same-axis [(1, 0), (2, 2), (3, 2), (4, 2), (5, 2), (6, 2), (7, 2), (8, 2), (9, 2), (10, 2), (11, 2), (12, 2), (13, 2), (14, 2), (15, 0), (16, 2), (17, 2), (18, 2), (19, 2), (20, 2), (21, 2), (22, 2), (23, 2), (24, 2), (25, 2), (26, 2)]
+third operator 2 remaining candidates 1
+third operator 3 remaining candidates 1
+third operator 1033 remaining candidates 1
+third operator 3301 remaining candidates 841
+third operator 99 remaining candidates 1
+third operator 110 remaining candidates 1
+remove row0 known coordinates 702 kernel rank 2
+remove col0 known coordinates 702 kernel rank 2
+all 27 row/column deletions, actual LP2 index and GP sums
+axis 0 deleted slice index range 287 435 GP range 1012 1633 zero count range 0 3
+axis 1 deleted slice index range 306 433 GP range 1080 1608 zero count range 0 4
+four parity channel sizes [729, 702, 702, 676] reconstruction 2809 if mixed missing free values 1404

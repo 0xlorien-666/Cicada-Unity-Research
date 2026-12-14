@@ -1,0 +1,27 @@
+lengths [262, 266, 201] total 729 GP 36781 F 34
+702 source candidate pages 1-6: 1404 GP halves 35756 37093 indices 9835 10149 F counts 28 17
+overlap with EE source addresses 263-729: 467
+mixed transpose raw matches by flip [32, 31, 26, 22] sign-reversed [27, 28, 34, 21]
+affine model count 3248 best train 25 /351 heldout 15 /351 max all 42
+mixed null mean [12.347 43.146] p upper [0.25774226 0.8021978 ]
+parity identity True True
+multipliers preserve parity True
+shifted odd -> even rank distribution {0: 1, 26: 52}
+Wisdom half-turn True nonzero four parity channels numerator [25, 0, 0, 16]
+Instruction half-turn True nonzero four parity channels numerator [25, 0, 0, 16]
+Audio half-turn True nonzero four parity channels numerator [49, 0, 0, 36]
+magic margins indices baseline distinct 18 16 best same constant count (out of 54) 8 best each 5 5
+magic margins GP baseline distinct 18 21 best same constant count (out of 54) 10 best each 5 5
+magic margins GP-index differential baseline distinct 17 19 best same constant count (out of 54) 9 best each 5 5
+shift 1 two mixed channels exact True True full recovery 2809
+shift 26 two mixed channels exact True True full recovery 2809
+shift 15 two mixed channels exact True True full recovery 2809
+shift 46 two mixed channels exact True True full recovery 2809
+shift 4 two mixed channels exact True True full recovery 2809
+ord_53(29) 26 29^13 mod53 52 29^26 1
+nearby dimension 51 shift rank distribution {0: 1, 17: 2, 24: 16, 25: 32}
+nearby dimension 53 shift rank distribution {0: 1, 26: 52}
+nearby dimension 55 shift rank distribution {0: 1, 22: 4, 25: 10, 27: 40}
+omit centre rank for all shifts {0: 1, 26: 52}
+two shifted views reduced to exactly 702 observations each, recovery 2809/2809 for five shifts
+one simultaneous shift: additional rank 728 remaining kernel dimension 676

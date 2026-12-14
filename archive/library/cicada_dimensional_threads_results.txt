@@ -1,0 +1,69 @@
+page lengths [262, 266, 201]
+cyclic vs torus (row,col), #cycles, length, count equivalent cyclic strides
+26 11 (0, 11) 1 676 26 26 312
+26 99 (3, 21) 1 676 26 26 312
+26 110 (4, 6) 2 338 52 13 156
+27 11 (0, 11) 1 729 27 27 486
+27 99 (3, 18) 9 81 81 9 54
+27 110 (4, 2) 1 729 27 27 486
+FOUR matches
+2 0 {}
+3 3 {(1, 1, 6): 3}
+4 60 {(0, 1, 2, 5): 24, (0, 1, 3, 4): 24, (0, 2, 2, 4): 12}
+all 4->1 multisets [(10, (0, 1, 1, 8)), (11, (0, 1, 1, 9)), (17, (0, 1, 1, 15)), (18, (0, 1, 1, 16)), (21, (0, 1, 1, 19)), (6, (0, 1, 2, 3)), (8, (0, 1, 2, 5)), (14, (0, 1, 2, 11)), (27, (0, 1, 2, 24)), (7, (0, 1, 3, 3)), (8, (0, 1, 3, 4)), (28, (0, 1, 3, 24)), (6, (0, 2, 2, 2)), (7, (0, 2, 2, 3)), (8, (0, 2, 2, 4)), (28, (0, 2, 2, 24))] target count 11
+boundary corner checksums GP/index/F [(2754, 752, 1), (2788, 751, 3), (2459, 681, 2), (2591, 703, 4)]
+all removal crosses GP range 2079 3216 index range 588 863
+cross target GP 1033 positions []
+cross target GP 3301 positions []
+cross target GP 338 positions []
+cross target GP 419 positions []
+cross target GP 676 positions []
+cross target GP 729 positions []
+cross target GP 1259 positions []
+cross target GP 1229 positions []
+cross target GP 1031 positions []
+commutation step equality [(False, 729), (True, 0)]
+('cyclic99', 'primecount') obs 4.0 mean 1.6552 p 0.06229 z 2.063
+('cyclic99', 'GP SD') obs 413.276 mean 284.0295 p 0.043 z 1.808
+('cyclic99', 'index SD') obs 98.9972 mean 69.2595 p 0.05219 z 1.712
+('local9x9', 'primecount') obs 0.0 mean 0.7222 p 1.0 z -0.973
+('local9x9', 'GP SD') obs 203.4485 mean 272.8151 p 0.83762 z -0.997
+('local9x9', 'index SD') obs 50.3146 mean 66.7352 p 0.83002 z -0.96
+('interleaved3', 'primecount') obs 2.0 mean 1.6792 p 0.53095 z 0.287
+('interleaved3', 'GP SD') obs 426.7268 mean 294.4989 p 0.0442 z 1.782
+('interleaved3', 'index SD') obs 101.1588 mean 72.6221 p 0.06399 z 1.572
+('torus99', 'primecount') obs 19.0 mean 18.7058 p 0.51335 z 0.082
+('torus99', 'GP SD') obs 103.5109 mean 103.28 p 0.49005 z 0.03
+('torus99', 'index SD') obs 24.6649 mean 25.218 p 0.61164 z -0.294
+('torus110', 'primecount') obs 3.0 mean 4.1251 p 0.81822 z -0.646
+('torus110', 'GP SD') obs 165.2322 mean 181.0182 p 0.73503 z -0.642
+('torus110', 'index SD') obs 40.9311 mean 44.7199 p 0.73003 z -0.63
+((11, False), 'equal') obs 25.0 mean 23.7316 p 0.42816 z 0.266
+((11, False), 'times14') obs 23.0 mean 22.86 p 0.51615 z 0.03
+((11, False), 'times27') obs 15.0 mean 22.8414 p 0.9694 z -1.692
+((11, True), 'equal') obs 26.0 mean 23.754 p 0.34387 z 0.469
+((11, True), 'times14') obs 21.0 mean 22.8652 p 0.68783 z -0.4
+((11, True), 'times27') obs 16.0 mean 22.8549 p 0.94801 z -1.463
+((99, False), 'equal') obs 26.0 mean 25.4396 p 0.47945 z 0.118
+((99, False), 'times14') obs 21.0 mean 25.2827 p 0.84362 z -0.9
+((99, False), 'times27') obs 26.0 mean 25.1717 p 0.46205 z 0.176
+((99, True), 'equal') obs 26.0 mean 25.5259 p 0.49185 z 0.101
+((99, True), 'times14') obs 22.0 mean 25.1931 p 0.76922 z -0.659
+((99, True), 'times27') obs 13.0 mean 25.158 p 0.9983 z -2.571
+((110, False), 'equal') obs 20.0 mean 26.4718 p 0.93461 z -1.355
+((110, False), 'times14') obs 28.0 mean 26.3458 p 0.39226 z 0.348
+((110, False), 'times27') obs 32.0 mean 26.2906 p 0.13819 z 1.202
+((110, True), 'equal') obs 18.0 mean 26.4987 p 0.9777 z -1.783
+((110, True), 'times14') obs 29.0 mean 26.3535 p 0.31277 z 0.556
+((110, True), 'times27') obs 28.0 mean 26.291 p 0.39166 z 0.359
+('parallelogram', False) obs 30.0 mean 25.0039 p 0.17308 z 1.035
+('parallelogram', True) obs 15.0 mean 24.9738 p 0.987 z -2.041
+family max z 2.062632970820864 p 0.5113488651134886
+heldout model torus False
+11 train 32 522 test 4 88 baseline mode 1 params 3 18
+99 train 32 508 test 2 102 baseline mode 1 params 10 11
+110 train 30 497 test 6 113 baseline mode 4 params 10 24
+heldout model torus True
+11 train 34 531 test 2 79 baseline mode 0 params 11 26
+99 train 33 508 test 4 102 baseline mode 1 params 12 17
+110 train 28 499 test 4 111 baseline mode 4 params 27 19
