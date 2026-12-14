@@ -1,0 +1,41 @@
+Fixed extraction (21 runes each) across six pages
+11 A 1094 B 1031 B-A -63 row deltas [-30, -30, 57, -96, 62, -20, -6] col A [351, 458, 285] col B [363, 335, 333]
+17 A 1254 B 1057 B-A -197 row deltas [-154, -6, -145, 88, 62, -192, 150] col A [402, 311, 541] col B [380, 222, 455]
+21 A 976 B 1279 B-A 303 row deltas [46, -24, 54, -14, -34, 108, 167] col A [341, 299, 336] col B [333, 511, 435]
+25 A 1033 B 1062 B-A 29 row deltas [-34, 166, 114, -84, -120, 96, -109] col A [253, 435, 345] col B [421, 362, 279]
+41 A 1127 B 1132 B-A 5 row deltas [-60, 110, 119, -156, -118, 94, 16] col A [342, 338, 447] col B [461, 335, 336]
+44 A 1127 B 1124 B-A -3 row deltas [146, -58, -50, 22, 77, -172, 32] col A [501, 245, 381] col B [378, 345, 401]
+p25 index matrices [[7, 21, 21], [11, 3, 1], [1, 20, 2], [23, 25, 20], [6, 23, 28], [19, 5, 2], [6, 20, 19]] [[9, 6, 24], [26, 24, 5], [20, 21, 13], [9, 15, 24], [19, 5, 4], [21, 25, 2], [11, 0, 5]]
+p25 prime matrices [[19, 79, 79], [37, 7, 3], [3, 73, 5], [89, 101, 73], [17, 89, 109], [71, 13, 5], [17, 73, 71]] [[29, 17, 97], [103, 97, 13], [73, 79, 43], [29, 53, 97], [71, 13, 11], [79, 101, 5], [37, 2, 13]]
+p25 overlap 9 multiplicity signature equal False
+p25 affine alignment 261464 7 perm [20, 3, 7, 11, 15, 19, 2, 6, 10, 14, 18, 1, 5, 9, 13, 17, 0, 4, 8, 12, 16] a,b 19 2
+fixed learned alignment 11 0
+fixed learned alignment 17 1
+fixed learned alignment 21 2
+fixed learned alignment 25 7
+fixed learned alignment 41 1
+fixed learned alignment 44 1
+alignment shuffle Y 281 / 399
+pair 11 17 delta 540 same 7 overlap 225 F counts 14 12 sum abs 11180 column zero 0 column +/-1 0
+pair 11 21 delta 974 same 10 overlap 213 F counts 14 8 sum abs 10420 column zero 1 column +/-1 0
+pair 11 25 delta 541 same 12 overlap 228 F counts 14 9 sum abs 11011 column zero 0 column +/-1 0
+pair 11 41 delta 1111 same 9 overlap 225 F counts 14 11 sum abs 10413 column zero 1 column +/-1 1
+pair 11 44 delta 2072 same 10 overlap 219 F counts 14 12 sum abs 9984 column zero 0 column +/-1 0
+pair 17 21 delta 434 same 11 overlap 230 F counts 12 8 sum abs 10682 column zero 0 column +/-1 0
+pair 17 25 delta 1 same 10 overlap 225 F counts 12 9 sum abs 11199 column zero 0 column +/-1 0
+pair 17 41 delta 571 same 18 overlap 233 F counts 12 11 sum abs 10195 column zero 0 column +/-1 0
+pair 17 44 delta 1532 same 6 overlap 233 F counts 12 12 sum abs 11096 column zero 0 column +/-1 0
+pair 21 25 delta -433 same 11 overlap 229 F counts 8 9 sum abs 11053 column zero 0 column +/-1 0
+pair 21 41 delta 137 same 9 overlap 231 F counts 8 11 sum abs 10723 column zero 0 column +/-1 1
+pair 21 44 delta 1098 same 7 overlap 223 F counts 8 12 sum abs 11370 column zero 0 column +/-1 0
+pair 25 41 delta 570 same 11 overlap 239 F counts 9 11 sum abs 10572 column zero 0 column +/-1 0
+pair 25 44 delta 1531 same 6 overlap 224 F counts 9 12 sum abs 11611 column zero 0 column +/-1 0
+pair 41 44 delta 961 same 13 overlap 239 F counts 11 12 sum abs 10829 column zero 0 column +/-1 0
+compatible LP2 pages [(1, 266), (3, 217), (6, 196), (11, 273), (17, 273), (21, 273), (25, 273), (36, 238), (40, 231), (41, 273), (44, 273)]
+generalized grid 11 273 7col targets [(15, 308), (35, 421)] 21stride targets [] adj targets []
+generalized grid 17 273 7col targets [(6, 279)] 21stride targets [] adj targets []
+generalized grid 21 273 7col targets [] 21stride targets [] adj targets []
+generalized grid 25 273 7col targets [(20, 421), (22, 279)] 21stride targets [(4, 1033)] adj targets [(20, 1062), (35, 1062)]
+generalized grid 40 231 7col targets [(3, 421)] 21stride targets [] adj targets []
+generalized grid 41 273 7col targets [(10, 279)] 21stride targets [] adj targets []
+generalized grid 44 273 7col targets [] 21stride targets [] adj targets []

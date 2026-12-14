@@ -1,0 +1,4 @@
+held-out selectors, parable B, parable either, A duplicate, A or B duplicate [1, 1, 1, 1] [469, 903, 281, 530] 5 / 19999
+base29 column sum 17 high sum 450 low sum 521 low carry (17, 28) total 13571
+base29 column sum 25 high sum 447 low sum 609 low carry (21, 0) total 13572
+6 pages total 83424 {2: 5, 3: 1, 11: 1, 79: 1}

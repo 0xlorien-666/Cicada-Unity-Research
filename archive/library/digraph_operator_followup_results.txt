@@ -1,0 +1,88 @@
+label, GP, component difference, /6, index diff, mod29, OR, XOR, AND
+TH 5 36 6 8 7 63 44 19
+EO 41 60 10 15 2 71 68 3
+NG 79 12 2 3 12 29 12 17
+OE 83 -60 -10 -15 27 71 68 3
+AE 101 30 5 6 1 99 34 65
+IA 107 -66 -11 -14 21 127 126 1
+EA 109 -30 -5 -6 28 99 34 65
+single letter prime mod6 distribution Counter({1: 11, 5: 9, 2: 1, 3: 1})
+exact null all same mod6 within graph 116121600 12893126400 0.009006473402758232
+solved 0 n 184 digraphs 51 known shift same vs next, best signed prediction
+(20, 1, 21) / 51 majority 20
+(7, 1, 19) / 51 majority 10
+(5, -1, 25) / 51 majority 7
+(7, -1, 28) / 51 majority 7
+solved 1 n 515 digraphs 124 known shift same vs next, best signed prediction
+(22, 1, 9) / 124 majority 42
+(22, -1, 2) / 124 majority 57
+(16, 1, 8) / 124 majority 23
+(11, 1, 9) / 124 majority 21
+solved 3 n 778 digraphs 243 known shift same vs next, best signed prediction
+(103, -1, 24) / 243 majority 77
+(34, 1, 3) / 243 majority 42
+(26, -1, 3) / 243 majority 25
+(27, -1, 22) / 243 majority 32
+solved 5 n 319 digraphs 67 known shift same vs next, best signed prediction
+(12, 1, 6) / 67 majority 20
+(12, -1, 21) / 67 majority 30
+(9, -1, 17) / 67 majority 19
+(10, -1, 12) / 67 majority 13
+solved 16 n 85 digraphs 19 known shift same vs next, best signed prediction
+(4, 1, 6) / 19 majority 3
+(3, 1, 11) / 19 majority 3
+(3, 1, 5) / 19 majority 8
+(4, -1, 3) / 19 majority 7
+section raw/decoded digraph count, digraph at word ends, start
+0 False 184 51 50 11 17
+0 True 184 15 50 4 6
+1 False 515 124 140 38 33
+1 True 515 27 140 4 15
+2 False 157 12 34 0 6
+2 True 157 12 34 0 6
+3 False 778 243 234 72 60
+3 True 778 35 234 8 24
+4 False 755 53 198 14 24
+4 True 755 53 198 14 24
+5 False 319 67 97 29 17
+5 True 319 21 97 1 17
+6 False 89 10 19 3 3
+6 True 89 10 19 3 3
+7 False 729 176 182 50 46
+8 False 1145 302 291 84 72
+9 False 1729 430 432 103 105
+10 False 1903 484 495 125 138
+11 False 1021 237 260 63 58
+12 False 1433 342 368 83 93
+13 False 1680 395 438 95 93
+14 False 3008 739 773 188 210
+15 False 308 70 77 16 20
+16 False 85 19 28 7 8
+16 True 85 6 28 1 5
+17 False 95 5 23 2 3
+17 True 95 5 23 2 3
+operator models per page 144
+raw page scores [-3.84411849 -3.7932013  -3.88441776 -3.74795302 -3.80628785 -3.76450987]
+best per page [(11, (0, False, 'GP difference', 'cumulative', -1), -3.7190235835671936, 0.12509490393737233), (17, (2, True, 'index difference', 'cumulative', 1), -3.71380518380803, 0.07939611500650168), (21, (0, True, 'GP AND', 'cumulative', 1), -3.7392421668657545, 0.14517559037703487), (25, (2, True, 'GP difference', 'cumulative', 1), -3.6911510658362783, 0.056801958579406175), (41, (2, True, 'GP difference', 'next', -1), -3.7171751079232287, 0.08911274020320947), (44, (2, False, 'GP difference', 'cumulative', 1), -3.654909358024535, 0.1096005135749194)]
+best common model mean (0, False, 'GP difference', 'cumulative', -1) -3.779512774049591 raw mean -3.8067480479505775
+superposition best (1, False, 'GP difference', 'cumulative', 1) -3.578515310559884 baseline -3.6439809622896244
+held out solved 16,17 raw/known [(16, -4.011670885782275, -2.700669652243612), (17, -2.6356131788215746, -2.6356131788215746)]
+full search null stats [ 0.14517559  0.02723527 -3.57851531] hits [231 400   0] / 499
+neighbor signed diff 0 15 0 0
+neighbor signed diff 1 27 2 0
+neighbor signed diff 2 12 0 2
+neighbor signed diff 3 35 0 0
+neighbor signed diff 4 52 1 0
+neighbor signed diff 5 21 0 0
+neighbor signed diff 6 10 0 0
+neighbor signed diff 16 6 0 0
+neighbor signed diff 17 5 0 0
+neighbor signed diff 7 176 5 4
+neighbor signed diff 8 302 7 9
+neighbor signed diff 9 430 14 12
+neighbor signed diff 10 484 25 17
+neighbor signed diff 11 236 12 8
+neighbor signed diff 12 341 10 15
+neighbor signed diff 13 395 18 13
+neighbor signed diff 14 739 30 26
+neighbor signed diff 15 70 4 2

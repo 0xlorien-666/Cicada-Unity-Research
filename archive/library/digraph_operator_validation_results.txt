@@ -1,0 +1,11 @@
+winner (1, False, 'GP difference', 'cumulative', 1) baseline and candidate -3.6439809622896244 -3.578515310559884 unigram adjusted -0.09217044589161238 -0.03991476751615686
+observed max score, max gain, max lift, fixed score, fixed lift [-3.57851531  0.06546565 -0.03991477 -3.57851531 -0.03991477]
+most frequent output indices [(np.int64(15), 18), (np.int64(20), 14), (np.int64(22), 14), (np.int64(19), 14), (np.int64(10), 13), (np.int64(18), 13), (np.int64(16), 12), (np.int64(2), 10)]
+baseline distinct 29 candidate distinct 29
+whole [  0 464  71   0   0] / 499
+local39 [  0 456  61   0   0] / 499
+circular [  0 454  72   0   1] / 499
+row [  0 455  70   0   2] / 499
+candidate reorder null 0 /4999 -3.782351232640596 0.04665356600818629
+trigram score baseline/candidate/solved heldout -3.3749035729992967 -3.394477228337888 -2.8309442309628823 -2.7954698675471406
+trigram reordered exceedance 896 /4999

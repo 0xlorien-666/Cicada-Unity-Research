@@ -1,0 +1,53 @@
+Pages [11, 17, 21, 25, 41, 44] total 83424 per page [13031, 13571, 14005, 13572, 14142, 15103]
+13 strided sums for every page:
+[[1147  885  648 1094  908 1084 1119 1095 1113 1072 1105  890  871]
+ [ 956 1128 1109 1254  901 1014 1046 1115 1083 1164 1249 1047  505]
+ [1185 1044  934  976  906 1049  894 1337 1463  915 1071 1209 1022]
+ [ 960  851  703 1033 1141 1073 1310 1222 1143 1015  908 1247  966]
+ [ 776 1129  870 1127 1405 1167 1225 1124  952  959  989 1125 1294]
+ [1327 1198 1218 1127 1293 1361 1232 1198 1059  842 1395  688 1165]]
+126-rune slices across all six pages [6351, 6235, 5482, 6611, 6554, 6748, 6826, 7091, 6813, 5967, 6717, 6206, 5823]
+same slice across pages, collisions and twin primes
+41 44 4 1127 1127
+1127 actual 7x3 blocks:
+[[ 53  73  41]
+ [ 83   2   5]
+ [  2  23 103]
+ [ 61 103 107]
+ [ 71  47  53]
+ [ 11  53  41]
+ [ 61  37  97]]
+[[  5   5  47]
+ [103  11 103]
+ [ 97  83  37]
+ [103  17  97]
+ [  7  23   3]
+ [103  83  47]
+ [ 83  23  47]]
+row sums [167  90 128 271 171 105 195] [ 57 217 217 217  33 233 153] branch sums [342 338 447] [501 245 381] same positions 0 multiset overlap 9 sorted multiplicities equal False
+1127 paired differences [[-48, -68, 6], [20, 9, 98], [95, 60, -66], [42, -86, -10], [-64, -24, -50], [92, 30, 6], [22, -14, -50]]
+page41 to44, total 961 outside selected slice 961
+target 17 6 [41, 109, 43, 11, 17, 41, 17] sum 279 index sum 88 sum squares 17791 mod29 [12, 22, 14, 11, 17, 12, 17]
+target 25 22 [97, 13, 43, 97, 11, 5, 13] sum 279 index sum 84 sum squares 21151 mod29 [10, 13, 14, 10, 11, 5, 13]
+target 41 10 [61, 41, 3, 7, 71, 83, 13] sum 279 index sum 86 sum squares 17559 mod29 [3, 12, 3, 7, 13, 25, 13]
+target 11 35 [97, 73, 31, 109, 11, 3, 97] sum 421 index sum 118 sum squares 37119 mod29 [10, 15, 2, 22, 11, 3, 10]
+target 25 20 [29, 103, 73, 29, 71, 79, 37] sum 421 index sum 122 sum squares 30271 mod29 [0, 16, 15, 0, 13, 21, 8]
+target 11 15 [107, 47, 73, 19, 2, 31, 29] sum 308 index sum 94 sum squares 21154 mod29 [20, 18, 15, 19, 2, 2, 0]
+other compatible 40 231 A columns [4, 15, 26] A 1112 B columns [17, 18, 19] B 1158 B columns sums [346 461 351]
+collision statistics [all aligned equal, all aligned twin prime, slice4 equal, slice4 twin, all target prime sums] [1, 0, 1, 0, 1] null means [0.3137156857842892, 0.020051002550127508, 0.020301015050752536, 0.0009000450022501125, 0.6701335066753338] exceed [5432, 19999, 404, 19999, 9863] / 19999
+superposition best -3.655079264644699 model 34 weights [-1, 1, -1, 1, -1, 1] prime residue True reverse False control 35 / 1999 reference solved [(0, -2.6272), (1, -2.5422), (2, -2.7172), (3, -2.4112), (4, -2.5487), (5, -2.476), (6, -2.4852), (16, -2.579), (17, -2.5378)]
+arithmetic 1127 factor {7: 2, 23: 1} octal 0o2147 hex 0x467 base60 (18, 47) mod29 25 prime index None
+arithmetic 961 factor {31: 2} octal 0o1701 hex 0x3c1 base60 (16, 1) mod29 4 prime index None
+arithmetic 1637 factor {1637: 1} octal 0o3145 hex 0x665 base60 (27, 17) mod29 13 prime index 259
+arithmetic 1638 factor {2: 1, 3: 2, 7: 1, 13: 1} octal 0o3146 hex 0x666 base60 (27, 18) mod29 14 prime index None
+arithmetic 83424 factor {2: 5, 3: 1, 11: 1, 79: 1} octal 0o242740 hex 0x145e0 base60 (1390, 24) mod29 20 prime index None
+arithmetic 273 factor {3: 1, 7: 1, 13: 1} octal 0o421 hex 0x111 base60 (4, 33) mod29 12 prime index None
+arithmetic 126 factor {2: 1, 3: 2, 7: 1} octal 0o176 hex 0x7e base60 (2, 6) mod29 10 prime index None
+arithmetic 13031 factor {83: 1, 157: 1} octal 0o31347 hex 0x32e7 base60 (217, 11) mod29 10 prime index None
+arithmetic 13571 factor {41: 1, 331: 1} octal 0o32403 hex 0x3503 base60 (226, 11) mod29 28 prime index None
+arithmetic 13572 factor {2: 2, 3: 2, 13: 1, 29: 1} octal 0o32404 hex 0x3504 base60 (226, 12) mod29 0 prime index None
+common Fourier field True 1637^2-1 factors {2: 3, 3: 2, 7: 1, 13: 1, 409: 1} divisible by1638? True
+all actual triple equal rows [(44, np.int64(2), np.int64(4), 217)]
+triple stats all, any217, p44 slice4, p44 slice4 217 [1, 1, 1, 1] null means [0.027980559611192224, 0.00024000480009600192, 0.0003600072001440029, 0.0] exceed [1375, 12, 18, 0] / 49999
+extra triple control 3 a_koan_2.jpg 210 []
+extra triple control 14 40.jpg 231 []

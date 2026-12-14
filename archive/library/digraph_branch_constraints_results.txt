@@ -1,0 +1,5 @@
+branch matrices shape (3, 812, 8) total combinations 535387328
+equality survivors 1
+plus twin sums 1
+first equality mappings (a,b) for each branch [[[1, 0], [1, 0], [1, 0]]]
+twin mappings [[[1, 0], [1, 0], [1, 0]]]

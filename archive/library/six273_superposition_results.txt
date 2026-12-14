@@ -1,0 +1,6 @@
+observed 34 -3.655079264644699 fixed weights [-1, 1, -1, 1, -1, 1] raw scores [-3.854136872162266, -3.8102810978226653, -3.9031239932377644, -3.757574770422155, -3.821732413925443, -3.7807916148374963]
+candidate frequencies [9, 7, 5, 10, 8, 15, 6, 9, 8, 7, 17, 4, 8, 8, 9, 9, 9, 7, 9, 9, 18, 9, 10, 9, 15, 8, 10, 9, 12]
+page_shuffle_F_fixed full search exceed 97 fixed posthoc 0 / 4999 mean max -3.7107824766637383
+39_chunk_shuffle_F_fixed full search exceed 91 fixed posthoc 0 / 4999 mean max -3.7104733215919614
+circular_shift full search exceed 113 fixed posthoc 1 / 4999 mean max -3.7105629030831038
+seven_row_permutation full search exceed 99 fixed posthoc 3 / 4999 mean max -3.710580395027652

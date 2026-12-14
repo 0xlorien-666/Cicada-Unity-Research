@@ -1,0 +1,12 @@
+0 n 184 models 1986 raw -3.9766 28 -2.8035 ('28-F-advance', 'constant', -1, 26) 29 -2.767 ('29-all', 'constant', -1, 28) null 0 0 solved_score -2.767 exact True
+3 n 778 models 1986 raw -4.0098 28 -2.7461 ('28-F-advance', 'constant', -1, 1) 29 -2.6016 ('29-all', 'constant', -1, 2) null 0 0 solved_score -2.6016 exact True
+16 n 85 models 1986 raw -4.2704 28 -3.6317 ('28-F-skip', 'section', 'fib', -1, 29) 29 -3.1909 ('29-all', 'section', 'totient', -1, 1) null 0 0 solved_score -2.6737 exact False
+7 n 729 models 1986 raw -4.0784 28 -3.9151 ('28-F-skip', 'section', 'square', 1, 308) 29 -3.9297 ('29-F-advance', 'section', 'square', -1, 109) null 6 19 solved_score None exact None
+8 n 1145 models 1986 raw -4.0547 28 -3.957 ('28-F-advance', 'section', 'prime', 1, 174) 29 -3.9467 ('29-F-advance', 'constant', 1, 27) null 13 19 solved_score None exact None
+13 n 1680 models 1986 raw -4.0417 28 -3.9624 ('28-F-skip', 'page', 'prime', 1, 21) 29 -3.9488 ('29-F-advance', 'constant', -1, 11) null 5 19 solved_score None exact None
+14 n 3008 models 1986 raw -4.0435 28 -3.9902 ('28-F-skip', 'page', 'square', -1, 200) 29 -3.9889 ('29-F-advance', 'constant', -1, 28) null 17 19 solved_score None exact None
+15 n 308 models 1986 raw -3.9777 28 -3.85 ('28-F-advance', 'page', 'fib', 1, 17) 29 -3.8983 ('29-all', 'section', 'prime', -1, 79) null 9 19 solved_score None exact None
+9 n 1729 models 1986 raw -4.0815 28 -3.9646 ('28-F-skip', 'page', 'fib', 1, 21) 29 -3.9578 ('29-all', 'page', 'square', 1, 17) null 6 19 solved_score None exact None
+10 n 1903 models 1986 raw -4.0589 28 -3.9739 ('28-F-skip', 'page', 'totient', -1, 79) 29 -3.9706 ('29-F-skip', 'page', 'square', -1, 109) null 16 19 solved_score None exact None
+11 n 1021 models 1986 raw -4.0014 28 -3.9322 ('28-F-skip', 'section', 'fib', -1, 20) 29 -3.9432 ('29-F-advance', 'page', 'totient', 1, 21) null 13 19 solved_score None exact None
+12 n 1433 models 1986 raw -4.0099 28 -3.9561 ('28-F-advance', 'section', 'linear', -1, 2) 29 -3.9655 ('29-all', 'page', 'totient', -1, 7) null 11 19 solved_score None exact None

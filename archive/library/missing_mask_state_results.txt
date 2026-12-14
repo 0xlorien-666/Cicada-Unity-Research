@@ -1,0 +1,29 @@
+historical mask row counts [9, 29, 29, 29, 29, 29, 26, 0, 0, 0, 0, 0, 0, 0, 0, 0] column counts [6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 7, 7, 7, 7, 7, 7, 6, 6, 6]
+base intervals [(0, 6), (1, 6), (2, 6), (3, 6), (4, 6), (5, 6), (6, 6), (7, 6), (8, 6), (9, 6), (10, 6), (11, 6), (12, 6), (13, 6), (14, 6), (15, 6), (16, 6), (17, 6), (18, 6), (19, 6), (20, 7), (21, 7), (22, 7), (23, 7), (24, 7), (25, 7), (26, 6), (27, 6), (28, 6)]
+F control 1 n 25 skip 11 positions [ 49  75  85 133 160 161 251 422 444 466 515]
+F control 5 n 5 skip 2 positions [50 59]
+F control 16 n 5 skip 1 positions [57]
+previous high [[4, 6], [10, 15]] Fisher 1.0 balanced accuracy 0.5
+next high [[4, 6], [10, 15]] Fisher 1.0 balanced accuracy 0.5
+cumulative high parity [[8, 8], [6, 13]] Fisher 0.31671 balanced accuracy 0.595
+start of 29 block high [[7, 8], [7, 13]] Fisher 0.51083 balanced accuracy 0.56
+historical positional mask [[10, 12], [4, 9]] Fisher 0.48753 balanced accuracy 0.571
+historical mask +1 [[10, 12], [4, 9]] Fisher 0.48753 balanced accuracy 0.571
+previous digraph [[3, 5], [11, 16]] Fisher 1.0 balanced accuracy 0.512
+next digraph [[2, 3], [12, 18]] Fisher 1.0 balanced accuracy 0.5
+digraph parity [[5, 11], [9, 10]] Fisher 0.49064 balanced accuracy 0.583
+holdout 1 digraph parity invert True train 0.7857142857142857 test 0.5227272727272727 correct 13 total 25
+holdout 5 start of 29 block high invert False train 0.625 test 0.16666666666666666 correct 1 total 5
+holdout 16 cumulative high parity invert False train 0.6312217194570136 test 0.25 correct 2 total 5
+known clock 1 100 exact 0 best accuracy 0.3145631067961165 ('rune_parity', False, 'masked-F', 'known', 1, -1)
+known clock 5 100 exact 1 best accuracy 1.0 ('rune_parity', False, 'masked-F', 'known', 1, -1)
+known clock 16 100 exact 0 best accuracy 0.8823529411764706 ('prev_rune', False, 'masked-F', 'known', 1, -1)
+unsolved 7 models 1600 best ('rune_parity', True, 'hold-clock', 'totient', 174, 1) score [-3.93012, 0.03197, -0.1599] null_ge [35, 25, 13] / 39
+unsolved 8 models 1600 best ('history_page', False, 'hold-clock', 'totient', 201, 1) score [-3.94857, 0.039, -0.18272] null_ge [26, 6, 11] / 39
+unsolved 9 models 1600 best ('historical', True, 'hold-clock', 'totient', 201, -1) score [-3.93893, 0.04764, -0.21912] null_ge [0, 3, 30] / 39
+unsolved 10 models 1600 best ('rune_parity', False, 'hold-clock', 'fib', 21, -1) score [-3.97224, 0.00641, -0.21332] null_ge [35, 35, 12] / 39
+unsolved 11 models 1600 best ('prev_rune', False, 'hold-clock', 'totient', 21, -1) score [-3.92996, 0.04067, -0.17289] null_ge [5, 9, 8] / 39
+unsolved 12 models 1600 best ('rune_parity', True, 'masked-F', 'fib', 201, 1) score [-3.96527, 0.02122, -0.20271] null_ge [35, 22, 13] / 39
+unsolved 13 models 1600 best ('history_page', False, 'sign', 'linear', 201, 1) score [-3.97042, 0.02222, -0.21068] null_ge [33, 20, 15] / 39
+unsolved 14 models 1600 best ('prev_rune', True, 'hold-clock', 'linear', 1, 1) score [-3.97474, 0.01865, -0.23656] null_ge [7, 22, 28] / 39
+unsolved 15 models 1600 best ('rune_parity', False, 'hold-clock', 'linear', 174, 1) score [-3.8372, 0.08351, -0.07808] null_ge [9, 6, 7] / 39

@@ -1,0 +1,9 @@
+arithmetic 12 28 1638 14 True 259 21 2 308
+wing sentence sums verify [(19, 1109), (181, 9227), (11, 587), (25, 1637), (43, 2203), (41, 2029), (71, 3571)]
+21st root 286 21
+stats: 21block zeros, repeated harmonic count (row then col), 7block sum279 count, all target count (row then col)
+obs [4 0 2 0 0 2 3 6] mean [3.69493899 0.30026005 3.71494299 0.29545909 1.00720144 2.80676135
+ 0.97679536 2.77555511] exceed [2517 4999 4431 4999 4999 3878  375  296] / 4999
+17/41 exact match positions [10, 15, 21, 32, 81, 88, 92, 115, 151, 174, 183, 202, 214, 217, 219, 227, 231, 233] F matches 1
+equal page length groups (>=2), multiplied length [(261, 3, 783), (263, 4, 1052), (273, 6, 1638), (272, 2, 544), (271, 3, 813), (269, 3, 807), (270, 3, 810), (228, 2, 456), (274, 2, 548)]
+group sum near wing prime [(273, 6, 1638, 1637)]

@@ -1,0 +1,27 @@
+choices (intact, first, last) [('TH', [5, 59, 23]), ('EO', [41, 67, 7]), ('NG', [79, 29, 17]), ('OE', [83, 7, 67]), ('AE', [101, 97, 67]), ('IA', [107, 31, 97]), ('EA', [109, 67, 97])]
+p17 c6 digraphs [(1, 'EO'), (2, 'EA'), (6, 'EO')] target 279 all 27 exact 1 only components 0 domains [(1, 'EO', [41]), (2, 'EA', [109]), (6, 'EO', [41])]
+p25 c22 digraphs [(6, 'TH')] target 279 all 3 exact 1 only components 0 domains [(6, 'TH', [5])]
+p41 c10 digraphs [(2, 'EO'), (6, 'OE')] target 279 all 9 exact 1 only components 0 domains [(2, 'EO', [41]), (6, 'OE', [83])]
+p11 c15 digraphs [(1, 'IA')] target 308 all 3 exact 1 only components 0 domains [(1, 'IA', [107])]
+p11 c35 digraphs [(4, 'EA')] target 421 all 3 exact 1 only components 0 domains [(4, 'EA', [109])]
+p25 c20 digraphs [(6, 'NG')] target 421 all 3 exact 1 only components 0 domains [(6, 'NG', [79])]
+p25 A digraphs [(8, 'NG'), (11, 'AE'), (15, 'NG'), (17, 'TH'), (19, 'EA'), (20, 'TH')] target 1033 all 729 exact 9 only components 0 domains [(8, 'NG', [17, 29, 79]), (11, 'AE', [67, 97, 101]), (15, 'NG', [17, 29, 79]), (17, 'TH', [5, 59]), (19, 'EA', [67, 97, 109]), (20, 'TH', [5, 59])]
+p11 B digraphs [(3, 'EA'), (4, 'TH'), (9, 'NG'), (11, 'EO'), (12, 'TH'), (16, 'TH'), (19, 'EA')] target 1031 all 2187 exact 42 only components 6 domains [(3, 'EA', [67, 97, 109]), (4, 'TH', [5, 23, 59]), (9, 'NG', [17, 29, 79]), (11, 'EO', [7, 41, 67]), (12, 'TH', [5, 23, 59]), (16, 'TH', [5, 23, 59]), (19, 'EA', [67, 97, 109])]
+p44 row 2 digraphs [] target 217 all 1 exact 1 only components 1 domains []
+p44 row 3 digraphs [(2, 'OE')] target 217 all 3 exact 1 only components 0 domains [(2, 'OE', [83])]
+p44 row 4 digraphs [] target 217 all 1 exact 1 only components 1 domains []
+global three 279 equality survivors 27 nonidentity 26 allowed per rune [('TH', [np.int64(0)]), ('EO', [np.int64(0)]), ('NG', [np.int64(0), np.int64(1), np.int64(2)]), ('OE', [np.int64(0)]), ('AE', [np.int64(0), np.int64(1), np.int64(2)]), ('IA', [np.int64(0), np.int64(1), np.int64(2)]), ('EA', [np.int64(0)])]
+global also 421 equality survivors 9 nonidentity 8 allowed per rune [('TH', [np.int64(0)]), ('EO', [np.int64(0)]), ('NG', [np.int64(0)]), ('OE', [np.int64(0)]), ('AE', [np.int64(0), np.int64(1), np.int64(2)]), ('IA', [np.int64(0), np.int64(1), np.int64(2)]), ('EA', [np.int64(0)])]
+global all six column sums exact survivors 3 nonidentity 2 allowed per rune [('TH', [np.int64(0)]), ('EO', [np.int64(0)]), ('NG', [np.int64(0)]), ('OE', [np.int64(0)]), ('AE', [np.int64(0), np.int64(1), np.int64(2)]), ('IA', [np.int64(0)]), ('EA', [np.int64(0)])]
+global all eleven sums exact survivors 1 nonidentity 0 allowed per rune [('TH', [np.int64(0)]), ('EO', [np.int64(0)]), ('NG', [np.int64(0)]), ('OE', [np.int64(0)]), ('AE', [np.int64(0)]), ('IA', [np.int64(0)]), ('EA', [np.int64(0)])]
+parable 1 length 7 sum 449 digraph count 0 exact choices 1 total 1
+parable 2 length 30 sum 1259 digraph count 3 exact choices 1 total 27
+parable 3 length 30 sum 1031 digraph count 0 exact choices 1 total 1
+parable 4 length 28 sum 1229 digraph count 2 exact choices 1 total 9
+ordered TH 16 8 base29 472 diff 8 prime diff 7
+ordered EO 18 3 base29 525 diff 15 prime diff 2
+ordered NG 9 6 base29 267 diff 3 prime diff 12
+ordered OE 3 18 base29 105 diff 14 prime diff 27
+ordered AE 24 18 base29 714 diff 6 prime diff 1
+ordered IA 10 24 base29 314 diff 15 prime diff 21
+ordered EA 18 24 base29 546 diff 23 prime diff 28

@@ -1,0 +1,100 @@
+ACTUAL fragments A B C R H Y [(21, 1033, 278), (7, 279, 80), (23, 1229, 332), (44, 2262, 610), (44, 2262, 622), (51, 2262, 634)]
+Hollow rows [2405 2011 2678 2262 2283 2118 2119]
+R/H histogram intersection 28
+R/H sorted frequency profiles equal? False
+R/H best fixed map & affine positions 8 3 [37 22] power-affine direct/reverse 7 0 [ 9  7 22]
+R/H null exceedance fixed, power, histogram [471 999  74] /999
+natural fragment count 1860
+TARGET 7 279 natural [('LP2 raw', 'LP2 raw 13.jpg', 39, 45, 7, 279)] windows [('LP1 raw', 11), ('LP1 solved', 13), ('LP2 raw', 59), ('LP2 solved', 1)]
+TARGET 21 1033 natural [('LP2 raw', 'LP2 raw 13.jpg', 18, 38, 21, 1033)] windows [('LP1 raw', 8), ('LP1 solved', 5), ('LP2 raw', 34), ('LP2 solved', 1)]
+TARGET 23 1229 natural [('LP2 raw', 'LP2 raw 13.jpg', 46, 68, 23, 1229)] windows [('LP1 raw', 8), ('LP1 solved', 7), ('LP2 raw', 30), ('LP2 solved', 0)]
+TARGET 44 2262 natural [] windows [('LP1 raw', 4), ('LP1 solved', 4), ('LP2 raw', 23), ('LP2 solved', 0)]
+TARGET 51 2262 natural [('LP2 raw', 'LP2 raw 53.jpg', 129, 179, 51, 2262)] windows [('LP1 raw', 3), ('LP1 solved', 4), ('LP2 raw', 5), ('LP2 solved', 0)]
+local S-n=page length ('LP2 raw', 'LP2 raw 13.jpg', 39, 45, 7, 279) page n 272
+BASE TABLE decimal, octal, hex, base29, base60, prime index (if prime)
+279 427 117 [9, 18] [4, 39] None
+308 464 134 [10, 18] [5, 8] None
+729 1331 2d9 [25, 4] [12, 9] None
+1033 2011 409 [1, 6, 18] [17, 13] 174
+1229 2315 4cd [1, 13, 11] [20, 29] 201
+1433 2631 599 [1, 20, 12] [23, 53] 227
+1729 3301 6c1 [2, 1, 18] [28, 49] None
+2029 3755 7ed [2, 11, 28] [33, 49] 308
+2262 4326 8d6 [2, 20, 0] [37, 42] None
+2541 4755 9ed [3, 0, 18] [42, 21] None
+3301 6345 ce5 [3, 26, 24] [55, 1] 464
+15876 37004 3e04 [18, 25, 13] [4, 24, 36] None
+74431 221277 122bf [3, 1, 14, 17] [20, 40, 31] None
+base conversions decimal<->octal hitting landmarks:
+section 9 N 1729 8->10 3301
+page 11 N 273 8->10 421
+page 17 N 273 8->10 421
+page 21 N 273 8->10 421
+page 25 N 273 8->10 421
+page 26 N 265 16->10 109
+page 32 N 121 16->10 79
+page 41 N 273 8->10 421
+page 44 N 273 8->10 421
+section count base-switch inter-section matches (8,10,16,29,60)
+fixed target base switches at natural boundaries:
+LP2 natural collision groups different pages 63
+LP2 natural collision groups >=21 runes:
+(21, 983) [('LP2 raw 16.jpg', 113, 133), ('LP2 raw 38.jpg', 24, 44)]
+(21, 986) [('LP2 raw 11.jpg', 117, 137), ('LP2 raw 46.jpg', 112, 132)]
+(21, 1015) [('LP2 raw 28.jpg', 209, 229), ('LP2 raw 46.jpg', 133, 153)]
+(21, 1119) [('LP2 raw 32.jpg', 72, 92), ('LP2 raw 40.jpg', 79, 99)]
+(21, 1128) [('LP2 raw 5.jpg', 24, 44), ('LP2 raw 34.jpg', 201, 221)]
+(21, 1147) [('LP2 raw 41.jpg', 206, 226), ('LP2 raw 47.jpg', 120, 140)]
+(21, 1199) [('LP2 raw 8.jpg', 118, 138), ('LP2 raw 27.jpg', 146, 166)]
+(21, 1219) [('LP2 raw 5.jpg', 90, 110), ('LP2 raw 49.jpg', 46, 66)]
+(21, 1249) [('LP2 raw 10.jpg', 175, 195), ('LP2 raw 41.jpg', 95, 115)]
+(21, 1253) [('LP2 raw 9.jpg', 1, 21), ('LP2 raw 12.jpg', 195, 215)]
+(22, 959) [('LP2 raw 33.jpg', 147, 168), ('LP2 raw 41.jpg', 160, 181)]
+(22, 1004) [('LP2 raw 17.jpg', 115, 136), ('LP2 raw 27.jpg', 56, 77)]
+(22, 1047) [('LP2 raw 20.jpg', 23, 44), ('LP2 raw 56.jpg', 46, 67)]
+(22, 1076) [('LP2 raw 26.jpg', 66, 87), ('LP2 raw 34.jpg', 1, 22)]
+(22, 1084) [('LP2 raw 5.jpg', 222, 243), ('LP2 raw 32.jpg', 93, 114)]
+(22, 1091) [('LP2 raw 0.jpg', 63, 84), ('LP2 raw 11.jpg', 207, 228)]
+(22, 1103) [('LP2 raw 9.jpg', 176, 197), ('LP2 raw 11.jpg', 48, 69)]
+(22, 1132) [('LP2 raw 29.jpg', 49, 70), ('LP2 raw 37.jpg', 92, 113)]
+(22, 1155) [('LP2 raw 1.jpg', 14, 35), ('LP2 raw 21.jpg', 205, 226)]
+(22, 1228) [('LP2 raw 20.jpg', 228, 249), ('LP2 raw 53.jpg', 1, 22)]
+(22, 1252) [('LP2 raw 29.jpg', 1, 22), ('LP2 raw 46.jpg', 44, 65)]
+(22, 1261) [('LP2 raw 44.jpg', 186, 207), ('LP2 raw 49.jpg', 24, 45)]
+(22, 1263) [('LP2 raw 15.jpg', 138, 159), ('LP2 raw 52.jpg', 24, 45)]
+(22, 1282) [('LP2 raw 27.jpg', 145, 166), ('LP2 raw 45.jpg', 159, 180)]
+(22, 1351) [('LP2 raw 12.jpg', 106, 127), ('LP2 raw 19.jpg', 161, 182)]
+(22, 1378) [('LP2 raw 3.jpg', 62, 83), ('LP2 raw 23.jpg', 146, 167)]
+(22, 1391) [('LP2 raw 39.jpg', 24, 45), ('LP2 raw 45.jpg', 23, 44)]
+(23, 919) [('LP2 raw 2.jpg', 93, 115), ('LP2 raw 20.jpg', 157, 179)]
+(23, 997) [('LP2 raw 12.jpg', 150, 172), ('LP2 raw 24.jpg', 92, 114)]
+(23, 1069) [('LP2 raw 10.jpg', 196, 218), ('LP2 raw 21.jpg', 227, 249)]
+(23, 1071) [('LP2 raw 25.jpg', 69, 91), ('LP2 raw 29.jpg', 94, 116)]
+(23, 1111) [('LP2 raw 0.jpg', 217, 239), ('LP2 raw 4.jpg', 216, 238)]
+(23, 1127) [('LP2 raw 33.jpg', 53, 75), ('LP2 raw 35.jpg', 1, 23)]
+(23, 1133) [('LP2 raw 8.jpg', 139, 161), ('LP2 raw 37.jpg', 21, 43)]
+(23, 1142) [('LP2 raw 13.jpg', 69, 91), ('LP2 raw 28.jpg', 72, 94)]
+(23, 1143) [('LP2 raw 4.jpg', 149, 171), ('LP2 raw 26.jpg', 112, 134)]
+(23, 1144) [('LP2 raw 42.jpg', 183, 205), ('LP2 raw 48.jpg', 225, 247)]
+(23, 1173) [('LP2 raw 5.jpg', 221, 243), ('LP2 raw 23.jpg', 55, 77)]
+(23, 1187) [('LP2 raw 23.jpg', 78, 100), ('LP2 raw 40.jpg', 123, 145)]
+(23, 1199) [('LP2 raw 0.jpg', 240, 262), ('LP2 raw 11.jpg', 138, 160), ('LP2 raw 35.jpg', 203, 225)]
+(23, 1212) [('LP2 raw 13.jpg', 114, 136), ('LP2 raw 35.jpg', 156, 178)]
+(23, 1343) [('LP2 raw 17.jpg', 1, 23), ('LP2 raw 38.jpg', 79, 101)]
+(23, 1380) [('LP2 raw 17.jpg', 181, 203), ('LP2 raw 28.jpg', 95, 117)]
+(24, 1035) [('LP2 raw 11.jpg', 70, 93), ('LP2 raw 30.jpg', 240, 263)]
+(24, 1179) [('LP2 raw 8.jpg', 184, 207), ('LP2 raw 10.jpg', 128, 151), ('LP2 raw 51.jpg', 1, 24)]
+(24, 1196) [('LP2 raw 29.jpg', 232, 255), ('LP2 raw 35.jpg', 179, 202)]
+(24, 1240) [('LP2 raw 21.jpg', 250, 273), ('LP2 raw 42.jpg', 25, 48)]
+(24, 1243) [('LP2 raw 27.jpg', 121, 144), ('LP2 raw 31.jpg', 70, 93)]
+(24, 1244) [('LP2 raw 37.jpg', 44, 67), ('LP2 raw 48.jpg', 248, 271)]
+(24, 1269) [('LP2 raw 5.jpg', 66, 89), ('LP2 raw 21.jpg', 70, 93)]
+(24, 1301) [('LP2 raw 19.jpg', 113, 136), ('LP2 raw 48.jpg', 180, 203)]
+(24, 1303) [('LP2 raw 46.jpg', 154, 177), ('LP2 raw 51.jpg', 69, 92)]
+(25, 1179) [('LP2 raw 11.jpg', 182, 206), ('LP2 raw 23.jpg', 168, 192)]
+GRID TARGETS of length 44:
+15 rows 7 [2405, 2011, 2678, 2262, 2283, 2118, 2119] matches [4]
+15 columns 7 [2311, 2668, 2140, 2434, 2348, 2135, 1840] matches []
+book-wide F-fixed local S-n=page count null 1559 10000 mean matches 0.1707 three exact pairs on any page 0 10000
+page 13 all seven-window sum279 [(39, [11, 7, 47, 7, 79, 61, 67])]
+page 35 all seven-window sum279 [(30, [37, 7, 97, 89, 31, 7, 11]), (72, [13, 53, 97, 7, 17, 19, 73])]

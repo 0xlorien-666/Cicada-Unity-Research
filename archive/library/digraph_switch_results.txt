@@ -1,0 +1,13 @@
+7 raw -3.85899 best -3.76642 ('digraph toggles', 17, 41, 0, 0, -1) controls 114 / 199
+8 raw -3.83568 best -3.77511 ('digraph toggles', 17, 41, 0, 1, 1) controls 90 / 199
+9 raw -3.86496 best -3.7722 ('digraph selects', 17, 41, 1, 1, -1) controls 14 / 199
+10 raw -3.84613 best -3.78059 ('digraph toggles', 17, 41, 0, 0, 1) controls 28 / 199
+11 raw -3.79549 best -3.77514 ('digraph toggles', 17, 41, 1, 0, -1) controls 91 / 199
+12 raw -3.80337 best -3.79399 ('digraph selects', 17, 41, 0, 1, -1) controls 168 / 199
+13 raw -3.82937 best -3.77634 ('digraph selects', 13, 17, 0, 0, -1) controls 23 / 199
+14 raw -3.83342 best -3.8118 ('digraph selects', 1, 13, 0, 1, 1) controls 198 / 199
+15 raw -3.77532 best -3.7198 ('digraph toggles', 17, 41, 1, 0, 1) controls 66 / 199
+positive control 1 correct -2.54215 best switch -3.78142 exact False
+positive control 3 correct -2.41121 best switch -3.7827 exact False
+positive control 5 correct -2.476 best switch -3.72528 exact False
+positive control 16 correct -2.57903 best switch -3.27243 exact False

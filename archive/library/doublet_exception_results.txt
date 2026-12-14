@@ -1,0 +1,36 @@
+within-page 12901 86
+F within 1-3 (not F pair) eligible 1981 obs 15 exp 13.735 p+ 0.39793 p- 0.70966
+F within 4-8 eligible 3079 obs 18 exp 21.564 p+ 0.84406 p- 0.22469
+last 11 runes eligible 605 obs 6 exp 4.009 p+ 0.21274 p- 0.89506
+first 11 runes eligible 550 obs 1 exp 3.644 p+ 0.97445 p- 0.11259
+Möbius target register eligible 641 obs 5 exp 3.724 p+ 0.29599 p- 0.87606
+Möbius source register eligible 645 obs 2 exp 3.418 p+ 0.9073 p- 0.27594
+Hollow near mirror centre ±2 eligible 30 obs 0 exp 0.285 p+ 1.0 p- 0.74131
+Cuneiform U33B mirror target eligible 528 obs 7 exp 3.848 p+ 0.0537 p- 0.9844
+feature family max p 0.30173491325433727
+phase 4 stat 2.001 p 0.56812
+phase 7 stat 6.564 p 0.35838
+phase 8 stat 2.199 p 0.94975
+phase 11 stat 6.886 p 0.72776
+phase 13 stat 15.478 p 0.20919
+phase 28 stat 25.383 p 0.53967
+phase 29 stat 25.57 p 0.58517
+phase 50 stat 48.679 p 0.46633
+phase 80 stat 66.717 p 0.83411
+phase 104 stat 95.082 p 0.67892
+phase family max p 0.8591570421478926
+gaps <= 4 obs 0 exp 2.3793 p+ 1.0
+gaps <= 11 obs 6 exp 6.32715 p+ 0.6304184790760462
+gaps <= 28 obs 12 exp 15.0521 p+ 0.895755212239388
+last 11 positive control 5x odds, threshold > 7 power 0.994
+base conversion 28 runes -> 29 nonzero moves
+base conversion 29 runes -> 30 nonzero moves
+base conversion 50 runes -> 51 nonzero moves
+base conversion 80 runes -> 81 nonzero moves
+base conversion 95 runes -> 97 nonzero moves
+base conversion 104 runes -> 106 nonzero moves
+base conversion 299 runes -> 303 nonzero moves
+base conversion 308 runes -> 312 nonzero moves
+reversible nonrepeat positive control 1000/1000
+lag11 equal obs 4 exp 2.34695 p+ 0.20903954802259886
+odd page lag11 +15 obs 2 exp 2.064 p+ 0.6186690665466726

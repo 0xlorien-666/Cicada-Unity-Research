@@ -1,0 +1,51 @@
+length multiplicities [(273, 6), (263, 4), (261, 3), (271, 3), (269, 3), (270, 3), (272, 2), (228, 2), (274, 2), (262, 1)]
+pages [11, 17, 21, 25, 41, 44] sum page numbers 159
+sums [13031 13571 14005 13572 14142 15103] sum total 83424 factors {2: 5, 3: 1, 11: 1, 79: 1}
+totient sums [12758 13298 13732 13299 13869 14830]
+octal 0o421 421 index 82 field True 2
+pair direct reverse max circular and shift
+11 17 7 6 20 (np.int64(0), np.int64(144))
+11 21 10 8 22 (np.int64(0), np.int64(125))
+11 25 12 7 21 (np.int64(1), np.int64(52))
+11 41 9 15 21 (np.int64(1), np.int64(151))
+11 44 10 11 20 (np.int64(1), np.int64(142))
+17 21 11 8 19 (np.int64(0), np.int64(194))
+17 25 10 9 20 (np.int64(1), np.int64(147))
+17 41 18 9 20 (np.int64(0), np.int64(204))
+17 44 6 11 20 (np.int64(0), np.int64(91))
+21 25 11 7 22 (np.int64(0), np.int64(94))
+21 41 9 7 23 (np.int64(0), np.int64(266))
+21 44 7 4 20 (np.int64(1), np.int64(130))
+25 41 11 16 21 (np.int64(1), np.int64(216))
+25 44 6 8 19 (np.int64(0), np.int64(15))
+41 44 13 11 20 (np.int64(1), np.int64(208))
+OBS direct/rev max, all shifts max, >=3 same, >=4 same, prime column sum divisible29, prime column sum, index column zero [18 23  5  0  8 27 14]
+grid collision counts (row,col) [[454, 451], [76, 80], [18, 13], [5, 2], [1, 0], [0, 0]]
+GRID TARGET 7 row 11 26 421
+GRID TARGET 7 row 44 29 421
+GRID TARGET 7 col 17 6 279
+GRID TARGET 7 col 25 22 279
+GRID TARGET 7 col 41 10 279
+GRID TARGET 7 col 11 35 421
+GRID TARGET 7 col 25 20 421
+GRID TARGET 7 col 11 15 308
+GRID TARGET 21 col 25 4 1033
+NTT root 4 order 273
+index zero bins [(11, [(150, 91)]), (17, []), (21, [(16, 273)]), (25, [(108, 91)]), (41, []), (44, [])]
+index shared zeros []
+prime zero bins [(11, []), (17, [(86, 273), (245, 39)]), (21, []), (25, [(135, 91)]), (41, [(123, 91)]), (44, [])]
+prime shared zeros []
+STATS means [15.75150301 22.87374749  5.749499    0.17635271  9.19438878 21.18837675
+  9.46492986] exceed [ 68 280 327 499 355  35  47] / 499
+GRIDS means [[4.38807615e+02 4.41010020e+02]
+ [7.44488978e+01 7.33827655e+01]
+ [1.56432866e+01 1.52344689e+01]
+ [4.44088176e+00 4.39679359e+00]
+ [9.25851703e-01 8.97795591e-01]
+ [9.41883768e-02 9.81963928e-02]] exceed [[108 157]
+ [213 109]
+ [147 365]
+ [213 470]
+ [296 499]
+ [499 499]] / 499
+NTT observed [3 4] mean [2.95390782 3.        ] exceed [274 175] / 499
