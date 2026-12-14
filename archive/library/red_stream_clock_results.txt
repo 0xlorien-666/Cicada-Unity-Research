@@ -1,0 +1,36 @@
+red 0 offset 0 n 13 GP 662 F 1 sum index 181 global 0 mod29 0
+red 3 offset 0 n 16 GP 742 F 0 sum index 208 global 729 mod29 4
+red 3 offset 119 n 3 GP 137 F 0 sum index 38 global 848 mod29 7
+red 6 offset 71 n 11 GP 661 F 0 sum index 181 global 1541 mod29 4
+red 7 offset 194 n 14 GP 766 F 0 sum index 209 global 1860 mod29 4
+red 8 offset 0 n 12 GP 446 F 0 sum index 131 global 1874 mod29 18
+red 15 offset 0 n 9 GP 638 F 1 sum index 164 global 3603 mod29 7
+red 15 offset 9 n 11 GP 430 F 1 sum index 120 global 3612 mod29 16
+red 23 offset 0 n 16 GP 786 F 0 sum index 220 global 5506 mod29 25
+red 27 offset 0 n 19 GP 1109 F 0 sum index 305 global 6527 mod29 2
+red 33 offset 0 n 10 GP 379 F 1 sum index 109 global 7960 mod29 14
+red 33 offset 91 n 8 GP 295 F 1 sum index 84 global 8051 mod29 18
+red 39 offset 119 n 3 GP 173 F 0 sum index 47 global 9519 mod29 7
+red 40 offset 0 n 8 GP 435 F 1 sum index 116 global 9640 mod29 12
+red 53 offset 128 n 51 GP 2262 F 1 sum index 634 global 12597 mod29 11
+red 54 offset 0 n 9 GP 597 F 0 sum index 159 global 12648 mod29 4
+red 56 offset 0 n 5 GP 285 F 0 sum index 77 global 12956 mod29 22
+red 57 offset 0 n 7 GP 449 F 0 sum index 120 global 13041 mod29 20
+red total 213 GP 10518 index 2906 F 7 unique 29
+all red blocks lengths [13, 16, 3, 11, 14, 12, 9, 11, 16, 19, 10, 8, 3, 8, 51, 9]
+red starts clock residues [(8, [0, 1, 0, 5, 4, 2, 3, 4, 2, 7, 0, 3, 7, 0, 5, 0]), (13, [0, 1, 3, 7, 1, 2, 2, 11, 7, 1, 4, 4, 3, 7, 0, 12]), (29, [0, 4, 7, 4, 4, 18, 7, 16, 25, 2, 14, 18, 7, 12, 11, 4]), (50, [0, 29, 48, 41, 10, 24, 3, 12, 6, 27, 10, 1, 19, 40, 47, 48]), (80, [0, 9, 48, 21, 20, 34, 3, 12, 66, 47, 40, 51, 79, 40, 37, 8])]
+red distribution chi-like 27.367410319110256 null mean 23.478276111208704 p 0.2504874756262187
+red F 7 null F 7.0889
+within-block doublets 1 null 1.1823
+51 red cross best ('identity', 1, 0, 1, -1, 0, 1) 7 nmodels 1248
+red-cross family p 0.8751062446877657 null max mean 7.30015
+heldout ('identity', 0, 1, -1, 1, 0, 1) 4 2 of 26
+heldout p 0.22578871056447178 expected 0.89115
+hollow sums [2405, 2011, 2678, 2262, 2283, 2118, 2119] red GP 2262 p53 windows exact any row [41, 128] nwindows 129
+red excluding Hollow heading 204 Parable 95 Hollow body 299
+red plus Parable length 308
+remaining span rows 204
+red+parable vs Hollow body models 32 best (0, 0, 0, 'GP') 16
+red+parable family p 0.9888011198880112 null max mean 20.6608
+fixed forward red then Parable 14
+fixed forward Parable then red 10
