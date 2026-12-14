@@ -8,3 +8,6 @@ Priority: establish independent artwork-derived coordinates and operator schedul
 
 ## Required continuity protocol
 Read START_HERE.md FIRST, then the existing required files. Cite stable ledger IDs in every proposal. If an observation is ESTABLISHED (especially R01 repeat suppression), do not present it as new. Before ending a work session, commit results, update ledger and START_HERE, and verify the links. Never assume uncommitted or local-only archives are present for the next model. If a chat fills, the next researcher begins from START_HERE rather than reconstructing conversation history.
+
+## Archive-first rule
+Before rerunning any historical idea, search archive/VERIFIED_INDEX.md and both archive/library and archive/2026-12-14, including the results and scripts; inspect archive/RECOVERY.md for missing dependencies. Treat the old PENDING_IMPORT list as historical, not as proof of current missing files. Recheck live paths and file hashes. Preserve original artifacts and distinguish reconstructed CSV/text from exact bytes.
