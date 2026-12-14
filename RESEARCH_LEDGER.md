@@ -38,3 +38,6 @@ Every new experiment must cite the nearest IDs and say what new evidence or meth
 - R23: [Community totient-addressing audit](research/2026-12-14-community-totient-addressing.md). Do not present reproduced fragments as decrypted plaintext.
 
 - R17/R18 bridge: [known-solution transfer](research/KNOWN_SOLUTION_TRANSFER.md). Use nine known sections as operation/clock controls. Fresh p56/p57 title checks passed, p56 inverse 85/85 (algebraic sanity), wrong clock differs in 29 positions. No predictive unsolved transfer yet. Proposed matrix words not verified.
+
+### Tensor refresh
+- [R09/R03 anchor rectangle](research/2026-12-14-tensor-anchor-rectangle.md): complement has exact 53-dimensional additive-row/column freedom. Seven anchor cells constrain rank 6 and give one rectangle check. Observed 24, frozen LP1-detail prediction 18 mod29: exact frozen detail identity incompatible, irrespective of complement. No new plaintext. Do not retune on this anchor.
