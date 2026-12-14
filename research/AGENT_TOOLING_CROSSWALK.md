@@ -1,0 +1,7 @@
+# General-purpose forks and Unity workflow
+2026-12-14. These are tooling references, not additional Cicada evidence or installed runtime tools.
+- [skills](https://github.com/0xlorien-666/skills): skill directories and spec pointer to https://agentskills.io/specification. Adopt small task-specific instructions in skills/unity-research and skills/unity-archive.
+- [claude-quickstarts](https://github.com/0xlorien-666/claude-quickstarts/tree/main/autonomous-coding): README documents initializer/continuation agent split and persistent progress files. Adopt a small status registry and checked commits; do not install or launch the autonomous demo.
+- [claude-cookbooks](https://github.com/0xlorien-666/claude-cookbooks): root includes evals/agentic_search, patterns/agents, tool_use, observability and skills. Directory-level discovery only; no claim that specific code is installed or audited.
+- [claude-code](https://github.com/0xlorien-666/claude-code), [claude-plugins-official](https://github.com/0xlorien-666/claude-plugins-official), [courses](https://github.com/0xlorien-666/courses): inspected root directories; possible workflow/evaluation references. financial-services fork is unrelated to current puzzle and not incorporated.
+Use existing connector permissions only. No fork modification, automated execution, background process or cross-model communication is configured. Agents with access to the private Unity repo can read the same procedures; automatic discovery depends on their own tools.

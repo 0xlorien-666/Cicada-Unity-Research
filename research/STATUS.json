@@ -1,0 +1,41 @@
+{
+  "checkpoint": "2026-12-14",
+  "verified_plaintext": false,
+  "priorities": [
+    {
+      "id": "ARCHIVE",
+      "status": "active",
+      "next": "Reconcile nested original bytes with Git blob IDs; recover reviewed missing artifacts; no filename-only claims."
+    },
+    {
+      "id": "R17",
+      "status": "open",
+      "next": "Verify physical artwork and numeral coordinates with source edition."
+    },
+    {
+      "id": "R03",
+      "status": "blocked",
+      "next": "Locate original ordered seven-rune constraint ledger."
+    },
+    {
+      "id": "R09",
+      "status": "exploratory",
+      "next": "Require independent detail prediction; frozen exact rectangle identity failed."
+    },
+    {
+      "id": "R24",
+      "status": "exploratory",
+      "next": "Validate side-constraint recovery against known pairs with parity-aware controls."
+    },
+    {
+      "id": "R22",
+      "status": "open",
+      "next": "Recover exact audio dependencies; preserve codec and phase controls."
+    },
+    {
+      "id": "HIST",
+      "status": "open",
+      "next": "Direct original Steganographia III table and Polygraphia source comparison; verify reported counts."
+    }
+  ]
+}
