@@ -1,0 +1,31 @@
+six roots count 216 three 27 two 8 orders Counter({6: 182, 3: 26, 2: 7, 1: 1})
+binary multipliers [1, 246, 664, 818, 911, 1065, 1483, 1728] 809 times binary [(1, 809), (246, 179), (664, 1186), (818, 1284), (911, 445), (1065, 543), (1483, 1550), (1728, 920)]
+modular coordinates [(7, [1, 2, 3, 4, 5, 6]), (13, [1, 3, 4, 9, 10, 12]), (19, [1, 7, 8, 11, 12, 18])]
+orbit distribution [(1, 1), (6, 6), (36, 11), (216, 6)] orbits 24 total 1729
+independent inverse classes 111
+809 mixed family [(1, 121), (1, 179), (1, 373), (1, 425), (1, 809), (1, 810), (1, 1186), (1, 1284)]
+top (1, 809) order 3 observed 89 mean 57.23 z 4.262 fixed tail 0
+top (0, 771) order 6 observed 74 mean 56.98 z 2.289 fixed tail 28
+top (0, 311) order 6 observed 72 mean 57.21 z 2.026 fixed tail 59
+top (0, 597) order 6 observed 72 mean 57.16 z 1.99 fixed tail 64
+top (0, 1303) order 3 observed 70 mean 56.78 z 1.843 fixed tail 85
+top (1, 562) order 3 observed 70 mean 56.97 z 1.826 fixed tail 93
+top (1, 961) order 6 observed 70 mean 56.8 z 1.797 fixed tail 121
+top (1, 334) order 6 observed 71 mean 57.44 z 1.787 fixed tail 73
+top (0, 862) order 6 observed 69 mean 57.02 z 1.649 fixed tail 123
+top (0, 1052) order 6 observed 69 mean 57.06 z 1.623 fixed tail 127
+overall max tail 18 2000
+order family 2 best (0, 1728) 68 1.028 max tail 1753 2000
+order family 3 best (1, 809) 89 4.262 max tail 1 2000
+order family 6 best (0, 771) 74 2.289 max tail 1814 2000
+809 mix (1, 121) 6 54 57.34 -0.451
+809 mix (1, 179) 6 55 57.14 -0.288
+809 mix (1, 373) 6 51 56.64 -0.742
+809 mix (1, 425) 6 54 57.6 -0.484
+809 mix (1, 809) 3 89 57.23 4.262
+809 mix (1, 810) 6 59 57.15 0.251
+809 mix (1, 1186) 6 50 57.21 -0.958
+809 mix (1, 1284) 6 57 57.02 -0.002
+pooled all order6 origin1 5068 5162.41 high tail 1612 of 2000
+pooled 809 family excluding 809 380 398.71 high tail 1625 of 2000
+pooled binary at origin1 330 382.05 high tail 1920 of 2000
