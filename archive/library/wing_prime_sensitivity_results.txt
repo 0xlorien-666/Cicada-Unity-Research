@@ -1,0 +1,9 @@
+include heading True n 23 obs 7 odd 9
+page tail 1069 mean 2.9664 p 0.02139957200855983
+page_fixed_F tail 106 mean 2.4421 p 0.002139957200855983
+page_fixed_F_local_29 tail 108 mean 2.44536 p 0.0021799564008719826
+include heading False n 22 obs 6 odd 8
+page tail 2502 mean 2.802 p 0.0500589988200236
+page_fixed_F tail 325 mean 2.15594 p 0.006519869602607948
+page_fixed_F_local_29 tail 315 mean 2.15864 p 0.0063198736025279496
+1433 prime? True index 227 391 {17: 1, 23: 1} prime checksum index sum 2832

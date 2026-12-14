@@ -1,0 +1,16 @@
+ROOTS body clauses 27 length 1717 heading length 12
+clause lengths [28, 94, 86, 54, 178, 111, 66, 68, 7, 88, 24, 103, 31, 9, 77, 35, 58, 14, 21, 106, 43, 24, 21, 255, 7, 64, 45]
+clause GP sums [1465, 5080, 3966, 2989, 9488, 5786, 3256, 3346, 437, 4659, 938, 4886, 1595, 340, 3933, 1359, 2785, 701, 1327, 5309, 2108, 1039, 1033, 13569, 389, 3562, 2520]
+clause index sums [403, 1383, 1100, 818, 2589, 1579, 901, 916, 117, 1280, 266, 1342, 434, 93, 1070, 386, 770, 192, 351, 1461, 582, 296, 278, 3682, 107, 973, 682]
+reference fitted scores [np.float64(-2.6272), np.float64(-2.5422), np.float64(-2.7172), np.float64(-2.4112), np.float64(-2.5487), np.float64(-2.476), np.float64(-2.4852), np.float64(-2.579), np.float64(-2.5378)]
+roots raw -3.8649579632703506
+raw mode sentences forward -3.8618832934793805
+raw mode sentences backward -3.8618832934793805
+raw mode 64-block first removed -3.866552579185978
+raw mode 64-block last removed -3.865254307519561
+raw mode 64-block middle removed -3.8661052589230804
+best blocks by mode [('sentences forward', 'index -1', 35, -3.772471369181553), ('sentences backward', 'index -1', 36, -3.7724713691815532), ('64-block first removed', 'index -1', 22, -3.7707720863151315), ('64-block last removed', 'index -1', 22, -3.7666089160332605), ('64-block middle removed', 'cycle +1', 2, -3.768617423520527)]
+block null tails [7523, 7523, 7516, 5299, 6860, 8022] 10000
+sentence correspondence max length, length mod29, GP mod29,index mod29 [1, 3, 2, 3] null [9511, 8867, 9928, 4719] 10000
+prime-restart best [('sentences forward', ('index', False, 1), 20, -3.774341254651657), ('sentences backward', ('index', False, 1), 19, -3.774341254651657), ('64-block first removed', ('GP', False, 1), 42, -3.767370303599009), ('64-block last removed', ('cycle', False, -1), 5, -3.775735628673064), ('64-block middle removed', ('index', False, 1), 35, -3.7879342541278858)]
+prime-restart null tails [3851, 3851, 1168, 3017, 9525, 3459] 10000

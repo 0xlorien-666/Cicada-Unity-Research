@@ -1,0 +1,27 @@
+CHECK LP1 raw line_or_period total 214 len23 10 23/1229 0 all target hits [(3, 'a_koan_2.jpg', 8, 5, 421)]
+CHECK LP1 raw line total 147 len23 20 23/1229 0 all target hits [(1, 'welcome_2.jpg', 10, 18, 809)]
+CHECK LP1 raw period total 104 len23 3 23/1229 0 all target hits []
+CHECK LP1 raw window23 total 2467 len23 2467 23/1229 8 all target hits []
+CHECK LP1 solved line_or_period total 214 len23 10 23/1229 0 all target hits []
+CHECK LP1 solved line total 147 len23 20 23/1229 0 all target hits [(1, 'welcome_2.jpg', 5, 23, 1033)]
+CHECK LP1 solved period total 104 len23 3 23/1229 0 all target hits [(1, 'welcome_1.jpg', 2, 48, 2113), (3, 'a_koan_4.jpg', 4, 26, 1229)]
+CHECK LP1 solved window23 total 2467 len23 2467 23/1229 7 all target hits []
+CHECK LP2 unsolved line_or_period total 731 len23 114 23/1229 1 all target hits [(9, '13.jpg', 5, 23, 1229)]
+CHECK LP2 unsolved line total 594 len23 145 23/1229 1 all target hits [(9, '13.jpg', 3, 23, 1229)]
+CHECK LP2 unsolved period total 219 len23 3 23/1229 0 all target hits [(9, '13.jpg', 2, 21, 1033)]
+CHECK LP2 unsolved window23 total 11746 len23 11746 23/1229 30 all target hits []
+CHECK LP2 solved line_or_period total 14 len23 1 23/1229 0 all target hits []
+CHECK LP2 solved line total 10 len23 1 23/1229 0 all target hits []
+CHECK LP2 solved period total 8 len23 0 23/1229 0 all target hits [(17, '57.jpg', 2, 30, 1259), (17, '57.jpg', 3, 30, 1031), (17, '57.jpg', 4, 28, 1229)]
+CHECK LP2 solved window23 total 136 len23 136 23/1229 0 all target hits []
+NULL LP2 23/1229 50 114 mean 0.324 at_least_one 0.2784 counts Counter({np.int64(0): 3608, np.int64(1): 1182, np.int64(2): 192, np.int64(3): 18})
+FOCUS start-end 46 68 F local [6, 16] word lengths [3, 4, 6, 2, 5, 3] indexsum 332 sum 1229 distinct 15
+GEOM 0 n 184 models 134 raw -3.7722 correct -2.7674 best -3.7194 controls 185 /199 exact False
+GEOM 1 n 515 models 94 raw -3.8359 correct -2.7049 best -3.7121 controls 97 /199 exact False
+GEOM 2 n 157 models 174 raw -2.9006 correct -2.9006 best -3.7242 controls 195 /199 exact False
+GEOM 3 n 778 models 94 raw -3.7992 correct -2.6378 best -3.6937 controls 126 /199 exact False
+GEOM 4 n 755 models 134 raw -2.7735 correct -2.7735 best -3.7144 controls 155 /199 exact False
+GEOM 5 n 319 models 134 raw -3.9012 correct -2.658 best -3.7056 controls 131 /199 exact False
+GEOM 6 n 89 models 94 raw -2.6169 correct -2.6169 best -3.7475 controls 199 /199 exact False
+GEOM 16 n 85 models 94 raw -4.014 correct -2.6957 best -3.5599 controls 24 /199 exact False
+GEOM 17 n 95 models 94 raw -2.632 correct -2.632 best -3.6179 controls 73 /199 exact False

@@ -1,0 +1,69 @@
+axis 14: pairs, lengths, sums, difference
+0 28 262 269 13356 14161 805
+1 27 266 234 13539 12093 -1446
+2 26 201 265 9886 13890 4004
+3 25 217 273 11462 13572 2110
+4 24 261 270 12998 13678 680
+5 23 263 213 14383 10884 -3499
+6 22 196 131 10581 6051 -4530
+7 21 208 273 11251 14005 2754
+8 20 255 269 12771 14194 1423
+9 19 268 271 14331 13915 -416
+10 18 263 260 13496 13878 382
+11 17 273 273 13031 13571 540
+12 16 261 267 12947 14085 1138
+13 15 272 159 14232 7908 -6324
+axis14 two-page blocks: start, reflected start, length, reflected length, sum, reflected sum
+0 27 528 503 26895 26254
+1 26 467 499 23425 25983
+2 25 418 538 21348 27462
+3 24 478 543 24460 27250
+4 23 524 483 27381 24562
+5 22 459 344 24964 16935
+6 21 404 404 21832 20056
+7 20 463 542 24022 28199
+8 19 523 540 27102 28109
+9 18 531 531 27827 27793
+10 17 536 533 26527 27449
+11 16 534 540 25978 27656
+12 15 533 426 27179 21993
+same-art-internal equal pairs [(np.int64(6), np.int64(21), np.int64(404), np.float64(14.0)), (np.int64(9), np.int64(18), np.int64(531), np.float64(14.0)), (np.int64(12), np.int64(17), np.int64(533), np.float64(15.0)), (np.int64(16), np.int64(19), np.int64(540), np.float64(18.0)), (np.int64(16), np.int64(29), np.int64(540), np.float64(23.0)), (np.int64(16), np.int64(45), np.int64(540), np.float64(31.0)), (np.int64(19), np.int64(29), np.int64(540), np.float64(24.5)), (np.int64(19), np.int64(45), np.int64(540), np.float64(32.5)), (np.int64(24), np.int64(44), np.int64(543), np.float64(34.5)), (np.int64(28), np.int64(42), np.int64(546), np.float64(35.5)), (np.int64(29), np.int64(45), np.int64(540), np.float64(37.5)), (np.int64(30), np.int64(34), np.int64(532), np.float64(32.5)), (np.int64(41), np.int64(47), np.int64(545), np.float64(44.5))]
+axis14 count 2
+all axis counts Counter({np.float64(14.0): 2, np.float64(32.5): 2, np.float64(15.0): 1, np.float64(18.0): 1, np.float64(23.0): 1, np.float64(31.0): 1, np.float64(24.5): 1, np.float64(34.5): 1, np.float64(35.5): 1, np.float64(37.5): 1, np.float64(44.5): 1})
+controls within art 19999 axis14>=2 154 any axis>=2 4251 axis14 equal404 131 fixed 6/21 equal 131 fixed 6/21 both404 131
+pair 6 21 length 404 direct reversed match 14 sum delta 1776
+prefix 14 862 571 delta 291 phi 430 570
+prefix 71 4070 3650 delta 420 phi 1440 1440
+prefix 85 4886 4376 delta 510 phi 2088 2184
+prefix 91 5286 4628 delta 658 phi 1760 2112
+prefix 137 7529 6459 delta 1070 phi 7528 4304
+prefix 196 10581 9307 delta 1274 phi 7052 9040
+prefix 202 10875 9627 delta 1248 phi 5600 6416
+prefix 273 14833 13449 delta 1384 phi 11664 8964
+prefix 319 17265 15693 delta 1572 phi 9200 10460
+prefix 333 18035 16408 delta 1627 phi 14424 7008
+pair 9 18 length 531 direct reversed match 18 sum delta 34
+prefix 14 758 698 delta 60 phi 378 348
+prefix 71 3723 3890 delta -167 phi 2304 1552
+prefix 85 4585 4712 delta -127 phi 3120 2160
+prefix 91 4812 5054 delta -242 phi 1600 2052
+prefix 137 7507 7105 delta 402 phi 7506 4704
+prefix 196 10632 10403 delta 229 phi 3536 10200
+prefix 202 10934 10733 delta 201 phi 4200 10732
+prefix 273 14496 13945 delta 551 phi 4800 11152
+prefix 319 17009 16368 delta 641 phi 16704 4800
+prefix 333 17911 17434 delta 477 phi 17910 8316
+natural common 6 21 line [20]
+natural common totals [(20, 1298, 851)]
+natural common 6 21 sentence []
+natural common totals []
+natural common 9 18 line [486]
+natural common totals [(486, 25369, 25598)]
+natural common 9 18 sentence []
+natural common totals []
+all aligned equal phi prefix [(np.int64(1), 47, 47, 46), (np.int64(71), 4070, 3650, 1440)]
+null suffix phi1440 fixed71,85,both 19999 [730 450  16]
+fixed groups: both adjacent pairs, both plus 11/17, 11/17 alone 19999 [  5   0 678]
+disjoint ends left 4070 766 4836 1440
+disjoint ends right-reflected 3650 666 4316 1968
+p14 midpoint 137 7503 index of length 33

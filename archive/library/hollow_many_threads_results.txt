@@ -1,0 +1,34 @@
+controls lengths 85 95 heading ANEND decoded F 1 consumed 84 next prime 439
+par clauses GP [np.int64(1259), np.int64(1031), np.int64(1229)]
+core 128 first seven reversed [17 15  7 10 19 25 21] index sum 1867
+raw core -3.4065990980428222 raw section -3.3848668594712463 control fit -2.67120527409618 -2.671877171066954
+prefix e,g,t [ 7 13 12  9 23 16  3] [0 6 5 2 2 2 3] [3 1 0 1 3 0 3]
+remaining 121 sum 6359 1753 factor {6359: 1}
+MI mixed, CRT [0.02777946] [0.03358922]
+spatial ('8x16', 4, 0) -1 13 64 6.942 local 6.249609399412537e-05
+spatial ('linear lag', 16) +1 10 112 2.989 local 0.008186988313230423
+spatial ('8x16', 1, 0) +1 10 112 2.989 local 0.008186988313230423
+spatial ('8x16', '180') -1 6 64 2.482 local 0.02831073057933879
+spatial ('linear lag', 5) same orbit 25 123 2.117 local 0.031060558715080306
+spatial ('11x11', 0, 1) -1 7 110 1.498 local 0.11186800824948441
+spatial ('11x11', 1, 0) +1 7 110 1.474 local 0.11155552777951377
+spatial ('linear lag', 13) same CRT state 35 115 1.419 local 0.08830698081369914
+spatial ('8x16', 0, 1) -1 7 120 1.4 local 0.12680457471408038
+spatial ('linear lag', 11) +1 7 117 1.326 local 0.13830385600899944
+spatial global p 6.249609399412537e-05
+hashbits 512
+hash best ('mixed', 'g mod4', True, 'concat') 278 of512 null max 10468 20000
+control An End cipher valid 74 forward 2 inverse 0
+control An End decoded valid 82 forward 0 inverse 2
+control Parable valid 88 forward 5 inverse 7
+control Hollow core valid 127 forward 2 inverse 7
+MI low tail mixed CRT [ 60 163] 20000
+controls lengths 85 95 heading ANEND decoded F 1 consumed 84 next prime 439
+par clauses GP [np.int64(1259), np.int64(1031), np.int64(1229)]
+core 128 first seven reversed [17 15  7 10 19 25 21] index sum 1867
+raw core -3.4065990980428222 raw section -3.3848668594712463 control fit -2.67120527409618 -2.671877171066954
+11x11 center index GP 12 41
+diags 587 609
+targets [1109 9227  587 1637 2203 2029 3571]
+wing diagonal obs [1 1 1 1]
+wing diagonal null [ 386  753 8139 8139] 50000

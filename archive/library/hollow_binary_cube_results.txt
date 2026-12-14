@@ -1,0 +1,16 @@
+xor 64 1000000 -1 13 7.211 tail 0
+xor 64 1000000 either 14 4.455 tail 5
+xor 47 0101111 equal 7 3.587 tail 56
+xor 23 0010111 either 12 3.523 tail 41
+xor 63 0111111 -1 7 3.115 tail 135
+xor 86 1010110 either 11 2.998 tail 94
+xor 40 0101000 same state 26 2.954 tail 59
+xor 111 1101111 equal 6 2.792 tail 270
+xor 23 0010111 -1 6 2.549 tail 434
+xor 35 0100011 either 10 2.547 tail 258
+global 1 16000
+axes [(1, [0, 3, 3, 5, 14, 0]), (2, [2, 0, 2, 8, 9, 0]), (4, [2, 2, 4, 9, 15, 3]), (8, [3, 6, 9, 8, 11, 2]), (16, [5, 3, 8, 8, 18, 1]), (32, [1, 2, 3, 6, 14, 2]), (64, [1, 13, 14, 6, 13, 1])]
+Walsh best cycle bit 3 6 0000110 3.959307181859458 global 1060 10000 local 4
+prefix index [17 15  7 10 19 25 21] rank 5 forward/inverse [[2, 3], [2, 3], [2, 2], [3, 0], [2, 3], [3, 3], [3, 3]] xor all 12
+prefix GP [ 61  53  19  31  71 101  79] rank 5 forward/inverse [[4, 2], [2, 2], [2, 3], [2, 2], [3, 1], [2, 3], [2, 1]] xor all 105
+prefix cycle [ 7 13 12  9 23 16  3] rank 5 forward/inverse [[2, 2], [1, 1], [3, 1], [4, 3], [6, 6], [5, 3], [2, 4]] xor all 11

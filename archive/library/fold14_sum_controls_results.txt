@@ -1,0 +1,20 @@
+404 factor {2: 2, 101: 1} index - hex 0x194 oct 0o624
+531 factor {3: 2, 59: 1} index - hex 0x213 oct 0o1023
+273 factor {3: 1, 7: 1, 13: 1} index - hex 0x111 oct 0o421
+804 factor {2: 2, 3: 1, 67: 1} index - hex 0x324 oct 0o1444
+1208 factor {2: 3, 151: 1} index - hex 0x4b8 oct 0o2270
+27827 factor {27827: 1} index 3040 hex 0x6cb3 oct 0o66263
+27793 factor {27793: 1} index 3034 hex 0x6c91 oct 0o66221
+10270 factor {2: 1, 5: 1, 13: 1, 79: 1} index - hex 0x281e oct 0o24036
+212 factor {2: 2, 53: 1} index - hex 0xd4 oct 0o324
+7030 factor {2: 1, 5: 1, 19: 1, 37: 1} index - hex 0x1b76 oct 0o15566
+39 factor {3: 1, 13: 1} index - hex 0x27 oct 0o47
+2379 factor {3: 1, 13: 1, 61: 1} index - hex 0x94b oct 0o4513
+1270 factor {2: 1, 5: 1, 127: 1} index - hex 0x4f6 oct 0o2366
+conditional matched length 6 21 404 8 delta <= observed 4 both prime 0 unique unordered 2
+conditional matched length 9 18 531 4 delta <= observed 4 both prime 4 unique unordered 1
+p11/17 prefix control 19999 [26, 4532, 26, 883]
+p11/17 prefix matches 212 line etc
+page 11 split 212 line boundaries [np.int64(24), np.int64(47), np.int64(69), np.int64(93), np.int64(116), np.int64(137), np.int64(160), np.int64(181), np.int64(206), np.int64(228), np.int64(250), np.int64(273)] word boundary False
+page 17 split 61 line boundaries [np.int64(23), np.int64(46), np.int64(69), np.int64(91), np.int64(114), np.int64(136), np.int64(159), np.int64(180), np.int64(203), np.int64(226), np.int64(249), np.int64(273)] word boundary False
+all equal pairs sorted delta [(np.int64(9), np.int64(18), 531, 34, True), (np.int64(16), np.int64(45), 540, 249, False), (np.int64(12), np.int64(17), 533, 270, True), (np.int64(30), np.int64(34), 532, 273, False), (np.int64(19), np.int64(29), 540, 343, False), (np.int64(16), np.int64(19), 540, 453, False), (np.int64(41), np.int64(47), 545, 462, False), (np.int64(28), np.int64(42), 546, 641, False), (np.int64(19), np.int64(45), 540, 702, True), (np.int64(16), np.int64(29), 540, 796, False), (np.int64(29), np.int64(45), 540, 1045, False), (np.int64(24), np.int64(44), 543, 1249, False), (np.int64(6), np.int64(21), 404, 1776, False)]

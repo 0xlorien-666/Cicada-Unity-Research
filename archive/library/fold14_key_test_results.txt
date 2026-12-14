@@ -1,0 +1,2 @@
+models 2192 selected [np.int64(846), np.int64(1855), np.int64(429)] heldout adjusted scores [-0.20662517 -0.23154208 -0.12160897] mean -0.18659207282259768 unkeyed sum/diff [(np.float64(-0.18689711367539258), np.float64(-0.15501609073365166)), (np.float64(-0.15099631231781385), np.float64(-0.2193732742611923)), (np.float64(-0.22069249178182376), np.float64(-0.24649243766276427))]
+heldout score control 63 199

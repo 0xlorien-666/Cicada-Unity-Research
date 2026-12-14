@@ -1,0 +1,12 @@
+exact balances by offset/axis [[0, 0]]
+central checksums fixed [[651, 427, 651], [621, 613, 495], [619, 533, 577]] [[171, 122, 171], [166, 164, 134], [164, 146, 154]]
+center 19 7
+plane factorizations [(651, {3: 1, 7: 1, 31: 1}), (427, {7: 1, 61: 1}), (651, {3: 1, 7: 1, 31: 1}), (621, {3: 3, 23: 1}), (613, {613: 1}), (495, {3: 2, 5: 1, 11: 1}), (619, {619: 1}), (533, {13: 1, 41: 1}), (577, {577: 1})]
+central plane [[103, 37, 29], [29, 19, 47], [67, 53, 43]]
+null fixed axis, fixed phase any axis, any phase/axis, any phase/axis specific middle sums [  45  150 2038    1] 50000
+27-ring (14, 22, 6) 1729 464
+27-ring (22, 14, 5) 1525 421
+27-ring (22, 14, 6) 1459 402
+anchors [(np.int64(109), np.int64(29), np.int64(-1)), (np.int64(1033), np.int64(174), np.int64(539)), (np.int64(2113), np.int64(319), np.int64(1099)), (np.int64(3301), np.int64(464), np.int64(1729)), (np.int64(1889), np.int64(290), np.int64(-1)), (np.int64(2029), np.int64(308), np.int64(-1))]
+dual target null fixed/all rings/anchor family [3 4 5] 100000
+roots pages [(8, 255, 12771), (9, 268, 14331), (10, 263, 13496), (11, 273, 13031), (12, 261, 12947), (13, 272, 14232), (14, 137, 7503)]

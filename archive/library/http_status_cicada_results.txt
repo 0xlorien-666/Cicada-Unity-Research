@@ -1,0 +1,88 @@
+Historical HTTP matches (number, prime count, totient, nth prime)
+100 25 40 541
+101 26 100 547
+102 26 32 557
+200 46 80 1223
+201 46 132 1229
+202 46 100 1231
+203 46 168 1237
+204 46 64 1249
+205 46 160 1259
+206 46 102 1277
+207 46 132 1279
+208 46 96 1283
+226 48 112 1429
+300 62 80 1987
+301 62 252 1993
+302 62 150 1997
+303 62 200 1999
+304 62 144 2003
+305 62 240 2011
+307 63 306 2027
+308 63 120 2029
+400 78 160 2741
+401 79 400 2749
+402 79 132 2753
+403 79 360 2767
+404 79 200 2777
+405 79 216 2789
+406 79 168 2791
+407 79 360 2797
+408 79 128 2801
+409 80 408 2803
+410 80 160 2819
+411 80 272 2833
+412 80 204 2837
+413 80 348 2843
+414 80 132 2851
+415 80 328 2857
+416 80 192 2861
+417 80 276 2879
+418 80 180 2887
+421 82 420 2909
+422 82 210 2917
+423 82 276 2927
+424 82 208 2939
+426 82 140 2957
+428 82 212 2969
+429 82 240 2971
+431 83 430 3001
+500 95 200 3571
+501 95 332 3581
+502 95 250 3583
+503 96 502 3593
+504 96 144 3607
+505 96 400 3613
+506 96 220 3617
+507 96 312 3623
+508 96 252 3631
+509 97 508 3637
+510 97 128 3643
+511 97 432 3659
+Original HTML tags and base conversion: 464 308 729 462
+tag/error arithmetic 91 pi 24 phi 72 factor {7: 1, 13: 1}
+tag/error arithmetic 217 pi 47 phi 180 factor {7: 1, 31: 1}
+tag/error arithmetic 308 pi 63 phi 120 factor {2: 2, 7: 1, 11: 1}
+tag/error arithmetic 400 pi 78 phi 160 factor {2: 4, 5: 2}
+tag/error arithmetic 404 pi 79 phi 200 factor {2: 2, 101: 1}
+tag/error arithmetic 804 pi 139 phi 264 factor {2: 2, 3: 1, 67: 1}
+tag/error arithmetic 133 pi 32 phi 108 factor {7: 1, 19: 1}
+tag/error arithmetic 331 pi 67 phi 330 factor {331: 1}
+tag/error arithmetic 464 pi 90 phi 224 factor {2: 4, 29: 1}
+tag/error arithmetic 1331 pi 217 phi 1210 factor {11: 3}
+length 400 single pages [] within-section contiguous blocks []
+length 404 single pages [] within-section contiguous blocks [(6, 7), (21, 22)]
+length 804 single pages [] within-section contiguous blocks [(9, 11), (17, 19)]
+length 91 single pages [] within-section contiguous blocks []
+length 217 single pages [3] within-section contiguous blocks [(3, 3)]
+length 308 single pages [] within-section contiguous blocks [(54, 55)]
+length 133 single pages [] within-section contiguous blocks []
+length 331 single pages [] within-section contiguous blocks []
+fold 6 7 404 F 4 nonF 400 sum 21832
+fold 21 22 404 F 14 nonF 390 sum 20056
+fold 9 11 804 F 32 nonF 772 sum 40858
+fold 17 19 804 F 34 nonF 770 sum 41364
+All individual page lengths that are standard status codes before Apr 2014 [(2, 201), (7, 208)]
+All within-art contiguous block status matches [(2, 2, 201), (6, 7, 404), (7, 7, 208), (13, 14, 409), (15, 16, 426), (21, 22, 404), (27, 28, 503), (40, 41, 504), (48, 51, 429)]
+counts 252 9 single 2 56
+null fixed 404, fixed 804, both, any 404 reflection axis14 [153, 29, 0, 218] 19999

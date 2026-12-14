@@ -1,0 +1,13 @@
+reflected endpoint 21 7 64 prefix boundary? True sums 3299 3396 phi 3298 1128 pi 463 478 index 970 1001
+reflected endpoint 18 10 21 suffix boundary? False sums 1229 1047 phi 1228 696 pi 201 175 index 353 313
+reflected endpoint 17 11 61 prefix boundary? False sums 3301 2761 phi 3300 2500 pi 464 402 index 953 829
+reflected endpoint 11 17 212 prefix boundary? False sums 10270 10270 phi 3744 3744 pi 1259 1259 index 3021 3039
+natural endpoints 6522 hits [(21, 'prefix', 64, 3299), (30, 'prefix', 19, 1259)]
+equal 6 21 forward [(np.int64(1), 47, 15)]
+equal 6 21 reverse []
+equal 9 18 forward []
+equal 9 18 reverse [(np.int64(159), 8196, 1028)]
+equal 11 17 forward [(np.int64(212), 10270, 1259)]
+equal 11 17 reverse []
+pi1259 interval 10267 10271 width 4
+natural endpoint observed 2 mean 3.447889577915583 controls >= 4311 B 4999 fixed p21 15 fixed p18 27

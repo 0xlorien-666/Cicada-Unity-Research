@@ -1,0 +1,25 @@
+mapping distinct 22 22 digraph subtract distinct 7 7
+collision groups [('A', ['A', 'IA']), ('W', ['W', 'NG']), ('F', ['F', 'TH']), ('Y', ['AE', 'Y', 'EA']), ('D', ['EO', 'OE', 'D'])]
+unused ['Q', 'K', 'Z', 'V', '&']
+collision groups [('A', ['A', 'IA']), ('W', ['W', 'NG']), ('F', ['F', 'TH']), ('S', ['S', 'AE', 'EA']), ('D', ['EO', 'OE', 'D'])]
+unused ['Q', 'K', 'Z', 'V', '&']
+encoding sum type 27
+encoding sum type_direction 29
+encoding sum type_difference 29
+encoding tritadd type 27
+encoding tritadd type_direction 29
+encoding tritadd type_difference 29
+state candidates 80 exact per [0, 1, 1] universal 0
+heldout BA [0.46753247 0.66666667 0.875     ] mean 0.6697330447330447 pooled max 0.7808441558441558
+state random alphabet heldout 119 999
+file 3368 rotations [1, 29, 420, 392, 1]
+orbits 105 first [1, 29, 420, 392, 2, 58, 419, 363, 3, 87, 418, 334]
+rotation corr [0.03051, 0.03489, 0.02174, 0.03774, 0.04959, 0.02723, 0.03735, -0.02226] maxabs 0.04959032264141159
+corr null 310 999
+key models 576 winner ((1, 1), 'orbits', -1, 'field', 'interleave', -1) train -0.11565802344597059 test -0.1919032075338278 base -0.20507648224365235
+key null 162 499
+orders 20,29,159 3 4 12
+159 cycle [1, 159, 21, 392, 20, 233, 420, 262, 400, 29, 401, 188]
+page number sum 159
+14 15 rotations 406 14
+12orbit models 192 winner ((0, 1), -1, '12orbitT', 'word', 'interleave', -1) train -0.1199872790806804 test -0.20857656238820743 baseline -0.20507648224365235 null 278 499

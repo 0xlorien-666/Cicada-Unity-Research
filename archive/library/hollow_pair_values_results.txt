@@ -1,0 +1,5 @@
+obs distinct, header union, total header hits, abs GP sum diff [13  7  8 14] sums 697 711
+uniform positions rates [0.05054  0.03191  0.294435 0.06656  0.00468 ]
+conditional exact13 weighted rates [0.07374418 0.03373228 0.24680706 0.06290257 0.00669284] accepted 13414 effective sample size 4329.800401026314
+header present in upper [(17, 1, 0), (15, 0, 1), (7, 1, 0), (10, 1, 0), (19, 1, 1), (25, 0, 1), (21, 1, 0)]
+missing input for header 15/25 [(17, 6), (15, 7), (7, 11), (10, 24), (19, 5), (25, 2), (21, 4)]

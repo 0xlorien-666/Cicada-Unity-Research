@@ -1,0 +1,62 @@
+007_sign_post_cross sentences 9 observed 0 odd sums 5 total 36781 prime total True
+  section mean 1.1405 tail 10000 p 1.0 bonferroni 1
+  page mean 1.2337 tail 10000 p 1.0 bonferroni 1
+  page_fixed_F mean 1.1891 tail 10000 p 1.0 bonferroni 1
+008_spirals sentences 18 observed 3 odd sums 5 total 60675 prime total False
+  section mean 2.512 tail 4691 p 0.46915308469153083 bonferroni 1
+  page mean 2.2584 tail 3914 p 0.39146085391460855 bonferroni 1
+  page_fixed_F mean 1.4409 tail 1487 p 0.14878512148785122 bonferroni 1
+009_branches sentences 28 observed 6 odd sums 15 total 88311 prime total False
+  section mean 3.8116 tail 1736 p 0.17368263173682633 bonferroni 1
+  page mean 3.878 tail 1812 p 0.1812818718128187 bonferroni 1
+  page_fixed_F mean 4.0374 tail 1941 p 0.19418058194180582 bonferroni 1
+010_mobius sentences 21 observed 2 odd sums 11 total 97607 prime total True
+  section mean 2.656 tail 7696 p 0.7696230376962304 bonferroni 1
+  page mean 2.6382 tail 7624 p 0.7624237576242375 bonferroni 1
+  page_fixed_F mean 2.6298 tail 7802 p 0.7802219778022198 bonferroni 1
+011_mayfly sentences 9 observed 0 odd sums 2 total 52024 prime total False
+  section mean 1.0385 tail 10000 p 1.0 bonferroni 1
+  page mean 1.0489 tail 10000 p 1.0 bonferroni 1
+  page_fixed_F mean 0.4478 tail 10000 p 1.0 bonferroni 1
+012_wing_tree sentences 23 observed 7 odd sums 9 total 74431 prime total False
+  section mean 2.9711 tail 211 p 0.0211978802119788 bonferroni 0.1907809219078092
+  page mean 2.9603 tail 218 p 0.021897810218978103 bonferroni 0.19708029197080293
+  page_fixed_F mean 2.435 tail 20 p 0.0020997900209979003 bonferroni 0.0188981101889811
+WING detail: sentence, pages, length, sum, F count, prime index, factors, sum-minus-count
+1 27 27 19 1109 0 186 {1109: 1} 1090
+2 27 27 125 6230 7 - {2: 1, 5: 1, 7: 1, 89: 1} 6105
+3 27 27 22 1282 0 - {2: 1, 641: 1} 1260
+4 27 28 181 9227 8 1144 {9227: 1} 9046
+5 28 28 116 5936 8 - {2: 4, 7: 1, 53: 1} 5820
+6 28 28 7 375 0 - {3: 1, 5: 3} 368
+7 28 29 91 5444 1 - {2: 2, 1361: 1} 5353
+8 29 29 18 874 0 - {2: 1, 19: 1, 23: 1} 856
+9 29 29 36 1513 3 - {17: 1, 89: 1} 1477
+10 29 29 11 587 0 107 {587: 1} 576
+11 29 30 294 14908 8 - {2: 2, 3727: 1} 14614
+12 30 30 37 2114 3 - {2: 1, 7: 1, 151: 1} 2077
+13 30 30 25 1637 0 259 {1637: 1} 1612
+14 30 30 14 1030 0 - {2: 1, 5: 1, 103: 1} 1016
+15 30 30 16 866 0 - {2: 1, 433: 1} 850
+16 30 31 43 2203 2 328 {2203: 1} 2160
+17 31 31 26 1190 0 - {2: 1, 5: 1, 7: 1, 17: 1} 1164
+18 31 31 83 4432 3 - {2: 4, 277: 1} 4349
+19 31 31 8 318 0 - {2: 1, 3: 1, 53: 1} 310
+20 31 31 61 2978 3 - {2: 1, 1489: 1} 2917
+21 31 31 41 2029 2 308 {2029: 1} 1988
+22 31 32 71 3571 2 500 {3571: 1} 3500
+23 32 32 88 4578 2 - {2: 1, 3: 1, 7: 1, 109: 1} 4490
+prime checksum sum 20363 factor {7: 1, 2909: 1} prime sentence lengths [19, 181, 11, 25, 43, 41, 71] combined length 391
+prime checksum index factors [(1109, 186, 7, 29), (9227, 1144, 5, 47), (587, 107, 7, 47), (1637, 259, 13, 17), (2203, 328, 28, 43), (2029, 308, 28, 49), (3571, 500, 4, 31)]
+013_cuneiform sentences 22 observed 5 odd sums 14 total 86896 prime total False
+  section mean 2.8147 tail 1411 p 0.1411858814118588 bonferroni 1
+  page mean 2.9304 tail 1486 p 0.1486851314868513 bonferroni 1
+  page_fixed_F mean 3.7512 tail 3122 p 0.31226877312268775 bonferroni 1
+014_spiral_branches sentences 43 observed 5 odd sums 23 total 155581 prime total True
+  section mean 5.3691 tail 6366 p 0.6366363363663634 bonferroni 1
+  page mean 5.3497 tail 6286 p 0.6286371362863714 bonferroni 1
+  page_fixed_F mean 5.9568 tail 7535 p 0.7535246475352465 bonferroni 1
+015_hollow sentences 2 observed 0 odd sums 2 total 15876 prime total False
+  section mean 0.4574 tail 10000 p 1.0 bonferroni 1
+  page mean 0.4852 tail 10000 p 1.0 bonferroni 1
+  page_fixed_F mean 0.5366 tail 10000 p 1.0 bonferroni 1

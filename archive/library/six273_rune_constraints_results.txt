@@ -1,0 +1,24 @@
+page counts [(11, 273, 13031), (17, 273, 13571), (21, 273, 14005), (25, 273, 13572), (41, 273, 14142), (44, 273, 15103)]
+pages equations 6 rank 6 fixed [] nullity 23
+plus six columns equations 12 rank 12 fixed [] nullity 17
+plus fixed A/B on all six equations 24 rank 24 fixed [] nullity 5
+plus 217 rows and alphabet total equations 28 rank 28 fixed [] nullity 1
+all strided 21-rune blocks equations 78 rank 29 fixed [('ᚠ', 2), ('ᚢ', 3), ('ᚦ', 5), ('ᚩ', 7), ('ᚱ', 11), ('ᚳ', 13), ('ᚷ', 17), ('ᚹ', 19), ('ᚻ', 23), ('ᚾ', 29), ('ᛁ', 31), ('ᛄ', 37), ('ᛇ', 41), ('ᛈ', 43), ('ᛉ', 47), ('ᛋ', 53), ('ᛏ', 59), ('ᛒ', 61), ('ᛖ', 67), ('ᛗ', 71), ('ᛚ', 73), ('ᛝ', 79), ('ᛟ', 83), ('ᛞ', 89), ('ᚪ', 97), ('ᚫ', 101), ('ᚣ', 103), ('ᛡ', 107), ('ᛠ', 109)] nullity 0
+217 rows symbols [[26, 4, 26], [24, 22, 11], [26, 6, 24]] primes [[103, 11, 103], [97, 83, 37], [103, 17, 97]]
+local 217 triple assignments 526 order original labels [103, 11, 97, 83, 37, 17]
+individual domains [[67, 73, 79, 97, 103, 107], [3, 11, 23, 59, 71, 83], [7, 13, 19, 31, 37, 41, 43, 47, 53, 61, 67, 71, 73, 79, 83, 89, 97, 101, 103, 107, 109], [5, 7, 11, 13, 17, 19, 29, 31, 37, 41, 43, 47, 53, 59, 61, 67, 71, 73, 79, 83, 89, 97, 101, 103, 107, 109], [5, 7, 11, 13, 17, 19, 29, 31, 37, 41, 43, 47, 53, 59, 61, 67, 71, 73, 79, 83, 89, 97, 101, 103, 107, 109], [5, 7, 11, 13, 17, 19, 29, 31, 37, 41, 43, 47, 53, 59, 61, 67, 71, 73, 79, 83, 89, 97, 101, 103, 107, 109]]
+equality constraints survivors 31
+equality constraints survivors 1
+equality constraints survivors 1
+equality constraints survivors 1
+equality constraints survivors 1
+equality constraints survivors 1
+twin exact 1 identity only True
+twin exact plus equalities 1 identity only True
+all observed sums 1 identity only True
+fixed superposition checksum mod29 24 integer alternating prime sums 1068
+axis orders fixed [((7, 3, 13), -3.655079264644699, -3.7419337708262517), ((7, 13, 3), -3.807722020863607, -3.7658392178558397), ((3, 7, 13), -3.6706334154675995, -3.734551977118558), ((3, 13, 7), -3.791115449002611, -3.7933782428408684), ((13, 7, 3), -3.7621646415093073, -3.8164177675593978), ((13, 3, 7), -3.7723955765632744, -3.8321270866716435)]
+best all axes (np.int64(0), np.int64(0), np.int64(34)) -3.655079264644699 solved range -2.7171820821426658 -2.411213185887414
+axis null full search vs original order [110, 24] / 999
+rank28 exact discrete solutions 1 identity True kernel has all nonzero entries True
+prime residue collision groups {2: [2, 31, 89], 3: [3, 61], 13: [13, 71], 14: [43, 101]} distinct residues 24

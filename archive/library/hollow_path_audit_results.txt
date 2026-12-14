@@ -1,0 +1,15 @@
+88 pairs 1-based [(np.int64(14), np.int64(102)), (np.int64(32), np.int64(120)), (np.int64(53), np.int64(141)), (np.int64(72), np.int64(160)), (np.int64(82), np.int64(170)), (np.int64(95), np.int64(183)), (np.int64(100), np.int64(188)), (np.int64(103), np.int64(191)), (np.int64(105), np.int64(193)), (np.int64(106), np.int64(194)), (np.int64(111), np.int64(199)), (np.int64(121), np.int64(209)), (np.int64(127), np.int64(215)), (np.int64(128), np.int64(216)), (np.int64(129), np.int64(217)), (np.int64(138), np.int64(226)), (np.int64(145), np.int64(233)), (np.int64(205), np.int64(293))]
+215 pairs 1-based [(np.int64(18), np.int64(233)), (np.int64(28), np.int64(243)), (np.int64(31), np.int64(246)), (np.int64(35), np.int64(250)), (np.int64(36), np.int64(251)), (np.int64(44), np.int64(259)), (np.int64(55), np.int64(270)), (np.int64(57), np.int64(272)), (np.int64(58), np.int64(273)), (np.int64(70), np.int64(285)), (np.int64(74), np.int64(289))]
+shared sources [] shared targets [233] chain88then215 [] chain215then88 []
+215-88 127 215+88 303
+conditional stats lag215, equality127, fork, join, lag303 [11  6  0  1  0] valid 88 171 88 87 5
+conditional tails [     9  50623 100000  20298 100000] 100000 means [2.88824 5.7067  0.22269 0.22498 0.18394]
+215 within/cross hits 0 11 opportunities 17 71
+unconditional 127 equality 6 175
+same source pairs []
+same target pairs [(18, 145, 233, 16, 21)]
+cross-page lag215 forward count z mean tail 11 5.484618221873414 2.5015 0 10000
+cross-page max z tail relative to lag215 80 10000 lags 224
+cross-page top [(215, 14, 11, 5.485), (94, 27, 8, 2.914), (232, 27, 7, 2.907), (132, 14, 7, 2.659), (47, 27, 5, 2.593)]
+page55 lag215 matched positions [1, 11, 14, 18, 19, 27, 38, 40, 41, 53, 57]
+page55 lag215 available positions 71

@@ -1,0 +1,53 @@
+intervals [(73, 1223, 180, 110948, {2: 2, 27737: 1}), (20063, 21821, 180, 3771648, {2: 8, 3: 2, 1637: 1})]
+index shift 2248
+old rows [954, 1494, 2030, 2582, 3188, 3810, 4416, 5020, 5764, 6330, 6974, 7686, 8382, 9072, 9808, 10436, 11100, 11902] cols [10582, 10698, 10820, 10904, 11026, 11132, 11262, 11402, 11502, 11620] cols mod29 [26, 26, 3, 0, 6, 25, 10, 5, 18, 20] zero rows mod29 [2]
+new rows [201056, 201874, 203034, 203868, 204936, 206036, 207240, 208166, 209244, 210138, 211134, 211988, 213166, 214158, 215120, 215868, 216808, 217814] cols [376384, 376524, 376708, 376924, 377064, 377232, 377442, 377594, 377772, 378004] cols mod29 [22, 17, 27, 11, 6, 0, 7, 14, 18, 18] zero rows mod29 []
+difference rows [200102, 200380, 201004, 201286, 201748, 202226, 202824, 203146, 203480, 203808, 204160, 204302, 204784, 205086, 205312, 205432, 205708, 205912] cols [365802, 365826, 365888, 366020, 366038, 366100, 366180, 366192, 366270, 366384] cols mod29 [25, 20, 24, 11, 0, 4, 26, 9, 0, 27] zero rows mod29 [10]
+same residues mod29 6 reversed 7
+same prime gap 18 of 179
+window end <= 464 windows 285 divisible 1637 [] square quotients []
+window end <= 2448 windows 2269 divisible 1637 [(1013, 1594438, 974), (2269, 3771648, 2304)] square quotients [(2269, 3771648, 2304)]
+window end <= 5000 windows 4821 divisible 1637 [(1013, 1594438, 974), (2269, 3771648, 2304), (4357, 7657886, 4678)] square quotients [(2269, 3771648, 2304)]
+channels 71 20 70 {71: 1}
+channels 73 21 72 {73: 1}
+channels 180 41 48 {2: 2, 3: 2, 5: 1}
+channels 273 58 144 {3: 1, 7: 1, 13: 1}
+channels 404 79 200 {2: 2, 101: 1}
+channels 531 99 348 {3: 2, 59: 1}
+channels 804 139 264 {2: 2, 3: 1, 67: 1}
+channels 808 139 400 {2: 3, 101: 1}
+channels 809 140 808 {809: 1}
+channels 1440 228 384 {2: 5, 3: 2, 5: 1}
+channels 1637 259 1636 {1637: 1}
+channels 1638 259 432 {2: 1, 3: 2, 7: 1, 13: 1}
+channels 1680 263 384 {2: 4, 3: 1, 5: 1, 7: 1}
+channels 3301 464 3300 {3301: 1}
+channels 1033 174 1032 {1033: 1}
+channels 3368 474 1680 {2: 3, 421: 1}
+channels 3650 510 1440 {2: 1, 5: 2, 73: 1}
+channels 4070 560 1440 {2: 1, 5: 1, 11: 1, 37: 1}
+channels 10270 1259 3744 {2: 1, 5: 1, 13: 1, 79: 1}
+channels 1776 274 576 {2: 4, 3: 1, 37: 1}
+equal pair 6 21 404 180 3771648 0
+equal pair 9 18 531 6 166878 1541
+equal pair 12 17 533 23 628353 1382
+equal pair 16 19 540 50 1394078 991
+equal pair 16 29 540 79 2214661 1437
+equal pair 16 45 540 22 605576 1523
+equal pair 19 29 540 29 820583 446
+equal pair 19 45 540 72 1999654 877
+equal pair 24 44 543 118 3289290 557
+equal pair 28 42 546 64 1782580 1524
+equal pair 29 45 540 101 2820237 1323
+equal pair 30 34 532 28 784018 1532
+equal pair 41 47 545 48 1331922 1041
+baseline [('left', -3.775558023334841, 0.3962756938044074), ('right reflected', -3.8624771190895837, 0.1633840310841825), ('solved warning', -2.627198038563394, 0.3326540043218393), ('solved second koan', -2.4759976963834154, 0.43522724311166117)]
+models historical 2880
+fit left holdout right historical raw ('prime', True, 81, -1) -3.6543589213326886 -3.81218406478164 control >= 333 / 999 raw baseline -3.8624771190895837
+fit left holdout right historical frequency adjusted ('gap', False, 58, 1) 0.5221287756157992 0.16864319019621765 control >= 806 / 999 raw baseline 0.1633840310841825
+models folded 2880
+fit left holdout right folded raw ('prime', False, 22, 1) -3.664452125372913 -3.8089874246318676 control >= 215 / 999 raw baseline -3.8624771190895837
+fit left holdout right folded frequency adjusted ('totient', False, 157, -1) 0.5589772974059903 0.23802108659713742 control >= 662 / 999 raw baseline 0.1633840310841825
+models difference 2880
+fit left holdout right difference raw ('prime', False, 140, -1) -3.6862876683182226 -3.810711237467205 control >= 275 / 999 raw baseline -3.8624771190895837
+fit left holdout right difference frequency adjusted ('pi', False, 79, 1) 0.5341987042033921 0.2691158485885322 control >= 472 / 999 raw baseline 0.1633840310841825

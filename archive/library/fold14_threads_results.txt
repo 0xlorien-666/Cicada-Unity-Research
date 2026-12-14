@@ -1,0 +1,24 @@
+axis14 per-page length differences [-7, 32, -64, -56, -9, 50, 65, -65, -14, -3, 3, 0, -6, 113] cumulative [0, -7, 25, -39, -95, -104, -54, 11, -54, -68, -71, -68, -68, -74, 39]
+balanced 6 7 21 22 404 21832 20056 delta 1776 indices 6386 5911 phi 10912 9504 direct 14
+balanced 9 10 18 19 531 27827 27793 delta 34 indices 8139 8122 phi 27826 27792 direct 18
+balanced 9 11 17 19 804 40858 41364 delta -506 indices 11989 12114 phi 19740 13752 direct 24
+balanced 11 11 17 17 273 13031 13571 delta -540 indices 3850 3992 phi 12792 13200 direct 6
+axis scores observed [(7.5, 1), (8.0, 1), (14.0, 3), (15.0, 1), (16.0, 1), (17.5, 1), (18.0, 2), (19.0, 2), (20.0, 1), (21.0, 1), (23.0, 3), (24.0, 1), (24.5, 1), (25.5, 1), (26.0, 1), (27.0, 1), (27.5, 2), (28.5, 1), (29.0, 1), (29.5, 1), (30.5, 1), (31.0, 3), (32.5, 3), (33.0, 1), (33.5, 1), (34.5, 2), (35.0, 1), (35.5, 1), (37.5, 2), (41.0, 1), (41.5, 1), (42.5, 1), (44.5, 1), (45.0, 1), (45.5, 1)]
+axis14 max disjoint 3 null fixed >= 11 any >= 6787 B 9999
+heldout affine 0 train 45 a,b 9 13 test 21 404
+heldout unrestricted 0 train 91 test 21
+diff mod29 mode [(np.int64(28), 21), (np.int64(14), 19), (np.int64(23), 19), (np.int64(3), 17)] prime diff [(np.int64(27), 20), (np.int64(6), 20), (np.int64(0), 19), (np.int64(28), 19)]
+heldout affine 1 train 42 a,b 9 13 test 24 531
+heldout unrestricted 1 train 81 test 18
+diff mod29 mode [(np.int64(24), 26), (np.int64(10), 25), (np.int64(25), 24), (np.int64(17), 23)] prime diff [(np.int64(0), 29), (np.int64(11), 26), (np.int64(18), 25), (np.int64(9), 24)]
+heldout affine 2 train 56 a,b 23 15 test 3 273
+heldout unrestricted 2 train 99 test 11
+diff mod29 mode [(np.int64(8), 16), (np.int64(19), 15), (np.int64(18), 14), (np.int64(9), 14)] prime diff [(np.int64(23), 17), (np.int64(10), 13), (np.int64(7), 13), (np.int64(18), 12)]
+heading boundaries 6 21 {71: (6, '<ᚪᛏᛉᛒ-ᛗ-ᚷᛡᛋᛒ-ᛉᛇ.>'), 390: (7, '<.ᛞᚩ-ᛟᛏᚦᚫ.ᚳᚹᛄ-ᛉᛠ-ᚷᛠᛗ.>')} {}
+heading boundaries 9 18 {} {}
+heading boundaries 11 17 {} {}
+totals chosen disjoint 1208 62690 61420
+axis14 all left/right length 3466 3427 sum 178264 175885
+equal prefix sums 0 [(1, 47)] equal phi [(1, 47, 47, 46), (71, 4070, 3650, 1440)]
+equal prefix sums 1 [] equal phi []
+equal prefix sums 2 [(212, 10270)] equal phi [(212, 10270, 10270, 3744)]

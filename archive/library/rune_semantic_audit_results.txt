@@ -1,0 +1,17 @@
+alphabet [('F', np.int64(2)), ('V', np.int64(3)), ('TH', np.int64(5)), ('O', np.int64(7)), ('R', np.int64(11)), ('C', np.int64(13)), ('G', np.int64(17)), ('W', np.int64(19)), ('H', np.int64(23)), ('N', np.int64(29)), ('I', np.int64(31)), ('J', np.int64(37)), ('EO', np.int64(41)), ('P', np.int64(43)), ('X', np.int64(47)), ('S', np.int64(53)), ('T', np.int64(59)), ('B', np.int64(61)), ('E', np.int64(67)), ('M', np.int64(71)), ('L', np.int64(73)), ('NG', np.int64(79)), ('OE', np.int64(83)), ('D', np.int64(89)), ('A', np.int64(97)), ('AE', np.int64(101)), ('Y', np.int64(103)), ('IA', np.int64(107)), ('EA', np.int64(109))]
+trees sum 300 by section [(7, 83, 729), (8, 156, 1145), (9, 223, 1729), (10, 257, 1903), (11, 130, 1021), (12, 209, 1433), (13, 237, 1680), (14, 438, 3008), (15, 38, 308)]
+tree/other 870 6170 901 6786 one-sided hypergeom 0.09071096475199539
+mask contrast 0.008231505325340893 random >= 851 /9999 abs >= 1791
+plants sum 352 by section [(7, 141, 729), (8, 239, 1145), (9, 370, 1729), (10, 395, 1903), (11, 199, 1021), (12, 301, 1433), (13, 347, 1680), (14, 629, 3008), (15, 63, 308)]
+tree/other 1300 6170 1384 6786 one-sided hypergeom 0.17753108934216785
+mask contrast 0.006747613185885119 random >= 1673 /9999 abs >= 3429
+F control 1 known skip 11 cipher F 25 skip word lengths [(49, 2, 2), (75, 3, 1), (85, 4, 1), (133, 4, 1), (160, 5, 3), (161, 5, 4), (251, 4, 4), (422, 8, 8), (444, 8, 8), (466, 2, 1), (515, 4, 4)]
+skip standalone 0
+F control 5 known skip 2 cipher F 5 skip word lengths [(50, 2, 2), (59, 8, 2)]
+skip standalone 0
+F control 16 known skip 1 cipher F 5 skip word lengths [(57, 2, 2)]
+skip standalone 0
+reflection generic [1 1] [47]
+whole means [0.01860372 0.        ] hits [92  0]
+circular means [0.01860372 0.        ] hits [92  0]
+row means [0.02160432 0.        ] hits [108   0]

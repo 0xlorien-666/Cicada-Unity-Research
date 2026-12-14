@@ -1,0 +1,18 @@
+generators [ 61  53  19  31  71 101  79] span size 32 dual [35, 81, 114] 64 in span False
+dependencies [((np.int64(1), np.int64(4), np.int64(5), np.int64(6)), 57), ((np.int64(1), np.int64(2), np.int64(5), np.int64(7)), 83), ((np.int64(2), np.int64(4), np.int64(6), np.int64(7)), 106)]
+coset groups [[0, 4, 8, 12, 19, 23, 27, 31, 34, 38, 42, 46, 49, 53, 57, 61, 67, 71, 75, 79, 80, 84, 88, 92, 97, 101, 105, 109, 114, 118, 122, 126], [3, 7, 11, 15, 16, 20, 24, 28, 33, 37, 41, 45, 50, 54, 58, 62, 64, 68, 72, 76, 83, 87, 91, 95, 98, 102, 106, 110, 113, 117, 121, 125], [2, 6, 10, 14, 17, 21, 25, 29, 32, 36, 40, 44, 51, 55, 59, 63, 65, 69, 73, 77, 82, 86, 90, 94, 99, 103, 107, 111, 112, 116, 120, 124], [1, 5, 9, 13, 18, 22, 26, 30, 35, 39, 43, 47, 48, 52, 56, 60, 66, 70, 74, 78, 81, 85, 89, 93, 96, 100, 104, 108, 115, 119, 123, 127]]
+header locations [0 3 2 1 0 3 2]
+ordinary quadrant membership [[8 8 8 8]
+ [8 8 8 8]
+ [8 8 8 8]
+ [8 8 8 8]]
+coset GP sums [1566 1550 1984 1674] index sums [439 431 537 460] cycle sums [443 528 383 416]
+coset GP XOR [np.int64(110), np.int64(10), np.int64(76), np.int64(34)]
+matches by pair class [(0, np.int64(16), np.int64(2)), (1, np.int64(16), np.int64(3)), (2, np.int64(16), np.int64(5)), (3, np.int64(16), np.int64(3))]
+matches by first parity [(0, np.int64(5)), (1, np.int64(8))]
+syndrome shifts axes [3 2 0 0 1 2 1]
+rank null {3: 84, 4: 3168, 5: 27864, 6: 53692, 7: 15192} 100000
+conditional coset allocation N K draws k 57 29 12 5 two sided 0.5301013768984533
+coset stat names anchor hits, parity balance abs35, abs81, abs114, hit imbalance, GP spread, index spread
+obs [  0 542 326 294   3 434 106] null upper counts [50000  7194 19152 22509  4522 18010 17139] 50000
+span directional obs [125 396] den [1770 5433] rates [0.07062147 0.07288791] two-sided tail 36949 50000

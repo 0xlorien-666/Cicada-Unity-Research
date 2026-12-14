@@ -1,0 +1,16 @@
+prime sums [1109 9227  587 1637 2203 2029 3571] indices [ 186 1144  107  259  328  308  500] lengths [ 19 181  11  25  43  41  71]
+ranks seven, seven+total, all23, all23+total 7 8 23 24
+distinct seen 29 identical columns []
+fixed total 1480
+models 9744 prefix survival [32  1  1  1  1  1  1] single constraints [32 13 63  3 36 13 17]
+exact mappings [(1, 0, 1)]
+leave one out [(1, 1), (2, 1), (3, 1), (4, 1), (5, 1), (6, 1), (7, 1)]
+prime only histogram [3080 3878 2012  630  126   16    1    1] all prime mappings [(1, 0, 1)]
+Hollow 308 [232, 76] F [ 42  66 196 248 258 274] sum 15876 2029 index 308 sum indices 2832
+Wing sentence21 F [ 1 21] Hollow page counts factors {2: 3, 29: 1} {2: 2, 19: 1}
+Hollow raw -3.7753247695167085 solved parable -2.537793856135787 models 1792 best (1144, False, 36, -1) -3.679706509739432 308 best (308, False, 20, -1) -3.720053134617958
+Hollow null exceed all and 308 [127 126] of 499 p [0.256 0.254]
+Hollow 7-key models 168 best ('prime indices', True, 1, 1) -3.710629380006329 null 264 of 499 p 0.53
+section length prime targets {7: 729, 8: 1145, 9: 1729, 10: 1903, 11: 1021, 12: 1433, 13: 1680, 14: 3008, 15: 308} [2029, 5519, 8117, 9239, 11953, 14323, 14759, 16421, 27539]
+Wing checksum hits [(21, 2029)]
+Wing null any sentence 2029 or any section index [150 183] of 20000 p [0.00754962 0.00919954]
