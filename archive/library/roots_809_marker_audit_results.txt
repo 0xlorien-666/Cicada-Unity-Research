@@ -1,0 +1,28 @@
+actual raw heading <ᛉᛁᛉᛗ-ᚢᛉᛗᚳᚦᛈᚩᛒ.>ᛡᚾᛏ-ᛠᛉ
+-ᛈᚱᚣ-ᚩᚳᛠᛗᛝᚷᛉᛚᚢ-ᛝᛁᛏᚩ-
+ᛄᚠᛝ-ᛋᛚᚾᛞ.ᚩᛗ-ᛇᚫ-ᚱᛞᚹᛏᛄᚦ-
+ᚣᚦᛋ-ᚫᚣᛖᛋᛉᛟᛒ-ᛠᚱᛇ-ᛈᛝᚢᛈ-ᚩᚦᛉ-ᚪᚻ
+ᛟᚱᛝᚢᛖ
+lengths [255, 268, 263, 273, 261, 272, 137]
+heading sequence [14 10 14 19  1 14 19  5  2 13  3 17]
+marker word count 355 matches 81 null mean 72.6877 tails high/low 1234 9040
+marker clause count 27 matches 1 null mean 0.4151 tails high/low 3457 9398
+marker line count 72 matches 5 null mean 2.9512 tails high/low 1661 9294
+marker page count 7 matches 1 null mean 0.0264 tails high/low 263 9999
+marker F count 66 matches 2 null mean 2.4741 tails high/low 7196 5459
+matching rune counts Counter({np.int64(9): 10, np.int64(14): 8, np.int64(7): 7, np.int64(17): 5, np.int64(1): 4, np.int64(16): 4, np.int64(3): 4, np.int64(24): 4, np.int64(21): 3, np.int64(2): 3, np.int64(20): 3, np.int64(13): 3, np.int64(11): 3, np.int64(27): 3, np.int64(15): 3, np.int64(23): 3, np.int64(26): 2, np.int64(25): 2, np.int64(22): 2, np.int64(5): 2, np.int64(18): 2, np.int64(12): 2, np.int64(28): 2, np.int64(8): 2, np.int64(4): 1, np.int64(6): 1, np.int64(10): 1})
+without top labels 64
+pages 8&11 matched incident 59
+stats without top labels, neighboring match, incident 8/11, other: [64  7 59 30] mean [49.2901  1.8945 29.488  27.7146] tails [ 236   44    0 3530]
+all triple matches (addresses, pages, index) [([11, 1175, 546], [8, 12, 10], 17), ([103, 1256, 373], [8, 12, 9], 1), ([902, 1001, 1558], [11, 11, 13], 14)]
+address orbit of heading [(0, 921, 811, [14, 9, 9]), (1, 1, 1, [10, 10, 10]), (2, 810, 920, [14, 6, 8]), (3, 1619, 110, [19, 15, 18]), (4, 699, 1029, [1, 25, 8]), (5, 1508, 219, [14, 11, 12]), (6, 588, 1138, [19, 11, 2]), (7, 1397, 328, [5, 28, 28]), (8, 477, 1247, [2, 15, 6]), (9, 1286, 437, [13, 18, 19]), (10, 366, 1356, [3, 26, 0]), (11, 1175, 546, [17, 17, 17])]
+page starts [0, 255, 523, 786, 1059, 1320, 1592]
+page start mapping [(786, 523)]
+matching run 78 3 [26, 20, 14] [50, 859, 1668]
+matching run 85 2 [13, 7] [526, 1335]
+matching run 102 2 [9, 1] [447, 1256]
+matching run 217 2 [1, 7] [116, 925]
+matching run 523 2 [5, 14] [423, 1232]
+matching run 1256 2 [1, 16] [373, 1182]
+page-boundary candidates 42 top [(1, 89), (981, 84), (1146, 79), (906, 72), (1544, 69), (487, 68)]
+boundary restricted max null mean 73.9056 tail 16 5000
