@@ -1,0 +1,63 @@
+units [1, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47, 49, 53, 59]
+13 orbit lanes by residue mod12
+1 [1, 13, 49, 37]
+5 [17, 41, 53, 29]
+7 [7, 31, 43, 19]
+11 [11, 23, 59, 47]
+1033 mod60 13 1729 mod60 49 3301 mod60 1
+unit involutions including identity [1, 11, 19, 29, 31, 41, 49, 59]
+header length mod60 [13, 16, 3, 11, 14, 12, 9, 11, 16, 19, 10, 8, 3, 8, 51, 9] unique 11 coprime 4
+header index sum mod60 [1, 28, 38, 1, 29, 11, 44, 0, 40, 5, 49, 24, 47, 56, 34, 39] unique 15 coprime 6
+header GP sum mod60 [2, 22, 17, 1, 46, 26, 38, 10, 6, 29, 19, 55, 53, 15, 42, 57] unique 16 coprime 5
+header first index mod60 [15, 20, 13, 24, 23, 14, 0, 20, 1, 19, 23, 21, 27, 0, 16, 24] unique 12 coprime 5
+header last index mod60 [5, 22, 2, 12, 19, 17, 24, 21, 26, 13, 6, 12, 15, 8, 9, 19] unique 14 coprime 4
+header first GP mod60 [53, 13, 43, 37, 29, 47, 2, 13, 3, 11, 29, 19, 47, 2, 59, 37] unique 11 coprime 13
+header last GP mod60 [13, 23, 5, 41, 11, 1, 37, 19, 43, 43, 17, 41, 53, 23, 29, 11] unique 12 coprime 15
+header start address mod60 [0, 9, 8, 41, 0, 14, 3, 12, 46, 47, 40, 11, 39, 40, 57, 48] unique 14 coprime 3
+payload 1 page 0 len 716
+payload 2 page 3 len 103
+payload 3 page 3 len 690
+payload 4 page 6 len 308
+payload 5 page 7 len 0
+payload 6 page 8 len 1717
+payload 7 page 15 len 0
+payload 8 page 15 len 1883
+payload 9 page 23 len 1005
+payload 10 page 27 len 1414
+payload 11 page 33 len 81
+payload 12 page 33 len 1460
+payload 13 page 39 len 118
+payload 14 page 40 len 2949
+payload 15 page 53 len 0
+payload 16 page 54 len 299
+models 240 eligible blocks 13
+shape (30, 8, 13)
+TRAIN ordinals [ 1  3  9 11 13] selected ('index sum', 'direct') reflected shift train 0.05840446016894303 test gain 0.016815525213101312 positive blocks 5 / 8 perm p 0.0165983401659834 const baseline totient prime offset 6 -0.022609662679414333
+test per block [(2, 0.16044), (4, -0.04889), (6, 0.05117), (8, 0.00926), (10, -0.02166), (12, 0.00881), (14, 0.00552), (16, -0.03013)]
+TRAIN ordinals [ 2  4  6  8 10 12 14 16] selected ('13-orbit units', 'register GP') CIRCUMFERENCE phase train 0.030004525621454614 test gain 0.025521298465572873 positive blocks 3 / 5 perm p 0.09519048095190481 const baseline totient prime offset 25 0.014593171096081558
+test per block [(1, -0.02521), (3, 0.04491), (9, -0.07271), (11, 0.11241), (13, 0.06821)]
+pairs ascending [[1, 16], [2, 15], [3, 14], [4, 13], [5, 12], [6, 11], [7, 10], [8, 9]]
+opposite sum0 mod29 length 0 expected 0.2045 p 1.0
+opposite sum0 mod29 index sum 0 expected 0.3283 p 1.0
+opposite sum0 mod29 GP sum 0 expected 0.4658 p 1.0
+pairs 13-orbit [[1, 15], [2, 16], [5, 11], [8, 10], [9, 7], [12, 6], [13, 3], [14, 4]]
+opposite sum0 mod29 length 0 expected 0.2036 p 1.0
+opposite sum0 mod29 index sum 0 expected 0.3367 p 1.0
+opposite sum0 mod29 GP sum 0 expected 0.4561 p 1.0
+uniqueness modulus 29
+index sum 14 null mean 12.45268 p 0.21735565288694225
+GP sum 12 null mean 12.4685 p 0.7740245195096098
+first index 12 null mean 12.47056 p 0.7746045079098418
+last index 14 null mean 12.4713 p 0.21889562208755825
+first GP 11 null mean 11.43602 p 0.754464910701786
+last GP 13 null mean 11.4644 p 0.2274154516909662
+any feature fully distinct 0.02256
+uniqueness modulus 60
+index sum 15 null mean 14.13024 p 0.3997720045599088
+GP sum 16 null mean 14.16536 p 0.11389772204555909
+first index 12 null mean 12.47056 p 0.7746045079098418
+last index 14 null mean 12.4713 p 0.21889562208755825
+first GP 11 null mean 10.72856 p 0.5738485230295394
+last GP 12 null mean 10.72174 p 0.2753144937101258
+any feature fully distinct 0.21944
+uniform independent chance of 16 distinct mod60 0.11095720181678106
