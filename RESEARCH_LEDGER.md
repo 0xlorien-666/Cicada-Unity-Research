@@ -66,3 +66,6 @@ Every new experiment must cite the nearest IDs and say what new evidence or meth
 
 ## Red operator catalogue
 [Red operator catalogue](research/2026-12-14-red-operator-catalog.md) and [CSV](data/RED_OPERATOR_CATALOG.csv): all25 cap records, 15 LP2 caps source-image inspected; five qualitative V4 stabilizer types. Ac occurs in different known local cipher families, ruling out glyph-only classification. LP1 new image masks and directed destination/operand still outstanding. Repeated vine borders already documented; no independent evidence or new plaintext.
+
+## Sigel quarter-turn artwork comparison
+[Cross registration](research/2026-12-14-sigel-cross-art-registration.md): original p0–2/p22 visually inspected; archived contact-sheet masks p0 opposing crosses half-turn IoU .9633, p22 vs candidate quarter-turn .3276, best descriptive variant .3711 (uniform scale), thus similar orientation but not established same rotated stamp. Source direction/operand remains unvalidated; no new plaintext.
