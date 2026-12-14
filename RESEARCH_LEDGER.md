@@ -15,7 +15,7 @@ No verified new LP2 plaintext. Read MASTER_HANDOFF.md for detailed methods and a
 | R10 | NEGATIVE | Tag→Hollow contraction 143360 configs, max holdout6/64, p=.05959; tensor ranks largely full. | New authenticated operation. |
 | R11 | ESTABLISHED | Roots length1729; 216 multipliers mod1729, 16 orbits, reversible 16 mean/1713 residual. | Independent mapping to another module. |
 | R12 | NEGATIVE | Roots-to-Cross crop/value scans and orbit phase transfer negative; p15 grid invariants best2/16 p=.99990. | New independent physical instruction. |
-| R13 | EXPLORATORY | Orientation D order7, tag16/128 after 1792 configs; conditional family p=.01449–.02299; three corrected tag positions 45,50,246. No independent holdout. | Verify tag image transcription and independent structured object. |
+| R13 | EXPLORATORY | Orientation D order7, tag16/128 after 1792 configs; conditional family p=.01449–.02299; three corrected tag positions 45,50,246. No independent holdout. Fixed sensitivity across 64 disputed-byte variants: 14–16/128; canonical 16. | Independent structured object and remaining image adjudication. |
 | R14 | NEGATIVE | Frozen D transfer Cross10/352, LP1 raw7/320 decoded9/320, Hollow0/64; extended 193/5600 vs196.23 null, p=.6066. | Source-derived module-specific rule, not global D retuning. |
 | R15 | ESTABLISHED | Original 5×5 Wisdom1033/Instruction3301 and 7×7 audio1033; constructed +324 fourth square NOT source. Fourier DC chain 15876 = Hollow GP total, dependent arithmetic. | Independent authenticated fourth object. |
 | R16 | NEGATIVE | 7-block/49-block Hollow checksum partition, combined spectral reconstruction, simple audio/parable route fail. | New source-grounded mechanism. |
@@ -23,8 +23,13 @@ No verified new LP2 plaintext. Read MASTER_HANDOFF.md for detailed methods and a
 | R18 | OPEN | Address/operation/operand interface and reverse module order. No complete schedule specified. | Derive a fixed instruction from original artifact; prove reversibility and verify against known solve. |
 | R19 | NEGATIVE | External shared-keystream, periodic/standard numeric key families under tested skip models. | New artifact-derived key or different supported construction. |
 | R20 | OPEN | External hidden-symbol/deletion/alternate session models: non-identifiability; C5b synthetic detector, C18 audit. | Test distinct prediction outside repeat count. |
-| R21 | BLOCKED | Source delimiter count57 versus physical page count58; first55 unsolved segments total12956. | Map original image/file numbering before geometry. |
+| R21 | ESTABLISHED | Physical p50 is numeric-only; stream segment s≥50 maps to physical p=s+1. External image audit and exact 57-segment source cross-diff; data/LP2_PAGE_MAP.csv. | Independently audit glyph/line coordinates if needed; never reuse shifted metadata. |
 | R22 | OPEN | Original audio phase/quantization/codec analysis and section-dependent repeat/F variation. | Read later audio/exclusion/section frontier bundles; avoid treating codec artifacts as puzzle signals. |
 
 ## Restart discipline
 Every new experiment must cite the nearest IDs and say what new evidence or method makes it different. Add a new immutable research note with input version, parameters, search size, controls, heldout, output and interpretation. Update this ledger and START_HERE.md in the same session. Record even negative results; mark any missing artifacts. Repeated observations are constraints, not progress.
+
+### Latest additions
+- R21 and R13: [page map and sensitivity audit](research/2026-12-14-page-map-tag-sensitivity.md). R21 mapping blocker resolved; R13 remains exploratory. Added [page map](data/LP2_PAGE_MAP.csv) and [reproduction script](scripts/tag_sensitivity.py).
+- R17: external red numeral and section-marker research is relevant; see crosswalk. Do not re-run red-only key guesses or numeric tag-as-key/hash/XOR searches already covered.
+- [Archive manifest](archive/MANIFEST.md): 15 migrated historical files; remaining binary dependencies missing.
