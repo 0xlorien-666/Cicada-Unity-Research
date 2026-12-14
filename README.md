@@ -28,3 +28,6 @@ New chat or model: read START_HERE, AGENTS, ledger and master handoff; inspect p
 - [Mathematical method map](math/METHOD_MAP.md) — technique families and prior experiments.
 - [Library import audit](archive/IMPORT_AUDIT.md) — remaining large assets and verification limits.
 - [Cross-thread constraint test](research/2026-12-14-totient-fibers-cross-thread.md) and [script](scripts/totient_fibers.py).
+
+## Higher-level research reference
+Read [Higher mathematics and symbolic crosswalk](research/HIGHER_MATH_AND_SYMBOLIC_CROSSWALK.md) before revisiting esoteric, projective, elliptic, zeta, magic-square, historical or symbolic operation hypotheses. Original numerical results are linked by filename. At this audit 628 historical files were observed; older index counts are snapshots. No newly verified plaintext. Symbolic analogies must produce an independent mathematical prediction before being treated as instructions.
