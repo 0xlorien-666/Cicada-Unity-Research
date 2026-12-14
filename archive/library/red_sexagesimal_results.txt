@@ -1,0 +1,13 @@
+red block lengths 51 9 key GP sum 2859 key index sum 793
+GP residues mod60 19 distinct; unit residues [1, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47, 49, 53, 59]
+red counts by position residues [1, 1, 4, 2, 3, 2, 2, 2, 3, 2, 2, 3, 5, 3, 2, 1, 2, 1, 0, 3, 1, 2, 0, 4, 3, 1, 0, 4, 1]
+raw train/test -3.7118407960959274 -3.904856448165611
+selected (2, 1, 1) -3.6779352260502254 -3.9011470974640723 best heldout retrospectively (3, 2, -1) -3.6860262956730554
+fixed straight index subtraction -3.7939911354750238 -3.923111468490494
+heldout random tail 0.80991900809919 expected score -3.8204613135851724 family retrospective tail 0.836016398360164
+models 24
+dictionary hits 54 []
+dictionary hits 55 []
+red block GP modulo60 [2, 0, 22, 0, 17, 0, 1, 46, 26, 0, 38, 0, 10, 0, 6, 0, 29, 0, 19, 55, 0, 0, 0, 0, 0, 0, 0, 0, 53, 15, 0, 42, 57, 0] unique 17 unit 5
+60 red register occupies all 16 unit classes? [1, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47, 49, 53, 59]
+unit coverage null mean 15.419 full coverage fraction 0.5111
