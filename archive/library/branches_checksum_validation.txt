@@ -1,0 +1,6 @@
+NULL all any distinct disjoint pair 1922 exact lengths and targets any page 17 exact on page13 2 of 10000
+OBSERVED [('13.jpg', [(18, 38, 1033), (46, 68, 1229)])]
+NULL fixedF any distinct disjoint pair 1869 exact lengths and targets any page 23 exact on page13 3 of 10000
+23-rune line sums [1229, 1142, 1212]
+TRANSPOSE raw [-3.97222803 -3.40060156 -3.80929575] focus best (20, 21) [-3.36666113 -3.56692132 -3.92137862] joint best (2, 9) [-3.69632344 -3.16369298 -3.4706229 ]
+TRANSPOSE null 795 336 of 5000
