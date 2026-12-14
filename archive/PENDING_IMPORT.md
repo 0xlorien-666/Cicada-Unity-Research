@@ -236,4 +236,4 @@ Catalogue from 1289 library entries. Filename-based candidate selection; some it
 ZIPs and binary images/audio cannot be transferred directly with the text reader. Prefer original sources pinned in REPOSITORY_NETWORK.md for third-party scans; preserve generated research bundles separately. Retrieve named dependencies through the file library until they are imported. CSVs with incomplete reader results require raw-byte transfer. Do not treat these filenames as verified repository paths.
 
 
-Latest: 438 historical text/code/data files confirmed; standalone frontier notes additionally preserved under frontiers/. Binary ZIPs and source audio/images remain untransferred; parsed CSV reconstructions require exact-byte checks. Some historical filenames are ambiguous. Do not claim complete migration.
+Latest: 468 historical text/code/data files confirmed; standalone frontier notes additionally preserved under frontiers/. Binary ZIPs and source audio/images remain untransferred; parsed CSV reconstructions require exact-byte checks. Some historical filenames are ambiguous. Do not claim complete migration.
