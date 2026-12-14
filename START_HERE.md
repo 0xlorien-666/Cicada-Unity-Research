@@ -4,7 +4,7 @@ Updated 2026-12-14 after archive migration and page-map audit. No verified new L
 ## Read in order
 1. This file (current position).
 2. AGENTS.md (research rules).
-3. RESEARCH_LEDGER.md (23 threads and reopening conditions).
+3. RESEARCH_LEDGER.md (24 threads and reopening conditions).
 4. MASTER_HANDOFF.md (complete earlier checkpoint with newest addendum).
 5. REPOSITORY_NETWORK.md and external_research/CROSSWALK.md (owned forks and overlapping external work).
 6. Research notes relevant to the next task, not every historical experiment.
@@ -24,7 +24,7 @@ Write a dated research note using templates/EXPERIMENT.md. Update ledger rows (s
 Historical text/code/data migration substantially expanded; see archive/VERIFIED_INDEX.md. Earlier ZIPs, dependency datasets, scans, and audio are not fully mirrored in Unity. MASTER_HANDOFF.md names original archive companions. Actual seven-rune constraint ledger remains missing. Third-party forks cannot be enumerated with current connector. Physical page mapping documented and 57 stream segments cross-compared exactly; independent glyph/line image coordinate verification remains open. No automatic background sync is configured.
 
 ## Archive recovery checkpoint (14 Dec 2026)
-[Verified archive index](archive/VERIFIED_INDEX.md): 438 historical research files at the verified checkpoint. [Recovery](archive/RECOVERY.md) records hash-pinned nested and top-level ZIP dependencies. [Pending import catalogue](archive/PENDING_IMPORT.md) is historical and may list files now imported: compare live paths before retrying. Search archive/library and archive/2026-12-14 before proposing an experiment. Raw ZIP/audio/image and some exact CSV transfers remain open. No automatic background sync or unattended agent configured.
+[Verified archive index](archive/VERIFIED_INDEX.md): 628 historical research files at the verified checkpoint. [Recovery](archive/RECOVERY.md) records hash-pinned nested and top-level ZIP dependencies. [Pending import catalogue](archive/PENDING_IMPORT.md) is historical and may list files now imported: compare live paths before retrying. Search archive/library and archive/2026-12-14 before proposing an experiment. Raw ZIP/audio/image and some exact CSV transfers remain open. No automatic background sync or unattended agent configured.
 
 ## New community lead R23
 Read research/2026-12-14-community-totient-addressing.md. Arithmetic on physical pages 16 and 22 reproduced; candidate fragments are not verified plaintext. Literal transfer to six directed opening-page pairs yielded no convincing output. If pursuing this, freeze the source-derived window, mask, page transition and selection rule before testing a new target. GP−1 sends 28/29 symbols to even addresses; use a parity-aware null. Review historical roots, totient, prime-position and address experiments first.
@@ -34,3 +34,6 @@ Read research/KNOWN_SOLUTION_TRANSFER.md before testing operation selection. Fre
 
 ## Latest tensor refresh
 Read research/2026-12-14-tensor-anchor-rectangle.md before revisiting R09 or R03. The 53 complementary coefficients only change additive row/column terms, so an independent rectangle invariant can test detail predictions without recovering the complement. The frozen LP1-detail model fails the anchor rectangle (24 observed vs 18 predicted mod29). Seek a new source-specified detail operation, not a retuned fit. Original Tensor Interface Frontier remains the exact dependency bundle. Archive count was at least 572 at the tensor refresh; the older 438-file index is a snapshot, not a current count.
+
+## Expanded archive and R24
+Read archive/IMPORT_AUDIT.md, archive/VERIFIED_INDEX.md, math/METHOD_MAP.md and external_research/UPLOADED_SOURCE_CROSSWALK.md. R24: fixed p22→p16→p22 lookup has 15 distinct outputs from 29 inputs; it is not reversible by itself. Opening p0–2 exact seven-rune dual sum 111/419 identifies positions377–383 uniquely within those 723 windows, retrospectively; no plaintext. Read research/2026-12-14-totient-fibers-cross-thread.md and scripts/totient_fibers.py. Next: independently calibrate side-constraint recovery on known pairs and freeze a source-derived rule before blind LP2 testing. Prior Fibonacci/totient heldout tests were negative; review before reuse. Eight large generated text/data artifacts and raw binary archives still outside verified migration; original source uploads not all fully read.
