@@ -69,3 +69,6 @@ Every new experiment must cite the nearest IDs and say what new evidence or meth
 
 ## Sigel quarter-turn artwork comparison
 [Cross registration](research/2026-12-14-sigel-cross-art-registration.md): original p0–2/p22 visually inspected; archived contact-sheet masks p0 opposing crosses half-turn IoU .9633, p22 vs candidate quarter-turn .3276, best descriptive variant .3711 (uniform scale), thus similar orientation but not established same rotated stamp. Source direction/operand remains unvalidated; no new plaintext.
+
+## Sigel cube axis control
+[Three-axis rotation control](research/2026-12-14-sigel-cube-axis-control.md): constructed 9³ cube, each quarter-turn 9 fixed +180 four-cycles; rotation group24. Fixed alternating sum zero counts6/5/10 of180; max-over-three shuffle tail .259837. No independently specified axis or new plaintext.
