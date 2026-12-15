@@ -102,3 +102,6 @@ Every new experiment must cite the nearest IDs and say what new evidence or meth
 
 ## Parity replication and adjacency correction
 [Held-out adjacency control](research/2026-12-15-ternary-parity-heldout-adjacency-control.md): seven additional section-start729 blocks; none meets opening joint thresholds. Shell parity equals linear address parity; rank matching is exclusively adjacent (21/2912, vs45/5824 all adjacent). Within-page cyclic shifts explain opening equality deficit (14696/20000 at most2); joint balance33/20000 conditional, still exploratory. Do not interpret low adjacent repetition as tensor complementarity. No verified plaintext.
+
+## Three-channel ternary control
+[Digit-sum partition and order-three shift](research/2026-12-15-ternary-three-channel-control.md): 243×3 classes, distinct from address mod3 but ascending rank triples adjacent. Fixed high-trit translation i→i+243 mod729 cycles channels with243 disjoint nonlocal triples. Eight section-start blocks, local-order-preserving controls for balance/zero sum/equality all negative (family tails .408–.947). No new plaintext.
