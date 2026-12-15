@@ -114,3 +114,6 @@ Every new experiment must cite the nearest IDs and say what new evidence or meth
 
 ## Finite-field operator bridge
 [Wisdom even reflection and ternary rotation](research/2026-12-15-finite-field-operator-bridge.md): archived even Wisdom U²=6I, normalized U/8 preserves Q and conjugates R to R^-1 in fixed assumed coordinate correspondence. 30/841 projective involutions reverse R; four blocks inspected, no independent basis mapping. R+quarter-turn projective closure12180; even square blocks+R24360. No new plaintext.
+
+## Wisdom six-layer control
+[Six-layer mixer and known-solution controls](research/2026-12-15-wisdom-six-layer-control.md): T=[[8,17,5],[17,5,8],[5,8,17]], reversible orthogonal involution. Natural Wisdom and butterfly metrics have incompatible determinant square classes. p56/p57 additional mixing fails all tested variants; opening all six axis layers recover exactly but no excess histogram concentration/equality, max family tail .33913. No verified plaintext.
