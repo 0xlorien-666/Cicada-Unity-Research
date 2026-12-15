@@ -90,3 +90,6 @@ Every new experiment must cite the nearest IDs and say what new evidence or meth
 
 ## Balanced cube channels
 [Channel comparison](research/2026-12-15-dagaz-balanced-cube-channels.md): odd cube diagonal incidence A/B ratio (m−1)/3 uniquely equals1 for side9; signed coordinate permutations preserve classes, no geometry-only pairing established. A/B index difference33, GP119, conditional lower tails .124/.109. Fixed ascending-address pairing equality/negation/Atbash10/17/13 of336, max standardized family tail .1985. No verified plaintext.
+
+## Ternary regrouping and Sigel
+[Digit swaps](research/2026-12-15-ternary-axis-regrouping.md) and [balanced ternary quarter-turns](research/2026-12-15-sigel-ternary-quarter-turn.md): 3⁶ representation; actual order4 rotations have81 fixed points and162 four-cycles, 243 orbits. A→B transitions160/120/144 by plane type, distinct from104 for cross-significance swap. Fixed representative content test9/5/6 of144, conditional family tail .12149. No validated glyph mapping or plaintext.
