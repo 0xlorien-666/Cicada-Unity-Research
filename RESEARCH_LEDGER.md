@@ -117,3 +117,6 @@ Every new experiment must cite the nearest IDs and say what new evidence or meth
 
 ## Wisdom six-layer control
 [Six-layer mixer and known-solution controls](research/2026-12-15-wisdom-six-layer-control.md): T=[[8,17,5],[17,5,8],[5,8,17]], reversible orthogonal involution. Natural Wisdom and butterfly metrics have incompatible determinant square classes. p56/p57 additional mixing fails all tested variants; opening all six axis layers recover exactly but no excess histogram concentration/equality, max family tail .33913. No verified plaintext.
+
+## Artwork boundaries and repeated Sigel
+[Source control](research/2026-12-15-artwork-boundary-and-sigel-control.md): physical tag interval p34–38=1226 runes vs cap interval1468 (1460 excluding opening heading). Opening729 includes13 red runes whereas p33 196 excludes18; no uniform stripping rule. Original LP1 plate12 Sigel same apparent shape as LP2 p0 in known plain section, different art context. No validated operator grammar or plaintext.
