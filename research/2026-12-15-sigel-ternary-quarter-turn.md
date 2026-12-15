@@ -1,0 +1,12 @@
+# Sigel: balanced-ternary quarter turns — 2026-12-15
+Follow-up to research/2026-12-15-ternary-axis-regrouping.md and Dagaz balanced cube channels. No new verified plaintext.
+## Geometry
+Opening 729 positions: centered coordinates x=3a+b,y=3c+d,z=3e+f, each digit -1,0,1. Linear index364+3a+b+27c+9d+243e+81f. For any pair of digit axes rotate (u,v)->(-v,u), fixing other four. This is order4 rather than the prior order2 unsigned digit swap. Exactly 3^4=81 fixed points (both rotated digits zero) and162 four-cycles, hence243 orbits. All preserve centre364. Fifteen coordinate planes, three types, both directions give transpose transition matrices (here symmetric). Class A outside x=±y,x=±z,y=±z, B on exactly one plane, C intersection.
+Within same original axis (3 choices): [[176,160,0],[160,144,32],[0,32,25]].
+Different axes same significance (6): [[208,120,8],[120,200,16],[8,16,33]].
+Different axes opposite significance (6): [[176,144,16],[144,168,24],[16,24,17]].
+Rows source, columns destination. Previous104 A→B count applies to swap (reflection), not quarter-turn. No quarter-turn type preserves that count. For representative high-x / low-y rotation, orbit incidence multiset counts (A=0,B=1,C=2) 0:44,1:24,2:13,1111:12,1112:16,1122:4,2222:1,0011:80,0111:16,0000:25,0022:8. These are mathematical consequences of the constructed tensor, not independent evidence. No source-defined digit-plane selection.
+## Content test
+Pinned krisyotam/cicada3301 ccb069b25cce2cf1aa590ce9bdc88a51715c6a0d liber-primus/runes-text.txt blob43bfeb6bf8dabaf25b0446cc519f8d91d205d8a7. Same representative pair as prior swap test, high-x and low-y, now actual quarter-turn. Across144 A→B directed pairs compare index equality, negation mod29 and Atbash. Counts9,5,6; means5.00185,5.00835,5.08125. 20000 independent within-physical-page shuffles, LCG seed3301 state=(1664525*state+1013904223) mod2^32; Fisher-Yates j=floor(state/2^32*(i+1)). Max standardized upper tail across3 .1214939253. No convincing support. No fitting or new plaintext. This is conditional on chosen representative; geometry does not establish an intended reading.
+## Next
+Separate order2 exchanges from order4 rotations; seek source evidence for chosen digit plane and order, then independent validation. Do not retune to maximize equality.
