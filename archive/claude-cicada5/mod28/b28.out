@@ -1,0 +1,24 @@
+mod-28 keys: 5336
+007_sign_post_cross    best -4.707 ('lin 8i+17', 1) [10s]
+008_spirals            best -4.730 ('word BREAKFAST', -1) [21s]
+009_branches           best -4.680 ('prime#632', -1) [31s]
+010_mobius             best -4.687 ('word CIVIL', -1) [41s]
+011_mayfly             best -4.580 ('phi(prime)#589', -1) [51s]
+012_wing_tree          best -4.639 ('word GIVEN', -1) [62s]
+013_cuneiform          best -4.721 ('phi(prime)#49', 1) [73s]
+014_spiral_branches    best -4.705 ('phi(prime)#733', -1) [84s]
+015_hollow             best -4.656 ('lin 9i+4', -1) [92s]
+  page 008_spirals p0 n=217 best -4.583 ('word STRAIGHT', 1)
+  page 008_spirals p1 n=261 best -4.572 ('prime#481', 1)
+  page 008_spirals p2 n=263 best -4.577 ('phi(prime)#472', -1)
+  page 008_spirals p3 n=196 best -4.497 ('prime#40', 1)
+  page 008_spirals p4 n=208 best -4.630 ('phi(prime)#683', 1)
+  page 013_cuneifor p0 n=214 best -4.398 ('word TRADING', -1)
+  page 013_cuneifor p1 n=261 best -4.566 ('word COMPLEX', -1)
+  page 013_cuneifor p2 n=271 best -4.665 ('phi(prime)#974', 1)
+  page 013_cuneifor p3 n=238 best -4.550 ('phi(prime)#882', 1)
+  page 013_cuneifor p4 n=228 best -4.563 ('word START', -1)
+  page 013_cuneifor p5 n=228 best -4.628 ('word MOBIUS', 1)
+  page 013_cuneifor p6 n=240 best -4.493 ('phi(prime)#271', 1)
+  page 015_hollow p0 n=232 best -4.604 ('prime#219', 1)
+  page 015_hollow p1 n=76 best -3.991 ('word ESSENTIAL', 1)

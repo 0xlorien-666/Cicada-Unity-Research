@@ -1,0 +1,6 @@
+keys 52707
+CONTROL synthetic phi^2 #37: [(-2.797, 'phi^2(p) asc #37', 1, False), (-2.8, 'phi^2(p) asc #38', 1, False)] [241s]
+CONTROL page 56: [(-2.65, '016_an_end ct off0', -1, False), (-2.667, '016_an_end ct off84', -1, False)] [322s]
+p54            [(-4.464, 'primroot(p) asc #1496', -1, True), (-4.541, 'phi^3(p) desc #813', 1, False), (-4.543, 'phi^4(p) asc #484', 1, True)] [545s]
+p55            [(-3.764, 'phi(p_(p_n)) asc #396', -1, True), (-3.869, 'phi(p+1) asc #941', 1, True), (-3.897, 'phi(p_(p_n)) desc #815', 1, False)] [616s]
+p55+54         [(-4.553, '(p-1)^2 asc #718', -1, False), (-4.577, '(p-1)^2 asc #716', -1, False), (-4.583, 'phi^2(p) asc #1908', 1, True)] [865s]

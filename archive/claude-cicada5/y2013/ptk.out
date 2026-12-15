@@ -1,0 +1,11 @@
+keys: 4488
+page 7: (-4.590849113904104, 'full rows rev p-1 start416', 1, True)
+007_sign_post_cross    -4.680 ('telnet rows rev p start80', -1, False) [29s]
+008_spirals            -4.684 ('telnet rows rev p start32', -1, False) [47s]
+009_branches           -4.714 ('full cols p start408', 1, False) [65s]
+010_mobius             -4.715 ('full rows rev p-1 start257', 1, True) [82s]
+011_mayfly             -4.604 ('telnet cols p start242', 1, True) [98s]
+012_wing_tree          -4.645 ('full cols p-1 start154', -1, True) [116s]
+013_cuneiform          -4.713 ('telnet cols p-1 start74', -1, False) [133s]
+014_spiral_branches    -4.621 ('telnet rows rev p start73', 1, False) [151s]
+015_hollow             -4.703 ('telnet rows rev p start248', -1, True) [165s]

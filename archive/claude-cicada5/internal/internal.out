@@ -1,0 +1,10 @@
+internal keys: 9520
+007_sign_post_cross    best -4.661 ('cuneiform b60 a<A<0 rot22', 1, True) [51s]
+008_spirals            best -4.686 ('wordsums 017_parable cipher start12', -1, True) [104s]
+009_branches           best -4.647 ('cuneiform b60 0<A<a rot147', 1, True) [162s]
+010_mobius             best -4.625 ('cuneiform b59 A<0<a rot29', 1, True) [219s]
+011_mayfly             best -4.566 ('wordsums 002_some_wisdom cipher start21', 1, True) [275s]
+012_wing_tree          best -4.660 ('cuneiform b59 A<a<0 rev rot174', 1, False) [328s]
+013_cuneiform          best -4.659 ('cuneiform b59 A<a<0 rot252', -1, False) [382s]
+014_spiral_branches    best -4.650 ('wordsums 001_welcome cipher start50', 1, True) [436s]
+015_hollow             best -4.654 ('cuneiform b60 0<a<A rot74', -1, True) [476s]

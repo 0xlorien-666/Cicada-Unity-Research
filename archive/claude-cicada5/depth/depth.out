@@ -1,0 +1,20 @@
+Q(0)=0.0622 vs 1/29=0.0345 ; expected LLR per aligned rune 0.0244 nats
+CONTROL same key, 100 runes each: score 4.9 z=1.0 (null max 5.8)
+CONTROL different keys, 100: score 3.6 z=-0.6
+CONTROL same key, 200 runes each: score 5.2 z=-0.8 (null max 7.7)
+CONTROL different keys, 200: score 6.3 z=0.6
+CONTROL same key, 300 runes each: score 7.3 z=1.5 (null max 7.6)
+CONTROL different keys, 300: score 7.3 z=0.6
+55 pages -> 1485 pairs
+done 11s
+real pairs : mean 5.72 sd 1.21 max 10.27
+shuffled   : mean 5.69 sd 1.17 max 10.97
+real > shuffled? Mann-Whitney p=0.192
+ 10.27 010_mobius/p2 x 014_spiral_bra/p3  (pairs above it in null: 0.0013)
+ 10.27 009_branches/p3 x 010_mobius/p4  (pairs above it in null: 0.0013)
+ 10.11 010_mobius/p2 x 014_spiral_bra/p6  (pairs above it in null: 0.0013)
+ 10.03 011_mayfly/p2 x 012_wing_tree/p3  (pairs above it in null: 0.0013)
+  9.78 010_mobius/p2 x 010_mobius/p6  (pairs above it in null: 0.0027)
+  9.72 009_branches/p5 x 010_mobius/p5  (pairs above it in null: 0.0027)
+  9.68 010_mobius/p2 x 014_spiral_bra/p4  (pairs above it in null: 0.0027)
+  9.58 010_mobius/p5 x 011_mayfly/p2  (pairs above it in null: 0.0034)

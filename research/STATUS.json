@@ -36,6 +36,16 @@
       "id": "HIST",
       "status": "open",
       "next": "Direct original Steganographia III table and Polygraphia source comparison; verify reported counts."
+    },
+    {
+      "id": "R31",
+      "status": "established",
+      "next": "Mirror programs (U33B +15, U54 +12) frame-specific checks; any key hypothesis must also be run in the prime-value differential form with a planted control."
+    },
+    {
+      "id": "R32",
+      "status": "exploratory",
+      "next": "Page-side mechanism or pre-fixed cross-page prediction for lag-11 +15."
     }
   ]
 }

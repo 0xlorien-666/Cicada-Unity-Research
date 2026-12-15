@@ -1,0 +1,10 @@
+keys: 44998
+CONTROL page 56: [(-2.722, 'phi(prime) asc from #0', -1, False), (-4.029, 'prime asc from #6682', 1, False)] [48s]
+p54                [(-4.532, 'prime asc from #1578', 1, False), (-4.554, 'prime DESC from #4495', -1, False)] [186s]
+p55                [(-3.774, 'prime asc from #2019', 1, False), (-3.94, 'phi(prime) DESC from #4076', -1, False)] [231s]
+p54+55             [(-4.623, 'phi(n) from n=3809', 1, True), (-4.645, 'prime asc from #7237', -1, True)] [411s]
+p55+54             [(-4.616, 'prime asc from #4190', -1, True), (-4.637, 'prime DESC from #607', 1, True)] [595s]
+p54 reversed       [(-4.55, 'phi(prime) asc from #9276', -1, True), (-4.559, 'phi(prime) DESC from #2528', -1, True)] [739s]
+p55 reversed       [(-3.972, 'prime DESC from #1675', -1, True), (-3.979, 'prime DESC from #4077', 1, True)] [791s]
+p54+55 reversed    [(-4.631, 'phi(prime) DESC from #2605', -1, True), (-4.637, 'phi(prime) DESC from #2608', -1, True)] [985s]
+p55+54 reversed    [(-4.615, 'phi(prime) DESC from #2528', -1, True), (-4.626, 'phi(prime) asc from #1955', 1, True)] [1183s]

@@ -1,0 +1,204 @@
+{
+ "top": [
+  [
+   5.6989639001318295,
+   "010_mobius/p4",
+   "lin 10*i+7 @0"
+  ],
+  [
+   5.216573907483985,
+   "008_spirals/p0",
+   "every5th prime from 0 @148"
+  ],
+  [
+   5.021816321746727,
+   "008_spirals/p2",
+   "(p-1)^2 mod29 from #163"
+  ],
+  [
+   4.747230365961374,
+   "014_spiral_branches/p9",
+   "phi(p) mod30 from #273"
+  ],
+  [
+   4.719401584258077,
+   "009_branches/p6",
+   "pi base29 @194"
+  ],
+  [
+   4.714988231806945,
+   "015_hollow/p1",
+   "phi^2(p) mod29 from #262"
+  ],
+  [
+   4.633482272681129,
+   "009_branches/p5",
+   "phi(p) mod30 from #201"
+  ],
+  [
+   4.5852043020522375,
+   "014_spiral_branches/p4",
+   "p mod29 from #291"
+  ],
+  [
+   4.557603691333039,
+   "010_mobius/p6",
+   "(p-1)^2 mod29 from #12"
+  ],
+  [
+   4.5046558423129595,
+   "008_spirals/p3",
+   "phi(every5th prime) from 2 @129"
+  ],
+  [
+   4.43976276682331,
+   "011_mayfly/p3",
+   "lin 13*i+19 @0"
+  ],
+  [
+   4.429012994955569,
+   "014_spiral_branches/p11",
+   "every5th prime from 3 @181"
+  ],
+  [
+   4.314910846829744,
+   "011_mayfly/p1",
+   "phi^2(p) mod29 from #95"
+  ],
+  [
+   4.291330219819587,
+   "014_spiral_branches/p13",
+   "phi(p) from P[0] @138"
+  ],
+  [
+   4.2873787834382275,
+   "007_sign_post_cross/p1",
+   "sigma(p) mod29 from #184"
+  ],
+  [
+   4.280744713715515,
+   "012_wing_tree/p1",
+   "phi(every5th prime) from 4 @37"
+  ],
+  [
+   4.230476592717264,
+   "013_cuneiform/p0",
+   "every5th prime from 3 @159"
+  ],
+  [
+   4.210776421046451,
+   "014_spiral_branches/p6",
+   "phi(every5th prime) from 4 @198"
+  ],
+  [
+   4.20989313796185,
+   "013_cuneiform/p3",
+   "every5th prime from 4 @142"
+  ],
+  [
+   4.2010827191545355,
+   "009_branches/p4",
+   "phi^3(p) mod30 from #179"
+  ],
+  [
+   4.197213747071493,
+   "013_cuneiform/p4",
+   "p_(p_n) mod30 from #58"
+  ],
+  [
+   4.185655411304137,
+   "013_cuneiform/p6",
+   "every5th prime from 4 @133"
+  ],
+  [
+   4.175378123053954,
+   "013_cuneiform/p1",
+   "phi(every5th prime) from 3 @0"
+  ],
+  [
+   4.109101656890425,
+   "012_wing_tree/p2",
+   "phi(p) mod30 from #111"
+  ],
+  [
+   4.103715716369379,
+   "014_spiral_branches/p1",
+   "golden base29 @109"
+  ],
+  [
+   4.089404130412357,
+   "014_spiral_branches/p7",
+   "sqrt5 base29 @156"
+  ],
+  [
+   4.058281598471104,
+   "011_mayfly/p2",
+   "p_(p_n) mod29 from #93"
+  ],
+  [
+   4.0519173134675945,
+   "010_mobius/p5",
+   "lin 3*i+4 @0"
+  ],
+  [
+   4.024121275585776,
+   "009_branches/p0",
+   "every5th prime from 0 @167"
+  ],
+  [
+   3.992794389562748,
+   "010_mobius/p0",
+   "sqrt5 base29 @136"
+  ],
+  [
+   3.975841187824147,
+   "014_spiral_branches/p2",
+   "phi^3(p) mod29 from #179"
+  ],
+  [
+   3.954582470815009,
+   "010_mobius/p2",
+   "phi(every5th prime) from 4 @144"
+  ],
+  [
+   3.945684090954044,
+   "010_mobius/p3",
+   "p_(p_n) mod29 from #274"
+  ],
+  [
+   3.9380027422817157,
+   "014_spiral_branches/p8",
+   "(p-1)^2 mod30 from #267"
+  ],
+  [
+   3.901740289501579,
+   "015_hollow/p0",
+   "cumphi mod30 from #247"
+  ],
+  [
+   3.8963689592194024,
+   "013_cuneiform/p5",
+   "phi(p+1) mod29 from #104"
+  ],
+  [
+   3.8946255541987065,
+   "008_spirals/p1",
+   "every5th prime from 4 @180"
+  ],
+  [
+   3.8777644939596403,
+   "014_spiral_branches/p0",
+   "pi base29 @80"
+  ],
+  [
+   3.832485806331186,
+   "009_branches/p1",
+   "p mod29 from #213"
+  ],
+  [
+   3.827377978319752,
+   "012_wing_tree/p5",
+   "every5th prime from 3 @36"
+  ]
+ ]
+}

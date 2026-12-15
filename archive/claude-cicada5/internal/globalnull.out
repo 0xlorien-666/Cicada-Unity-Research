@@ -1,0 +1,21 @@
+null run 0: global max 18.0
+null run 1: global max 17.4
+null run 2: global max 18.2
+null run 3: global max 16.8
+null run 4: global max 16.7
+null run 5: global max 19.0
+null run 6: global max 15.5
+null run 7: global max 16.7
+null run 8: global max 16.5
+null run 9: global max 16.9
+null run 10: global max 17.9
+null run 11: global max 17.8
+null run 12: global max 19.0
+null run 13: global max 17.5
+null run 14: global max 16.7
+null run 15: global max 16.2
+null run 16: global max 17.7
+null run 17: global max 17.6
+null run 18: global max 15.9
+null run 19: global max 17.6
+GLOBAL NULL: mean 17.3 max 19.0; P(null >= 17.7) = 0.30

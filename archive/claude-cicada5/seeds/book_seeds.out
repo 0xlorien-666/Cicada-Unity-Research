@@ -1,0 +1,10 @@
+(3813, 290) candidate streams
+CONTROL sha256_ctr_str/"DIVINITY": z=17.9 rank 1, next 3.7
+55 targets, 645s
+(5.065049943261028, '009_branches/p3', ('py_strseed', 252020737))
+(4.999514566108023, '010_mobius/p2', ('sha256_int_be4', 7))
+(4.941330900978654, '012_wing_tree/p4', ('sha512_int_be4', 2698162822))
+(4.758255546386014, '007_sign_post_cross/p0', ('sha1_bytes_str', 1340124538))
+(4.564582122485369, '014_spiral_branches/p6', ('sha256_bytes_be4', 520))
+(4.427194012174935, '014_spiral_branches/p7', ('md5_bytes_str', 270))
+best mean-z over all pages: ('sha512_bytes_be4', 2078) 1.418 (random-stream reference from timestamp run: mean 1.022, sd 0.103, max of 300 = 1.342)
