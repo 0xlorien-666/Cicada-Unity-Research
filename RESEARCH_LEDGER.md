@@ -78,3 +78,6 @@ Every new experiment must cite the nearest IDs and say what new evidence or meth
 
 ## Spiral ring interface
 [Page33 spiral / p50 control](research/2026-12-14-spiral-ring-page50-control.md): seven spiral rings, 49 cyclic four-orbits; signed transform exact inverse, 1/49 zero alternating contrasts (conditional tail .8239). Outer52 vs p50 13×8 dimensional link tested fixed coefficients, halves3/52 and1/52, max-of-two tail .4616. No transfer established. Source split lies inside ring5, not boundary. No new plaintext.
+
+## Separate red operator domains
+[Page33 separate bodies](research/2026-12-15-p33-separate-operator-domains.md): U81=9², L115=5×23; candidate Dagaz H and Ingwaz HV. Lower centre is Dagaz index23 GP89 (retrospective). Fixed modular-negation comparisons 1/36 and1/57, max standardized shuffle tail .8785; reversible pair decomposition checked. No validated operator or plaintext. Require independently specified physical layout/destination.
