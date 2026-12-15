@@ -81,3 +81,6 @@ Every new experiment must cite the nearest IDs and say what new evidence or meth
 
 ## Separate red operator domains
 [Page33 separate bodies](research/2026-12-15-p33-separate-operator-domains.md): U81=9², L115=5×23; candidate Dagaz H and Ingwaz HV. Lower centre is Dagaz index23 GP89 (retrospective). Fixed modular-negation comparisons 1/36 and1/57, max standardized shuffle tail .8785; reversible pair decomposition checked. No validated operator or plaintext. Require independently specified physical layout/destination.
+
+## Dagaz diagonal register
+[Diagonal fixed-point audit](research/2026-12-15-dagaz-diagonal-register.md): upper81 main/anti diagonal union17 positions, index243 GP869=11*79; individual GP401/541. Fixed equality/negation family tail .6637. Post hoc exact joint total frequency10/50000 conditional shuffles, NOT discovery significance. Need independent source prediction; no verified plaintext.
