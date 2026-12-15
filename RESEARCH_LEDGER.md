@@ -105,3 +105,6 @@ Every new experiment must cite the nearest IDs and say what new evidence or meth
 
 ## Three-channel ternary control
 [Digit-sum partition and order-three shift](research/2026-12-15-ternary-three-channel-control.md): 243×3 classes, distinct from address mod3 but ascending rank triples adjacent. Fixed high-trit translation i→i+243 mod729 cycles channels with243 disjoint nonlocal triples. Eight section-start blocks, local-order-preserving controls for balance/zero sum/equality all negative (family tails .408–.947). No new plaintext.
+
+## Ternary butterfly
+[Order-three differential norm](research/2026-12-15-ternary-butterfly-norm.md): common/difference/curvature inverse verified all24389 inputs; Q=3v²+w² invariant under cyclic rotation, 1 zero and30 preimages per nonzero residue. Eight block collision concentration controls all negative (family tails .215–.981), no verified plaintext. Related prior tensor contrast basis, not new cipher.
