@@ -93,3 +93,6 @@ Every new experiment must cite the nearest IDs and say what new evidence or meth
 
 ## Ternary regrouping and Sigel
 [Digit swaps](research/2026-12-15-ternary-axis-regrouping.md) and [balanced ternary quarter-turns](research/2026-12-15-sigel-ternary-quarter-turn.md): 3⁶ representation; actual order4 rotations have81 fixed points and162 four-cycles, 243 orbits. A→B transitions160/120/144 by plane type, distinct from104 for cross-significance swap. Fixed representative content test9/5/6 of144, conditional family tail .12149. No validated glyph mapping or plaintext.
+
+## Dagaz and Sigel composition
+[Composite operator]( research/2026-12-15-dagaz-sigel-composition.md ): D swap, S quarter-turn, S∘D sign reversal, D∘S reverses other digit. Fixed representative composite80 A→B, equality/negation/Atbash1/1/5, conditional family tail .37983. If all digit pairs allowed, signed-permutation group46080, seven Hamming-weight orbits. No validated glyph grammar or plaintext.
