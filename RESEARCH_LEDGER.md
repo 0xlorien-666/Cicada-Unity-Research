@@ -84,3 +84,6 @@ Every new experiment must cite the nearest IDs and say what new evidence or meth
 
 ## Dagaz diagonal register
 [Diagonal fixed-point audit](research/2026-12-15-dagaz-diagonal-register.md): upper81 main/anti diagonal union17 positions, index243 GP869=11*79; individual GP401/541. Fixed equality/negation family tail .6637. Post hoc exact joint total frequency10/50000 conditional shuffles, NOT discovery significance. Need independent source prediction; no verified plaintext.
+
+## Dagaz cube diagonal planes
+[Six-plane transfer](research/2026-12-15-dagaz-cube-diagonal-planes.md): fixed p33 target243/869 compared to six opening cube diagonal unions, one index-only243/916, no joint transfer. Plane incidence counts336/336/24/32/1 for 0/1/2/3/6; partition336+336+57, body-diagonal union33. Geometry alone not evidence of addresses or cipher. No verified plaintext.
