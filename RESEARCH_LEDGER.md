@@ -96,3 +96,6 @@ Every new experiment must cite the nearest IDs and say what new evidence or meth
 
 ## Dagaz and Sigel composition
 [Composite operator]( research/2026-12-15-dagaz-sigel-composition.md ): D swap, S quarter-turn, S∘D sign reversal, D∘S reverses other digit. Fixed representative composite80 A→B, equality/negation/Atbash1/1/5, conditional family tail .37983. If all digit pairs allowed, signed-permutation group46080, seven Hamming-weight orbits. No validated glyph grammar or plaintext.
+
+## Ternary shell parity
+[Parity balance and rank pairing](research/2026-12-15-ternary-shell-parity.md): 364+centre+364, index sums5037/5043 GP18350/18352; 44/50000 conditional shuffles at least as close on both. Rank equality2/364 (16/50000 controls as low), five-metric max absolute standardized tail .01730, exploratory not global significance. Shell ANOVA negative. Freeze before independent transfer; no verified plaintext.
