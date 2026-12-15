@@ -87,3 +87,6 @@ Every new experiment must cite the nearest IDs and say what new evidence or meth
 
 ## Dagaz cube diagonal planes
 [Six-plane transfer](research/2026-12-15-dagaz-cube-diagonal-planes.md): fixed p33 target243/869 compared to six opening cube diagonal unions, one index-only243/916, no joint transfer. Plane incidence counts336/336/24/32/1 for 0/1/2/3/6; partition336+336+57, body-diagonal union33. Geometry alone not evidence of addresses or cipher. No verified plaintext.
+
+## Balanced cube channels
+[Channel comparison](research/2026-12-15-dagaz-balanced-cube-channels.md): odd cube diagonal incidence A/B ratio (m−1)/3 uniquely equals1 for side9; signed coordinate permutations preserve classes, no geometry-only pairing established. A/B index difference33, GP119, conditional lower tails .124/.109. Fixed ascending-address pairing equality/negation/Atbash10/17/13 of336, max standardized family tail .1985. No verified plaintext.
