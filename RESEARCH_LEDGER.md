@@ -99,3 +99,6 @@ Every new experiment must cite the nearest IDs and say what new evidence or meth
 
 ## Ternary shell parity
 [Parity balance and rank pairing](research/2026-12-15-ternary-shell-parity.md): 364+centre+364, index sums5037/5043 GP18350/18352; 44/50000 conditional shuffles at least as close on both. Rank equality2/364 (16/50000 controls as low), five-metric max absolute standardized tail .01730, exploratory not global significance. Shell ANOVA negative. Freeze before independent transfer; no verified plaintext.
+
+## Parity replication and adjacency correction
+[Held-out adjacency control](research/2026-12-15-ternary-parity-heldout-adjacency-control.md): seven additional section-start729 blocks; none meets opening joint thresholds. Shell parity equals linear address parity; rank matching is exclusively adjacent (21/2912, vs45/5824 all adjacent). Within-page cyclic shifts explain opening equality deficit (14696/20000 at most2); joint balance33/20000 conditional, still exploratory. Do not interpret low adjacent repetition as tensor complementarity. No verified plaintext.
