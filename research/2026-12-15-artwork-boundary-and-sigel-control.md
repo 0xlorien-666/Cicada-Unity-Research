@@ -1,0 +1,20 @@
+# Artwork boundaries and repeated Sigel control — 2026-12-15
+No verified new plaintext. Follow-up to research/2026-12-15-wisdom-six-layer-control.md and research/2026-12-14-red-operator-source-controls.md. Reopened original 1280x1920 images from krisyotam/cicada3301 pinned ccb069b25cce2cf1aa590ce9bdc88a51715c6a0d: archive12.jpg blob49253cf8e4c1cacda601c9507111f0c4bfe318b3 (LP1 preceding plate, normal-size red rubric); archive13.jpg blob754a18ce2d0b2f8bcdd03e0a0e458e2bc4912a0a (LP1 internal plate12 with two oversized caps); archive17.jpg physical LP2 p0 blobabab573f7a3786f46fe4fab17d5f2dcf2476136b; archive32.jpg p15 blobf380a4771461ad74eddf5b4e3e366c28ebc827c5; archive50.jpg p33 blob68d3e28d8c4161fdfe91a542f5bac8e276bc441e; archive56.jpg p39 blob819261c833837cbaa2bd200d210ca299d79031f3. Visual only, no pixel registration. Earlier batch image request failed; recovered exact archive13 separately.
+## Distinguish three visual layers
+p33 bottom and p39 top contain visually matching cuneiform-like tag artwork, not established byte-identical masks. p33 black three dots lie between upper and lower passages; p39 black three dots to right of last line of upper passage, before new red IA/IO heading. Red stippled punctuation occurs at heading ends and body ends. Tag placements are outside those text subdivisions. p15 numeric grid has a normal-size red heading, red3299, infinity symbol and an oversized Laguz opening a later paragraph. Therefore red marks do not uniquely denote one operation; document position/role separately.
+## Boundary arithmetic
+Pinned runes-text blob43bfeb6bf8dabaf25b0446cc519f8d91d205d8a7, physical pages and & delimiters. Metrics n,index0 sum,GP sum,F count:
+opening p0–2 729,10101,36781,34
+opening red heading 13,181,662,1
+opening black remainder 716,9920,36119,33
+p33 upper 91,1292,4718,3; lower123,1658,6047,6
+p33 black upper81,1183,4339,2; black lower115,1574,5752,5
+p39 upper119,1607,5787,2; lower121,1659,5999,2; lower black118,1612,5826,2
+Between physical tag positions (whole p34–38) 1226,17604,64345,27
+Between oversized cap starts (p33 lower incl heading + p34–38 + p39 upper) 1468,20869,76179,35
+Same excluding opening red heading 1460,20785,75884,34.
+The tag-to-tag interval differs from cap-to-cap interval previously catalogued; 1226=1229−3 is retrospective, do not add separator dots as runes without independent rule. Critical consistency issue: previous 9^3 opening includes red heading13, while p33 14² body uses full-heading removal. Uniform rule of stripping all red heading runes does not preserve729. Conversely retaining them yields p33 214 not196. Distinguish as alternative operand conventions, not one globally consistent grammar.
+## Repeated Sigel positive control
+LP1 plate12 original archive13 visually shows oversized Sigel of same apparent shape and three-line span as LP2 p0, but preceded by horizontal cicada and followed by Ac heading, all within mirrored outer border. LP1 plate12 lies in known directly transliterated Loss of Divinity section per data/RED_OPERATOR_CATALOG.csv and research/KNOWN_SOLUTION_TRANSFER.md. No universal mandatory local quarter-turn follows from Sigel. This is direct source observation and known-cipher contrast; not a pixel identity test or proof of artwork function. LP1 archive12 contains normal red rubric and body punctuation without oversized cap. LP2 p0 opposing crosses provide different context. Prior known Perthro/Ac controls already disfavor deterministic glyph-alone local cipher. 
+## Next
+Use artwork tag positions as distinct boundaries and keep heading-inclusive/exclusive conventions explicit. Need independent reason for treating some rubrication as data and other rubrication as operator; no fitted exceptions. Compare original source layout before inventing new tensor transforms. No new plaintext.
