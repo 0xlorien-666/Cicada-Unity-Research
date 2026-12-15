@@ -108,3 +108,6 @@ Every new experiment must cite the nearest IDs and say what new evidence or meth
 
 ## Ternary butterfly
 [Order-three differential norm](research/2026-12-15-ternary-butterfly-norm.md): common/difference/curvature inverse verified all24389 inputs; Q=3v²+w² invariant under cyclic rotation, 1 zero and30 preimages per nonzero residue. Eight block collision concentration controls all negative (family tails .215–.981), no verified plaintext. Related prior tensor contrast basis, not new cipher.
+
+## Finite-field order 2/3/4 bridge
+[Arithmetic group and orbit control](research/2026-12-15-finite-field-234-operator-bridge.md): cyclic differential T, swap reflection K, scalar S=12I generate S3×C4 of order24; Q² invariant, 43 orbits (1+14×12+28×24 states). Eight fixed-block tests negative (family tails .135–.935). Arithmetic scalar is not validated Sigel glyph or positional rotation. No verified plaintext.
