@@ -120,3 +120,15 @@ Every new experiment must cite the nearest IDs and say what new evidence or meth
 
 ## Artwork boundaries and repeated Sigel
 [Source control](research/2026-12-15-artwork-boundary-and-sigel-control.md): physical tag interval p34–38=1226 runes vs cap interval1468 (1460 excluding opening heading). Opening729 includes13 red runes whereas p33 196 excludes18; no uniform stripping rule. Original LP1 plate12 Sigel same apparent shape as LP2 p0 in known plain section, different art context. No validated operator grammar or plaintext.
+
+## 15 Dec consolidated geometry and calibration frontier
+| ID | Status | Result | Reopen only if |
+|---|---|---|---|
+| R25 | ESTABLISHED | [Vine transition register](research/2026-12-15-vine-3301-transition-register.md): p40–55 3316 runes minus15 rune-bearing pages=3301 within-page transitions; physical p50 numeric only. 1033 multiplier order550, six nonzero orbits. Fixed spiral and direct orbit transfer negative. | Source-defined address or readout. |
+| R26 | NEGATIVE | [Sphere/triangle](research/2026-12-15-spherical-triangular-coordinate-tests.md), [fractal](research/2026-12-15-fractal-branch-hierarchy-control.md), [GF27 spread](research/2026-12-15-finite-geometry-spread-729.md) tests: exact geometric decompositions of729 but no significant fixed content relationship. | Artwork independently defines mapping. |
+| R27 | EXPLORATORY | [Finite circle](research/2026-12-15-finite-circle-vine-harmonics.md), [phase transfer](research/2026-12-15-vine-circle-phase-transfer.md): harmonic55 selected from full data; nine-harmonic phase family p=.119, no independent confirmation. | Independent phase constraint, not harmonic retuning. |
+| R28 | NEGATIVE | [Five-state selector](research/2026-12-15-vine-five-state-selector-control.md) and [dot mask](research/2026-12-15-vine-dot-mask-five-lift-control.md): fivefold lifts, reversible Fourier and mask math; no supported tag association. | Source-defined ordering. |
+| R29 | ESTABLISHED / NEGATIVE TRANSFER | [Five-dot calibration](research/2026-12-15-five-dot-feoh-interruption-calibration.md) and [prime-clock transfer](research/2026-12-15-five-dot-prime-clock-transfer.md): correct p56 mask selected by LP1-trained decoder, 85/85; p7/p23 negative for same zero-start family. | New source-defined operation or second solved example. |
+| R30 | NEGATIVE | [Boundary controls](research/2026-12-15-high-level-reassessment-boundary-controls.md): punctuation resets/advances fail three solved controls; LP2 local differential family p=.4563. | Independent artwork-derived boundary rule or marker-specific opcode. |
+
+R17/R18 remain primary; R03 missing original seven-rune constraint sequence. All recent results are specific to tested hypotheses, not proof of unsolvability. No new plaintext.
