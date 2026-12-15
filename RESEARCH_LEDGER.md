@@ -111,3 +111,6 @@ Every new experiment must cite the nearest IDs and say what new evidence or meth
 
 ## Finite-field order 2/3/4 bridge
 [Arithmetic group and orbit control](research/2026-12-15-finite-field-234-operator-bridge.md): cyclic differential T, swap reflection K, scalar S=12I generate S3×C4 of order24; Q² invariant, 43 orbits (1+14×12+28×24 states). Eight fixed-block tests negative (family tails .135–.935). Arithmetic scalar is not validated Sigel glyph or positional rotation. No verified plaintext.
+
+## Finite-field operator bridge
+[Wisdom even reflection and ternary rotation](research/2026-12-15-finite-field-operator-bridge.md): archived even Wisdom U²=6I, normalized U/8 preserves Q and conjugates R to R^-1 in fixed assumed coordinate correspondence. 30/841 projective involutions reverse R; four blocks inspected, no independent basis mapping. R+quarter-turn projective closure12180; even square blocks+R24360. No new plaintext.
