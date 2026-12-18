@@ -1,7 +1,11 @@
 # START HERE — current research checkpoint
-Updated 2026-12-19 after the R36 layout audit. No verified new LP2 plaintext. User's central premise: Liber Primus may describe distinct reversible operations and coordinate transformations; arrangement may matter before decipherment. Treat this as a working hypothesis.
+Updated 2026-12-19 after the R37 Feoh audit. No verified new LP2 plaintext. User's central premise: Liber Primus may describe distinct reversible operations and coordinate transformations; arrangement may matter before decipherment. Treat this as a working hypothesis.
 
-## Latest result · R36
+## Latest result · R37
+
+[Red numerals and Feoh parity](research/2026-12-19-red-markers-and-feoh.md) and [script](research/r37_markers.py). Continuous F counts are odd at all seven single-dot joins. Multiple-comparison controls weaken this finding. Neither the address tests nor the alternating transforms recovered new text. R17/R18 need an independently specified action.
+
+## Previous result · R36
 
 [Red numerals and printed breaks](research/2026-12-19-line-joins.md) and [script](research/r36_line_joins.py). Page 38 position 99 and page 39 position 156 both cross single-dot joins. Numeral roles are retrospective. The +57 extension fails on both neighboring pages. Preserve R03 and the source-first R17/R18 priorities.
 
@@ -28,7 +32,7 @@ Updated 2026-12-19 after the R36 layout audit. No verified new LP2 plaintext. Us
 ## Read in order
 1. This file (current position).
 2. AGENTS.md (research rules).
-3. RESEARCH_LEDGER.md (36 threads and reopening conditions).
+3. RESEARCH_LEDGER.md (37 threads and reopening conditions).
 4. MASTER_HANDOFF.md (complete earlier checkpoint with newest addendum).
 5. REPOSITORY_NETWORK.md and external_research/CROSSWALK.md (owned forks and overlapping external work).
 6. Research notes relevant to the next task, not every historical experiment.
