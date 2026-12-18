@@ -33,3 +33,11 @@ Run [r31_weather.py](r31_weather.py) with Python 3 and NumPy 2.3.5. Supply a loc
 LP2 pages 0–2 are concatenated in page order. Positions start at 1, indices at 0. A 27-column grid fills across rows. F counts as zero and consumes a shift. Ignore non-runes. Use source-specified interruptions only for solved controls. LP1 sections 0–6 train the smoothed rune bigram model with eight marginal pseudocounts per row. Each score is mean natural log transition probability. Each shuffle series uses NumPy default_rng(3301).
 
 **Reopen under R18** when a source-derived rule specifies address, direction, block length, key and reset policy before choosing the next passage. Test a planted positive control and a previously untouched block. Preserve the supplied reading as a crib only.
+
+## Repository cross-check
+
+The [frontier results](../archive/2026-12-14/cicada_unity_frontier_results.txt) and [two-leads audit](../archive/library/cicada_two_leads_results.txt) confirm page lengths 262, 266, 201 and the original 377–383 boundary. TURNS ends at the final rune of page 0. NOW begins at the last rune of word 410–416. These endpoints are observations after selection.
+
+For R03, applying the COLD key through 383 gives C O L D EO M B. The independent comparison word at 534–540, also GP 419, gives N L E S T S J. The four historical prefix alternatives J Y, P A, A P and Y J produce O C, C O, T NG and E M before the same L D EO M B tail. Picking C O because it spells COLD would import the proposed answer. The missing ordered 131040-to-one derivation remains unresolved. To reproduce, subtract (8,21,2,8,21,2,8) modulo 29 from each seven-rune index vector.
+
+R07 already tested ternary shuffles. R29 concerns a known interruption on solved page 56, not a universal rule for all F runes. R30 covers punctuation resets. R21 maps physical pages 54 and 55 to stream segments 53 and 54. Prioritize R17 physical evidence and R18 before expanding this search.
