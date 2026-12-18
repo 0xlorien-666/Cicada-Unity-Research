@@ -70,6 +70,7 @@ idx = np.flatnonzero(hi>lo)
 front = np.concatenate([order[lo[i]:hi[i]] for i in idx])
 pool = np.column_stack((left[front],np.repeat(right[ok],hi-lo,axis=0)))
 assert len(pool)==49765
+original=pool.copy()
 assert (pool.sum(1)==111).all() and (gp[pool].sum(1)==419).all()
 assert (pool@np.arange(7)==345).all()
 vals = pool@weights(7,2)
@@ -122,3 +123,64 @@ for k,y in enumerate(v):
     checks = [der(D,0)%729==0, -der(C,0)-1==gp[y].sum(), (der(D,1)-der(C,0))%729==0]
     if any(checks) or recover(y)[1]==1:
         print("R34 at group",k+1,sum(map(len,v[:k]))+1,' '.join(labels[i] for i in y),list(map(int,checks)))
+
+# Post hoc: the factorial-normalized Taylor coefficients at 1.
+def taylor(y):
+    return tuple(map(int,y@basis))
+print("Taylor coefficients group 87",taylor(v[86]))
+for j,y in enumerate(v,1):
+    if len(y)==7:
+        c2,c3=taylor(y)[2:]
+        if c2%91==0 or c3%91==0:
+            print("multiple of 91",j,c2,c3)
+stream=np.concatenate(v)
+all7=np.lib.stride_tricks.sliding_window_view(stream,7)@basis
+print("all windows C2=637, C3=728, both, both multiples of 91",
+      int(sum(all7[:,2]==637)),int(sum(all7[:,3]==728)),
+      int(sum((all7[:,2]==637)&(all7[:,3]==728))),
+      int(sum((all7[:,2:]%91==0).all(1))))
+coef = (original@basis)[:,2:]
+hit=(coef%91==0).all(1)
+print("C2 multiple, C3 multiple, both, consecutive",int(sum(coef[:,0]%91==0)),
+      int(sum(coef[:,1]%91==0)),int(sum(hit)),int(sum(hit&(coef[:,1]-coef[:,0]==91))))
+print("surviving pairs", np.unique(coef[hit],axis=0,return_counts=True))
+p=np.array(list(itertools.permutations(v[86])))@basis
+print("known multiset, both multiples",int(sum((p[:,2:]%91==0).all(1))))
+print("after GP and sum only, any two multiples")
+# Matching left and right contributions modulo 91 via mixed-radix encoding.
+for field in [True,False]:
+    def encode(arr,offset,is_right):
+        z=np.column_stack((arr.sum(1),gp[arr].sum(1),arr@basis[offset:offset+arr.shape[1],2:]))
+        if is_right:z=[111,419,0,0]-z
+        ok=(z[:,:2]>=0).all(1)
+        z[:,2:]%=91
+        if not field:z[:,1]=0
+        return z[ok]@np.array([800*91*91,91*91,91,1])
+    u=np.sort(encode(left,0,False))
+    z=encode(right,3,True)
+    print("GP included",field,int((u.searchsorted(z,'right')-u.searchsorted(z)).sum()))
+
+# Optional second argument: the pinned liber_primus directory.
+if len(sys.argv)>2:
+    combined=list(data['pages'])
+    totals=np.zeros(5,dtype=int)
+    for sec in range(8,18):
+        g=json.loads(next(Path(sys.argv[2]).glob(f"{sec:03d}_*/section.json")).read_text(encoding="utf-8"))['pages']
+        combined.extend(g)
+        vs,_=words(g)
+        z=np.lib.stride_tricks.sliding_window_view(np.concatenate(vs),7)@basis
+        both=(z[:,2:]%91==0).all(1)
+        up=both&(z[:,3]-z[:,2]==91)
+        seven=[taylor(y)[2:] for y in vs if len(y)==7]
+        totals += [len(z),both.sum(),up.sum(),len(seven),sum(a%91==0 and b%91==0 for a,b in seven)]
+        for pos in np.flatnonzero(both):
+            print("outside hit",sec,pos+1,z[pos])
+            start=pos+1
+            for page in g:
+                size=sum(ch in ab for ch in page["text"])
+                if start<=size:
+                    print("page, one-based page start",page["number"],int(start))
+                    break
+                start-=size
+    assert hashlib.sha256(json.dumps(combined,sort_keys=True).encode()).hexdigest()=="afe8aa27c5fcd366a90ea0fd437828624d6dc8459887f241aa706a4d2ebc3b1d"
+    print("outside windows, both, +91, whole words, both",totals)
