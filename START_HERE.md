@@ -1,14 +1,18 @@
 # START HERE — current research checkpoint
-Updated 2026-12-18 after the R31 continuation audit. No verified new LP2 plaintext. User's central premise: Liber Primus may describe distinct reversible operations and coordinate transformations; arrangement may matter before decipherment. Treat this as a working hypothesis.
+Updated 2026-12-18 after the R32 page-boundary audit. No verified new LP2 plaintext. User's central premise: Liber Primus may describe distinct reversible operations and coordinate transformations; arrangement may matter before decipherment. Treat this as a working hypothesis.
 
-## Latest result · R31
+## Latest result · R32
+
+[Boundary 377](research/2026-12-18-boundary-377.md) and [reproduction script](research/r32_boundary.py). Groups 84–89 recover the first two page lengths. The next raw total misses by four. Counting the preceding four dots was fitted afterward. No independent evidence for COLD ending at 380. Keep R17/R18 active and R03 blocked.
+
+## Previous result · R31
 
 [WEATHER audit](research/2026-12-18-weather-continuation.md) and [reproduction script](research/r31_weather.py). The fitted reading failed forward transfer. Use it only as a calibration example. R03 still lacks the original ordered constraint record. For R17/R18, derive the start, direction, length and key from independent physical evidence before viewing the test passage.
 
 ## Read in order
 1. This file (current position).
 2. AGENTS.md (research rules).
-3. RESEARCH_LEDGER.md (31 threads and reopening conditions).
+3. RESEARCH_LEDGER.md (32 threads and reopening conditions).
 4. MASTER_HANDOFF.md (complete earlier checkpoint with newest addendum).
 5. REPOSITORY_NETWORK.md and external_research/CROSSWALK.md (owned forks and overlapping external work).
 6. Research notes relevant to the next task, not every historical experiment.
