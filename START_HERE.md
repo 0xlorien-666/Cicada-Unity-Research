@@ -1,7 +1,11 @@
 # START HERE — current research checkpoint
-Updated 2026-12-18 after the R33 nine-word audit. No verified new LP2 plaintext. User's central premise: Liber Primus may describe distinct reversible operations and coordinate transformations; arrangement may matter before decipherment. Treat this as a working hypothesis.
+Updated 2026-12-18 after the R34 order audit. No verified new LP2 plaintext. User's central premise: Liber Primus may describe distinct reversible operations and coordinate transformations; arrangement may matter before decipherment. Treat this as a working hypothesis.
 
-## Latest result · R33
+## Latest result · R34
+
+[Position-sensitive cofactor](research/2026-12-18-order-sensitive-cofactor.md) and [reproduction script](research/r34_cofactor.py). A fitted derivative test selects the known P A prefix among four R03 alternatives. No new plaintext. Preserve R03's original blocked status. Seek an independent source for the orientation and rule under R17/R18.
+
+## Previous result · R33
 
 [Nine-word square](research/2026-12-18-nine-word-square.md) and [reproduction script](research/r33_square.py). The raw determinant recovers the R03 sum retrospectively but cannot distinguish its four prefix candidates. The adjusted determinant fails. R17/R18 still need an independently grounded rule for order.
 
@@ -16,7 +20,7 @@ Updated 2026-12-18 after the R33 nine-word audit. No verified new LP2 plaintext.
 ## Read in order
 1. This file (current position).
 2. AGENTS.md (research rules).
-3. RESEARCH_LEDGER.md (33 threads and reopening conditions).
+3. RESEARCH_LEDGER.md (34 threads and reopening conditions).
 4. MASTER_HANDOFF.md (complete earlier checkpoint with newest addendum).
 5. REPOSITORY_NETWORK.md and external_research/CROSSWALK.md (owned forks and overlapping external work).
 6. Research notes relevant to the next task, not every historical experiment.
