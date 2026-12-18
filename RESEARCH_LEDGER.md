@@ -1,4 +1,4 @@
-# Research ledger — updated 2026-12-18
+# Research ledger — updated 2026-12-19
 No verified new LP2 plaintext. Read MASTER_HANDOFF.md for detailed methods and archive provenance. Stable IDs survive chat transitions. Status vocabulary: ESTABLISHED (observed or exact math, not intent), REPORTED (not reproduced), EXPLORATORY (selection/controls incomplete), NEGATIVE (only specified experiment), BLOCKED (missing evidence), OPEN (new independent test).
  
 | ID | Status | Research thread / result | Reopen only if |
@@ -134,5 +134,6 @@ Every new experiment must cite the nearest IDs and say what new evidence or meth
 | R32 | EXPLORATORY / NEGATIVE TRANSFER | [Boundary 377](research/2026-12-18-boundary-377.md): adjacent word triples sum to page lengths 262 and 266. Third total 197 requires fitted +4. No four-rune stop at 380. No transfer to seven sections. | Independent separator rule and prospective target under R17/R18. |
 | R33 | EXPLORATORY / NEGATIVE TRANSFER | [Nine-word square](research/2026-12-18-nine-word-square.md): raw determinant 600×729, masked sum 111, column alignment up to permutation. +4 inside square breaks divisibility. No ordering or plaintext. | Independent order-sensitive operation or fresh square and divisor specified in advance. |
 | R34 | EXPLORATORY / NEGATIVE TRANSFER | [Order-sensitive cofactor](research/2026-12-18-order-sensitive-cofactor.md): fitted GP and derivative relations select P A among four historical R03 candidates. 49,765 unrestricted words survive. Other five determinant hits failed. | Independent source for orientation, modulus and rule before a new test. |
+| R35 | NEGATIVE / EXPLORATORY | [Taylor 91](research/2026-12-19-taylor-91.md): both frozen second derivatives fail. Retrospective multiples of 91 reduce R34's 49,765 to seven, then ascending step 91 picks the original. No new plaintext. | Source-derived divisor, direction and address on independent material. |
 
 R17/R18 remain primary; R03 missing original seven-rune constraint sequence. All recent results are specific to tested hypotheses, not proof of unsolvability. No new plaintext.
