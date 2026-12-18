@@ -1,4 +1,4 @@
-# Research ledger — current 2026-12-14 17:35 UTC
+# Research ledger — updated 2026-12-18
 No verified new LP2 plaintext. Read MASTER_HANDOFF.md for detailed methods and archive provenance. Stable IDs survive chat transitions. Status vocabulary: ESTABLISHED (observed or exact math, not intent), REPORTED (not reproduced), EXPLORATORY (selection/controls incomplete), NEGATIVE (only specified experiment), BLOCKED (missing evidence), OPEN (new independent test).
  
 | ID | Status | Research thread / result | Reopen only if |
@@ -130,5 +130,6 @@ Every new experiment must cite the nearest IDs and say what new evidence or meth
 | R28 | NEGATIVE | [Five-state selector](research/2026-12-15-vine-five-state-selector-control.md) and [dot mask](research/2026-12-15-vine-dot-mask-five-lift-control.md): fivefold lifts, reversible Fourier and mask math; no supported tag association. | Source-defined ordering. |
 | R29 | ESTABLISHED / NEGATIVE TRANSFER | [Five-dot calibration](research/2026-12-15-five-dot-feoh-interruption-calibration.md) and [prime-clock transfer](research/2026-12-15-five-dot-prime-clock-transfer.md): correct p56 mask selected by LP1-trained decoder, 85/85; p7/p23 negative for same zero-start family. | New source-defined operation or second solved example. |
 | R30 | NEGATIVE | [Boundary controls](research/2026-12-15-high-level-reassessment-boundary-controls.md): punctuation resets/advances fail three solved controls; LP2 local differential family p=.4563. | Independent artwork-derived boundary rule or marker-specific opcode. |
+| R31 | NEGATIVE TRANSFER / EXPLORATORY | [WEATHER route audit](research/2026-12-18-weather-continuation.md): 31 selected cells, no verified plaintext. Frozen Feoh transfer failed twice. Best of 96 continuations trailed all 158 solved windows. Gap flexibility changes the TURNS COLD control from 38 to 843 of 5,000. | R18 schedule specifying locations, lengths and keys independently of proposed words. R03 remains blocked. |
 
 R17/R18 remain primary; R03 missing original seven-rune constraint sequence. All recent results are specific to tested hypotheses, not proof of unsolvability. No new plaintext.
