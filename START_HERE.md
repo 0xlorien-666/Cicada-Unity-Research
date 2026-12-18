@@ -1,7 +1,11 @@
 # START HERE — current research checkpoint
-Updated 2026-12-18 after the R34 order audit. No verified new LP2 plaintext. User's central premise: Liber Primus may describe distinct reversible operations and coordinate transformations; arrangement may matter before decipherment. Treat this as a working hypothesis.
+Updated 2026-12-19 after the R35 derivative audit. No verified new LP2 plaintext. User's central premise: Liber Primus may describe distinct reversible operations and coordinate transformations; arrangement may matter before decipherment. Treat this as a working hypothesis.
 
-## Latest result · R34
+## Latest result · R35
+
+[Second derivatives and 91](research/2026-12-19-taylor-91.md) and [script](research/r35_derivative.py). Both advance predictions failed. A later fitted Taylor rule uniquely reconstructs the known seven runes without a supplied suffix. Page 39 has another ascending pair across word boundaries. Keep R03 blocked and require independent R17/R18 instructions before interpreting the arithmetic.
+
+## Previous result · R34
 
 [Position-sensitive cofactor](research/2026-12-18-order-sensitive-cofactor.md) and [reproduction script](research/r34_cofactor.py). A fitted derivative test selects the known P A prefix among four R03 alternatives. No new plaintext. Preserve R03's original blocked status. Seek an independent source for the orientation and rule under R17/R18.
 
@@ -20,7 +24,7 @@ Updated 2026-12-18 after the R34 order audit. No verified new LP2 plaintext. Use
 ## Read in order
 1. This file (current position).
 2. AGENTS.md (research rules).
-3. RESEARCH_LEDGER.md (34 threads and reopening conditions).
+3. RESEARCH_LEDGER.md (35 threads and reopening conditions).
 4. MASTER_HANDOFF.md (complete earlier checkpoint with newest addendum).
 5. REPOSITORY_NETWORK.md and external_research/CROSSWALK.md (owned forks and overlapping external work).
 6. Research notes relevant to the next task, not every historical experiment.
