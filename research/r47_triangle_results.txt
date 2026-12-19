@@ -1,0 +1,7 @@
+map B, index0..28 [(), (0, 7), (0, 2), (4, 6), (0, 4), (3, 6), (1, 4), (5, 7), (0, 6), (1, 5), (5, 6), (3, 5), (3, 4), (2, 6), (0, 5), (2, 3), (4, 7), (1, 6), (0, 1), (1, 3), (3, 7), (2, 4), (0, 3), (6, 7), (1, 7), (2, 7), (1, 2), (4, 5), (2, 5)]
+unconditional edge distinct probability shared vertex 0.4444444444444444 triangle closure 0.017094017094017096
+region 0 denominators [11913, 10950] observed Aadj,Atri,Badj,Btri [5178  170 5322  163]
+region 1 denominators [6201, 5692] observed Aadj,Atri,Badj,Btri [2649   84 2754   83]
+region 2 denominators [5712, 5258] observed Aadj,Atri,Badj,Btri [2529   86 2568   80]
+region 3 denominators [87, 71] observed Aadj,Atri,Badj,Btri [38  0 37  3]
+null means [5294.61075  186.99575 5294.2865   186.93775] SD [51.76226651 13.61059264 51.46513303 14.05887175] obs z [-2.25281383 -1.24871491  0.53849079 -1.70267931] upper tails [0.98850287 0.90352412 0.30592352 0.96175956] family positive max tail 0.7353161709572607
