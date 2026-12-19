@@ -1,0 +1,36 @@
+# R38 — Original square operators and high-level transition audit
+2026-12-19. No new verified plaintext. Branch-local continuation of R37.
+
+## Refreshed context and priority
+Reviewed START_HERE, RESEARCH_LEDGER, MASTER_HANDOFF, AGENTS, archive recovery/index, external crosswalk, prior R11/R12/R15/R16/R29 and R31–37 and retrieved earlier conversation context. R11 roots 1729, R15 original magic squares, R01 repeat deficit, source-defined p56 Feoh interruption remain real anchors. R03 original seven-rune constraint sequence remains missing (do not substitute fitted constraints). Earlier reported >200M simple key tests are historical reports, not counted as freshly reproduced. Older Hollow lag-88/215 controls are exploratory and the manuscript-wide scan weakens local significance. R17/R18 source-defined visual address, operator and clock remain primary. R31–37 fitted word/arithmetic models lack independent forward transfer.
+
+## Inputs, conventions and reproduction
+- Public transcription github.com/yo-yo-yo-jbo/cicada_tools pinned 717625c5c742a706149a4aedd4e5e7d4d92fdd71. Paths liber_primus/009_branches/section.json (Roots, p8–14) and liber_primus/013_cuneiform/section.json (p33–39). Rune indices 0..28 in Futhorc order, preserved punctuation for transition test only. Scripts verify SHA-256 of Python canonical json.dumps(sort_keys=True) and solved training bundle (see code). 
+- Original square source scream314/cicada3301 assets/2014/stage07/magicsquares.txt blob 0cff0a94f16a8603443619b6338def411c9f7bd5. Integer matrices copied exactly, calculations over GF(29) unless stated otherwise. Audio sum 7231, each row/column 1033. Wisdom row sum1033, Instruction3301. 
+- Advance plans [deletion/tile](2026-12-19-r38-plan.md), [linear](2026-12-19-r38-linear-plan.md), [eigenspaces](2026-12-19-r38-eigen-plan.md), [transition](2026-12-19-r38-transition-plan.md), [modular feature](2026-12-19-r38-affine-plan.md). Spectral values themselves were noticed retrospectively; sampling plan controls the observed property and broader counterpart, not an independent confirmatory sample.
+- [Square script](r38_square.py), [output](r38_square_results.txt); run python r38_square.py ROOTS_JSON CUNEIFORM_JSON TRANSCRIPTION_REPO_ROOT. Requires NumPy. Training uses solved controls from pinned repo; log likelihood natural-log bigram score. 
+- [Eigen script](r38_eigen.py), [output](r38_eigen_results.txt); NumPy, SymPy.
+- [Transition script](r38_transition.py), [output](r38_transition_results.txt); NumPy, same two JSON arguments. Exact seeds in scripts.
+
+## 1. 1729 – 1680 = 49
+Actual page lengths Roots [255,268,263,273,261,272,137], Cuneiform [214,261,271,238,228,228,240]. Differences [41,7,-8,35,33,44,-103] not a uniform page shift. 241 contiguous seven-row deletions, four axis reversals, 29 constant shifts; max 85/1680 vs 636/1680 circular rotation controls at least as good. Exact planted deletion 1680/1680, 100 changed runes -> 1580. Reject this narrow deletion model. 
+Raw 7x7 tiles 241/234 windows, 8 distinct signed D4 variants, 29 offsets. Best 8/49 and 9/49; 500/500 and 440/500 shuffled column controls match/exceed. Planted 49/49. No raw 7x7 tile with all row/column sums equal mod29. Reject this narrow literal tile model.
+
+## 2. Linear square
+Audio full rank 7 over GF(29). Inverse row/col sum21. Tested 112 models per section, square/inverse, D4, both reading directions, seven starts. Planted exact control recovers original text, score -2.612 vs scrambled -4.823. Roots maximum -4.830, 14/200 shuffled row controls reach/exceed. Cuneiform -4.872, 119/200 reach/exceed. Solved controls -2.647/-2.612. Neither target reaches readable-text calibration. No verified plaintext. Controls test specific models only.
+
+## 3. Eigen relationships
+Wisdom real GF(29) eigenvalues {5,8,18,21,24}, Instruction {3,24,26}, Audio {8,18,24}; characteristic polynomials include irreducible quadratics for latter two. Exact matrix orders 28,56,280. All share 24; Instruction's eigenvector is all-ones (3301 mod29), Wisdom antisymmetric [1,11,0,18,28], Audio symmetric [1,10,20,25,20,10,1]. No cropped projective alignment for left or right 24 or 8 vectors between 5x5 and 7x7. Shared 18 matches only constant mode, as required by 1033 row/column sums. 
+10,000 independent triples of uniform affine modular matrices preserving original row/column sums, both diagonal sums, and half-turn symmetry: all share 24 in 52; A/C share >=3 eigenvalues in 86; both in 6. Correct for retrospective selection of shared eigenvalue: any triple common eigenvalue 863; any triple common plus A/C >=3 in 19. This condition remains exploratory, not a manuscript-wide corrected p-value. Power identities at respective exponents met by 2420,9353,788 of 10000; the exponents themselves are retrospective. Controls are modular, not positive-integer or construction-matched magic squares. No operator selection follows from the spectra. 
+
+## 4. Portable transition constraint
+Pairs within pages only (hyphen/dot break words; line breaks alone not a delimiter; other marks ignored). Roots 9 repeats /1722 pairs and Cuneiform 12/1673. Train each model from one section and evaluate the other: destination-frequency baseline M, marginal+diagonal suppression D, smoothed full row matrix F, full row matrix FD shrunk toward D. Fixed 29 pseudo-observations per row; all fits on train only.
+| direction | M | D | F | FD | FD-D |
+|---|---:|---:|---:|---:|---:|
+| Roots -> Cuneiform | -3.374905 | -3.358717 | -3.475187 | -3.473204 | -0.114487 |
+| Cuneiform -> Roots | -3.374283 | -3.354801 | -3.489258 | -3.482948 | -0.128147 |
+D improves M in both directions, including both within/across word groups. FD loses to D on all 14 pages. Thus global avoidance of repeated symbols transfers; full row-conditional transition estimates tested do not. Estimated diagonal downweight .1528/.2078. The full model may be underpowered; no general mechanistic conclusion.
+Frozen lower-dimensional follow-up (29 pseudo-observations spread over baseline expectations, iterative proportional fitting): difference, sum, and both models lose to D in both directions, respective gains [-.009892,-.006524,-.016485] and [-.011331,-.005709,-.016944]. Not evidence for static additive or reflection transition structure beyond repeat suppression. This is a two-section validation, not a blind independent manuscript sample.
+
+## 5. Direction after high-level review
+Retain repeat suppression as portable nuisance/control baseline. Avoid spending more time generating candidate plaintext from flexible GP projections. The strongest route to a new text claim remains independent evidence of address, operator, direction, and clock from original physical artifacts (R17/R18), calibrated against the known p56/LP1 examples, with one untouched target. Candidates include the large red rune operation versus smaller glyphs, punctuation/clock states, and original artwork orientation, but these are hypotheses, not demonstrated rules. Recover historical R03 ordered constraints if available; no fabricated reconstruction. Fixed rule, planted positive control, neighboring section negative and frozen holdout are required. Negative searches do not establish unsolvability.
