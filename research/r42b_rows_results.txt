@@ -1,0 +1,5 @@
+opening lines per page [12, 12, 9] numeric rows per page [10, 13, 9]
+candidate count 3132 best 6 row summary alternating sum reverse True target next first offset 12
+rotation >= 29 / 31 median/95/max [6.0, 7.0, 7.0]
+permutation >= 4449 / 5000 median/95/max [6.0, 7.0, 10.0]
+plant 32
