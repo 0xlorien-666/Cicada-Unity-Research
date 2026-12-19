@@ -1,0 +1,39 @@
+007_sign_post_cross pages 3 runes 729 repeat 4 eligible 654
+008_spirals pages 5 runes 1145 repeat 6 eligible 1082
+009_branches pages 7 runes 1729 repeat 9 eligible 1583
+010_mobius pages 8 runes 1903 repeat 10 eligible 1743
+011_mayfly pages 4 runes 1021 repeat 11 eligible 932
+012_wing_tree pages 6 runes 1433 repeat 13 eligible 1315
+013_cuneiform pages 7 runes 1680 repeat 12 eligible 1583
+015_hollow pages 2 runes 308 repeat 3 eligible 291
+Total 9183 categories [[4446, 4737], [1961, 3712, 3510], [9035, 148], [7142, 2041], [8798, 385], [159, 362, 8662]]
+section order ['007_sign_post_cross', '008_spirals', '009_branches', '010_mobius', '011_mayfly', '012_wing_tree', '013_cuneiform', '015_hollow']
+F parity gain/rune -0.0021064 wins 1 section gains [-5.940e-04  9.000e-06 -2.123e-03 -3.534e-03 -3.288e-03 -1.526e-03
+ -2.296e-03 -2.538e-03]
+F elapsed gain/rune -0.0028542 wins 2 section gains [-0.004243 -0.00372  -0.000491 -0.007714  0.00197  -0.001766 -0.003156
+  0.001012]
+angle membership gain/rune -0.0005675 wins 2 section gains [-1.252e-03 -2.540e-04 -6.550e-04 -8.210e-04  8.900e-05 -3.000e-04
+ -9.020e-04  3.130e-04]
+separator gain/rune -0.0017234 wins 2 section gains [-0.006316 -0.003741 -0.00208  -0.000663  0.000498  0.000425 -0.00174
+ -0.005041]
+line gain/rune -0.0008367 wins 1 section gains [-5.100e-04 -1.816e-03 -1.199e-03 -5.000e-05 -9.390e-04 -2.411e-03
+  7.370e-04 -1.788e-03]
+angle close elapsed gain/rune -0.0010284 wins 1 section gains [-0.000999 -0.004499  0.000942 -0.000557 -0.002226 -0.00049  -0.000901
+ -0.001018]
+F parity empirical upper 354 500 max-null upper 500 500
+F elapsed empirical upper 168 500 max-null upper 500 500
+angle membership empirical upper 256 500 max-null upper 309 500
+separator empirical upper 294 500 max-null upper 500 500
+line empirical upper 165 500 max-null upper 449 500
+angle close elapsed empirical upper 71 500 max-null upper 482 500
+max-null 95% 0.00017260390671364488 observed max -0.0005675050625883699
+plant parity gain 0.11504402303796656 wins 8 max-null upper 0 500
+known control 000_a_warning raw (5, 183) decoded (5, 183) interrupts 0 F raw/decoded 1 3 marked runes 20
+known control 001_welcome raw (16, 513) decoded (20, 513) interrupts 11 F raw/decoded 25 11 marked runes 43
+known control 002_some_wisdom raw (7, 156) decoded (7, 156) interrupts 0 F raw/decoded 5 5 marked runes 17
+known control 003_a_koan raw (14, 774) decoded (14, 774) interrupts 0 F raw/decoded 25 13 marked runes 17
+known control 004_the_loss_of_divinity raw (18, 751) decoded (18, 751) interrupts 0 F raw/decoded 8 8 marked runes 68
+known control 005_a_koan raw (9, 317) decoded (5, 317) interrupts 2 F raw/decoded 5 2 marked runes 5
+known control 006_an_instruction raw (3, 88) decoded (3, 88) interrupts 0 F raw/decoded 2 2 marked runes 19
+known control 016_an_end raw (2, 84) decoded (3, 84) interrupts 1 F raw/decoded 5 1 marked runes 5
+known control 017_parable raw (1, 94) decoded (1, 94) interrupts 0 F raw/decoded 3 3 marked runes 7
