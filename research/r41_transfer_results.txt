@@ -1,0 +1,12 @@
+full LP2 unsolved within-page pairs 12901 repeats 86
+007_sign_post_cross train 12175 test 726 repeats 4 diag weight 0.190546 D-M, F-D, FD-D [ 0.0191641 -0.0290404 -0.0283967] phase gains [np.float64(-0.0021018), np.float64(-0.0005754), np.float64(-0.0026401)] FD-D pages 0 3
+008_spirals train 11761 test 1140 repeats 6 diag weight 0.19242 D-M, F-D, FD-D [ 0.0195113 -0.0325182 -0.0319358] phase gains [np.float64(0.0003755), np.float64(-0.0050917), np.float64(-0.00472)] FD-D pages 0 5
+009_branches train 11179 test 1722 repeats 9 diag weight 0.194996 D-M, F-D, FD-D [ 0.0196244 -0.0298113 -0.0291239] phase gains [np.float64(-0.0026039), np.float64(-0.0005195), np.float64(-0.0030832)] FD-D pages 0 7
+010_mobius train 11006 test 1895 repeats 10 diag weight 0.195626 D-M, F-D, FD-D [ 0.0195854 -0.0253473 -0.0249688] phase gains [np.float64(-0.0005346), np.float64(-0.0011219), np.float64(-0.0016794)] FD-D pages 2 8
+011_mayfly train 11884 test 1017 repeats 11 diag weight 0.178603 D-M, F-D, FD-D [ 0.0101268 -0.030519  -0.0320188] phase gains [np.float64(-0.0024731), np.float64(-0.0047545), np.float64(-0.0072308)] FD-D pages 0 4
+012_wing_tree train 11474 test 1427 repeats 13 diag weight 0.180014 D-M, F-D, FD-D [ 0.0130552 -0.0231739 -0.0268237] phase gains [np.float64(-0.003085), np.float64(0.0005374), np.float64(-0.0025284)] FD-D pages 1 6
+013_cuneiform train 11228 test 1673 repeats 12 diag weight 0.186469 D-M, F-D, FD-D [ 0.0163826 -0.0281496 -0.0305988] phase gains [np.float64(0.0006941), np.float64(-0.0007227), np.float64(-2.98e-05)] FD-D pages 0 7
+014_spiral_branches train 9906 test 2995 repeats 18 diag weight 0.194418 D-M, F-D, FD-D [ 0.0183294 -0.0343408 -0.0352651] phase gains [np.float64(-0.0006825), np.float64(-0.0024361), np.float64(-0.0031166)] FD-D pages 1 13
+014 within pairs 2328 repeats 14 D-M 0.01830011677138494
+014 across pairs 667 repeats 4 D-M 0.018431534309800213
+015_hollow train 12595 test 306 repeats 3 diag weight 0.186401 D-M, F-D, FD-D [ 0.0119066 -0.0242529 -0.02544  ] phase gains [np.float64(0.0042307), np.float64(-0.0017362), np.float64(0.0023991)] FD-D pages 0 2
