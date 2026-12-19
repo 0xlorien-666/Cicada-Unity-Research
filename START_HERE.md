@@ -1,7 +1,11 @@
 # START HERE — current research checkpoint
-Updated 2026-12-19 after the R42 numeric address and row tests. No verified new LP2 plaintext. User's central premise: Liber Primus may describe distinct reversible operations and coordinate transformations; arrangement may matter before decipherment. Treat this as a working hypothesis.
+Updated 2026-12-19 after R43 inventory/order and cubic swap syndrome. No verified new LP2 plaintext. User's central premise: Liber Primus may describe distinct reversible operations and coordinate transformations; arrangement may matter before decipherment. Treat this as a working hypothesis.
 
-## Latest result · R42
+## Latest result · R43
+
+[Inventory/order/swap syndrome](research/2026-12-19-r43-inventory-order-syndrome.md), [inventory](research/r43_inventory.py), [source gate](research/r43d_source.py), [cubic](research/r43f_cubic.py). Historical sums111/419 give684 distinct inventories; oracle index×GP gives1. R03 131040 origin still absent. Known44/44 seven-rune groups uniquely ordered with supplied W/G/V and inventory. 1031-bit opening order capacity is ordinary in rotations; tag rank framing and literal checksum channels fail. Three positional moments W,V,U recover i+j and ij from single unequal swap syndrome, exact roots, 2610/2610 planted across opening/known controls; reject15083/15083 tested disjoint double swaps. No independent original-moment source and no verified plaintext. R17/R18 priority: source-specified integral/derivative moment channel; no retuning on target.
+
+## Previous result · R42
 
 [Numeric addresses and rows](research/2026-12-19-r42-numeric-addresses-and-rows.md), [R42 script](research/r42_numeric.py), [R42b](research/r42b_rows.py). P49/50/51 numbers80/104/72, 256−158=2×49 and 104+158=262. Literal group address invalid (96/158 distinct), p0 complement174 not158. 7×7 corner mask and audio residue map negative with rotation controls; five base60 quotients not informative under fixed address/length rule. 32 numeric rows vs 33 opening lines exact count; 3132 row-boundary summary candidates best6/32 ordinary. C1 external prior audit resolved six disputed bytes. No new plaintext. R17/R18 remain primary; R03 ledger absent.
 
