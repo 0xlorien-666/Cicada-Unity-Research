@@ -138,4 +138,6 @@ Every new experiment must cite the nearest IDs and say what new evidence or meth
 | R36 | EXPLORATORY / NEGATIVE TRANSFER | [Line joins](research/2026-12-19-line-joins.md): red numeral offsets 99,91,57 reproduce the two known R35 locations and divisor under fitted roles. Neighboring extrapolations fail. | Independent address and direction rule from R17/R18. |
 | R37 | EXPLORATORY / NEGATIVE TRANSFER | [Red markers and Feoh](research/2026-12-19-red-markers-and-feoh.md): 553 numbered runes, F counts odd at 7/7 joins. Reflection, translation and four alternating switch tests fail. | Independent phase action with a held-out target. |
 
+| R38 | ESTABLISHED TRANSFER OF R01 BASELINE / NEGATIVE FOR TESTED OPERATORS | [Square and transition audit](research/2026-12-19-r38-square-transition-audit.md): 49-rune deletion, tile and 112 linear models per section fail; three squares share 24 mod29 but no matched eigenspaces. Diagonal suppression improves held-out log score in both directions; full transitions lose all 14 pages, low-dimensional sum/difference fail. | Retain portable repeat suppression baseline; require independent R17/R18 address/operation/clock. |
+
 R17/R18 remain primary; R03 missing original seven-rune constraint sequence. All recent results are specific to tested hypotheses, not proof of unsolvability. No new plaintext.
