@@ -1,7 +1,11 @@
 # START HERE — current research checkpoint
-Updated 2026-12-19 after the R39 marked-clock and state transition audit. No verified new LP2 plaintext. User's central premise: Liber Primus may describe distinct reversible operations and coordinate transformations; arrangement may matter before decipherment. Treat this as a working hypothesis.
+Updated 2026-12-19 after the R40 raster cap audit. No verified new LP2 plaintext. User's central premise: Liber Primus may describe distinct reversible operations and coordinate transformations; arrangement may matter before decipherment. Treat this as a working hypothesis.
 
-## Latest result · R39
+## Latest result · R40
+
+[Original raster cap geometry and operator identifiability](research/2026-12-19-r40-raster-cap-operators.md), [geometry script](research/r40_geometry.py), [follow-up](research/r40_followup.py). All 25 historical caps across22 verified source scans recovered and visually matched, including p40 original image; 23 heights496–500, repeated glyph orientation consistent9/9, ordinary three-line typography predicts19/21 held-out heights. LP1 opening height explained by line spacing; p57 enlarged same P glyph vs p3, no operator claim. Ac caps LP1 internal13/15 IoU .993 yet Vigenere vs identity; type/orientation alone cannot specify universal family. Hollow Ac mask matches both, two/three-rune prefix unsupported. Margin-fold p8/p54 negative; source014 JSON still missing. R17 source registration improved; R18 needs independent smaller-symbol/address/clock prediction, R03 blocked.
+
+## Previous result · R39
 
 [Source-state transitions and marked-clock calibration](research/2026-12-19-r39-marked-clock-transfer.md), [conditional script](research/r39_conditional.py), [clock script](research/r39_clock.py). 9,183 eligible pairs, eight sections: all six state-conditioned nonzero modular-difference models lose held-out to pooled model; planted state effect detected. Known clock examples consume marked runes; omit/hold/reset variants break agreement with reference. Hollow p56-continuation at index84 and reverse order fails rotation comparison. Actual p56 trainer ranks wrong mask first (79/85 vs exact mask8 85/85 second); preserve calibration caveat. Section014 not fetched. R17/R18 independent glyph coordinates/operator still priority, R03 blocked.
 
