@@ -1,7 +1,11 @@
 # START HERE — current research checkpoint
-Updated 2026-12-19 after the R41 recovered-section and 158 audit. No verified new LP2 plaintext. User's central premise: Liber Primus may describe distinct reversible operations and coordinate transformations; arrangement may matter before decipherment. Treat this as a working hypothesis.
+Updated 2026-12-19 after the R42 numeric address and row tests. No verified new LP2 plaintext. User's central premise: Liber Primus may describe distinct reversible operations and coordinate transformations; arrangement may matter before decipherment. Treat this as a working hypothesis.
 
-## Latest result · R41
+## Latest result · R42
+
+[Numeric addresses and rows](research/2026-12-19-r42-numeric-addresses-and-rows.md), [R42 script](research/r42_numeric.py), [R42b](research/r42b_rows.py). P49/50/51 numbers80/104/72, 256−158=2×49 and 104+158=262. Literal group address invalid (96/158 distinct), p0 complement174 not158. 7×7 corner mask and audio residue map negative with rotation controls; five base60 quotients not informative under fixed address/length rule. 32 numeric rows vs 33 opening lines exact count; 3132 row-boundary summary candidates best6/32 ordinary. C1 external prior audit resolved six disputed bytes. No new plaintext. R17/R18 remain primary; R03 ledger absent.
+
+## Previous result · R41
 
 [Complete section transfer and 158 correspondence](research/2026-12-19-r41-158-and-complete-transfer.md), [conditional](research/r41_conditional.py), [transfer](research/r41_transfer.py), [heading](research/r41_heading.py), [158 alignment](research/r41_tag158.py). Source014 restored as liber_primus/014_spiral_branches/section.json; all58 LP2 pages match R37 canonical hash. R39 six state models lose on new-to-pass 014 holdout, repeat suppression transfers nine/nine. Known cap-plus-small-rune cumulative models 0 exact/4; best10/115 degenerate zero. P49+51=158 runes, opening continuous158 groups (75–82 matched); 406 summary-offset candidates best15/158 ordinary under rotations, four word Caesar shifts negative. Preserve count as exploratory interface, not plaintext. R17/R18 independent rule still primary, R03 ordered constraint sequence missing.
 
