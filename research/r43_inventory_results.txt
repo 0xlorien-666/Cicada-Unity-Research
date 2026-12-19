@@ -1,0 +1,33 @@
+input 000_a_warning 56dd239e9b97477d662a29098f0c3d751ac637b4 8a47614e0afe135437aa36c4bfb1127f0d23f4c9ecde63c07247948c20e83fa8
+input 001_welcome 51c53bdd4370ac769c8861321fa613d19e475028 bfb44f76bbd9f561277bb9dffd8ad46a3272042c75d6763b7cbef6f7a1879dae
+input 002_some_wisdom c895e63c9ada3fac2929e328b7917538f3e6bc08 f7341bb871310e220c4db04337ab1202d9a40e591d5c478f87540a2186265c4c
+input 003_a_koan 51734b79fd793318ee94a9102d912c77adaa9edc 4dd074a0108c06d1037e5cad6cb4bcf83358def3220a3821c8ef0d4522c01969
+input 004_the_loss_of_divinity dae2011219c76023326c62e8404ebcb89e618d2e f997ebfcdbbe45d9ff508e0f501d2d82215ae6502276405f8656d11b43ec8cc2
+input 005_a_koan 20b0c1086adbe5758af1dc7b8af04b0b410fc7f0 71e7aeca4cc026bb8c111e9c8a16befa1d70af195b71fe548544571a990a96bf
+input 006_an_instruction a503d60ebf39540d09bda439cfead92b5ed45e35 0c9387219f3ed2334863d551d7f8c6ed6661bb0719b402df00eaa5c60cef6a95
+input 007_sign_post_cross 4f4df09248f83d14687da828e802b5767146ac97 73482bc8e6c673bfabd8a0b4ca571dff602a20eeb08dbd1dca9df209a252cd73
+input 016_an_end 0a4ce6b2688360ca6b6a58a47488edf13987963f 7a9469c823127490fbdf036a638d085689b51837f2efc6f7491d54a6e1304c3f
+input 017_parable 8d198f9407c29647ea9a789850c910037377a82c dfd2297554e399c2131b003537e1613109495af969d7c427da5bd2ae3dde5455
+positions1-based 377..383 target checks 111 419 adjacent convention shifted 103 389
+ordered all 7387590
+distinct sets all 1560780 dual target sets 684 ordered distinct 3447360 ordered non-distinct 3940230
+third check index squared target 2315 sets 6 ordered 30240 matches 131040 False
+third check GP squared target 34735 sets 3 ordered 15120 matches 131040 False
+third check index*GP target 8951 sets 1 ordered 5040 matches 131040 False
+third check index cubes target 51627 sets 1 ordered 5040 matches 131040 False
+third check GP cubes target 3088763 sets 1 ordered 5040 matches 131040 False
+third check sorted gap squared target 155 sets 13 ordered 65520 matches 131040 False
+groups 000_a_warning all7 3 distinct7 1 dual {'n': 1, 'unique': 0, 'median': 2583.0, 'max': 2583} triple {'n': 1, 'unique': 0, 'median': 12.0, 'max': 12} five {'n': 1, 'unique': 1, 'median': 1.0, 'max': 1}
+groups 001_welcome all7 8 distinct7 4 dual {'n': 4, 'unique': 0, 'median': 733.5, 'max': 2476} triple {'n': 4, 'unique': 0, 'median': 4.5, 'max': 8} five {'n': 4, 'unique': 4, 'median': 1.0, 'max': 1}
+groups 002_some_wisdom all7 3 distinct7 0 dual none triple none five none
+groups 003_a_koan all7 10 distinct7 1 dual {'n': 1, 'unique': 0, 'median': 1024.0, 'max': 1024} triple {'n': 1, 'unique': 0, 'median': 5.0, 'max': 5} five {'n': 1, 'unique': 1, 'median': 1.0, 'max': 1}
+groups 004_the_loss_of_divinity all7 10 distinct7 3 dual {'n': 3, 'unique': 0, 'median': 892.0, 'max': 1973} triple {'n': 3, 'unique': 0, 'median': 10.0, 'max': 27} five {'n': 3, 'unique': 3, 'median': 1.0, 'max': 1}
+groups 005_a_koan all7 5 distinct7 3 dual {'n': 3, 'unique': 0, 'median': 733.0, 'max': 2716} triple {'n': 3, 'unique': 0, 'median': 5.0, 'max': 13} five {'n': 3, 'unique': 3, 'median': 1.0, 'max': 1}
+groups 006_an_instruction all7 1 distinct7 1 dual {'n': 1, 'unique': 0, 'median': 2840.0, 'max': 2840} triple {'n': 1, 'unique': 0, 'median': 20.0, 'max': 20} five {'n': 1, 'unique': 1, 'median': 1.0, 'max': 1}
+groups 007_sign_post_cross all7 17 distinct7 12 dual {'n': 12, 'unique': 0, 'median': 1036.5, 'max': 2939} triple {'n': 12, 'unique': 0, 'median': 7.5, 'max': 34} five {'n': 12, 'unique': 12, 'median': 1.0, 'max': 1}
+groups 016_an_end all7 1 distinct7 1 dual {'n': 1, 'unique': 0, 'median': 2476.0, 'max': 2476} triple {'n': 1, 'unique': 0, 'median': 9.0, 'max': 9} five {'n': 1, 'unique': 1, 'median': 1.0, 'max': 1}
+groups 017_parable all7 3 distinct7 1 dual {'n': 1, 'unique': 0, 'median': 109.0, 'max': 109} triple {'n': 1, 'unique': 0, 'median': 2.0, 'max': 2} five {'n': 1, 'unique': 1, 'median': 1.0, 'max': 1}
+global dual distinct keys 4184 unique sets 307 of 1560780 max bucket 3111
+global triple distinct keys 343818 unique sets 113516 of 1560780 max bucket 47
+global four distinct keys 1497465 unique sets 1438790 of 1560780 max bucket 7
+global five distinct keys 1559458 unique sets 1558138 of 1560780 max bucket 3
