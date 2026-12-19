@@ -1,0 +1,49 @@
+geometry 5 base rank GF/Q 7 7 moment rank additions [(1, 1), (1, 3), (2, 2), (3, 1), (2, 4), (4, 2)]
+supports examined by cell weight 5 [0, 1, 12, 12, 66, 66, 220, 220, 495]
+code 5 appended 0 ambiguous supports GF29 [0, 0, 0, 0, 2, 2, 20, 20, 90] Q [0, 0, 0, 0, 2, 2, 20, 20, 90]
+min weight 5 0 GF 4
+min weight 5 0 Q 4
+integer witness support/value 5 0 [(0, 1, -1), (0, 3, 1), (4, 1, 1), (4, 3, -1)]
+code 5 appended 1 ambiguous supports GF29 [0, 0, 0, 0, 0, 0, 0, 0, 1] Q [0, 0, 0, 0, 0, 0, 0, 0, 1]
+min weight 5 1 GF 8
+min weight 5 1 Q 8
+integer witness support/value 5 1 [(0, 1, 1), (0, 3, -1), (1, 0, -1), (1, 4, 1), (3, 0, 1), (3, 4, -1), (4, 1, -1), (4, 3, 1)]
+code 5 appended 2 ambiguous supports GF29 [0, 0, 0, 0, 0, 0, 0, 0, 0] Q [0, 0, 0, 0, 0, 0, 0, 0, 0]
+min weight 5 2 GF >8
+min weight 5 2 Q >8
+code 5 appended 3 ambiguous supports GF29 [0, 0, 0, 0, 0, 0, 0, 0, 0] Q [0, 0, 0, 0, 0, 0, 0, 0, 0]
+min weight 5 3 GF >8
+min weight 5 3 Q >8
+code 5 appended 4 ambiguous supports GF29 [0, 0, 0, 0, 0, 0, 0, 0, 0] Q [0, 0, 0, 0, 0, 0, 0, 0, 0]
+min weight 5 4 GF >8
+min weight 5 4 Q >8
+geometry 7 base rank GF/Q 9 9 moment rank additions [(1, 1), (1, 3), (2, 2), (3, 1), (1, 5), (2, 4), (3, 3), (4, 2), (5, 1), (2, 6), (3, 5), (4, 4), (5, 3), (6, 2), (4, 6), (6, 4)]
+supports examined by cell weight 7 [0, 1, 24, 24, 276, 276, 2024, 2024, 10626]
+code 7 appended 0 ambiguous supports GF29 [0, 0, 0, 0, 6, 6, 132, 132, 1398] Q [0, 0, 0, 0, 6, 6, 132, 132, 1398]
+min weight 7 0 GF 4
+min weight 7 0 Q 4
+integer witness support/value 7 0 [(0, 1, -1), (0, 5, 1), (6, 1, 1), (6, 5, -1)]
+code 7 appended 1 ambiguous supports GF29 [0, 0, 0, 0, 0, 0, 0, 0, 15] Q [0, 0, 0, 0, 0, 0, 0, 0, 15]
+min weight 7 1 GF 8
+min weight 7 1 Q 8
+integer witness support/value 7 1 [(0, 1, -1), (0, 2, 2), (0, 4, -2), (0, 5, 1), (6, 1, 1), (6, 2, -2), (6, 4, 2), (6, 5, -1)]
+code 7 appended 2 ambiguous supports GF29 [0, 0, 0, 0, 0, 0, 0, 0, 3] Q [0, 0, 0, 0, 0, 0, 0, 0, 3]
+min weight 7 2 GF 8
+min weight 7 2 Q 8
+integer witness support/value 7 2 [(0, 1, 1), (0, 5, -1), (2, 1, -3), (2, 5, 3), (4, 1, 3), (4, 5, -3), (6, 1, -1), (6, 5, 1)]
+code 7 appended 3 ambiguous supports GF29 [0, 0, 0, 0, 0, 0, 0, 0, 3] Q [0, 0, 0, 0, 0, 0, 0, 0, 3]
+min weight 7 3 GF 8
+min weight 7 3 Q 8
+integer witness support/value 7 3 [(0, 1, 1), (0, 5, -1), (2, 1, -3), (2, 5, 3), (4, 1, 3), (4, 5, -3), (6, 1, -1), (6, 5, 1)]
+code 7 appended 4 ambiguous supports GF29 [0, 0, 0, 0, 0, 0, 0, 0, 0] Q [0, 0, 0, 0, 0, 0, 0, 0, 0]
+min weight 7 4 GF >8
+min weight 7 4 Q >8
+artifact instruction S 3301 moment vector [-2528, -25700, 69896, -2900, 234896, 242432] reconstruct exact 25
+artifact instruction rectangle plants exact 10
+artifact audio S 1033 moment vector [10010, 57542, 112822, 41390, 393350, 752110, 99650, 735646, 263630, 5897662, -28510, 4712566, -121918, 5763502, 36047686, 36223750] reconstruct exact 49
+artifact audio rectangle plants exact 30
+artifact wisdom S 1033 moment vector [2146, 9226, 19798, 5134, 69622, 66862] reconstruct exact 25
+artifact wisdom rectangle plants exact 10
+p15 moment register candidates 32480 best 6 rep 0 D4 5 scale 16 offset 10 identity best 2
+p15 null >= 368 /2000; median/95/max [5.0, 6.0, 7.0]
+p15 plant 16
