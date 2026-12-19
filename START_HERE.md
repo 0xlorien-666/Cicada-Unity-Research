@@ -1,7 +1,11 @@
 # START HERE — current research checkpoint
-Updated 2026-12-19 after R43 inventory/order and cubic swap syndrome. No verified new LP2 plaintext. User's central premise: Liber Primus may describe distinct reversible operations and coordinate transformations; arrangement may matter before decipherment. Treat this as a working hypothesis.
+Updated 2026-12-19 after R44 square constraint code and core recovery. No verified new LP2 plaintext. User's central premise: Liber Primus may describe distinct reversible operations and coordinate transformations; arrangement may matter before decipherment. Treat this as a working hypothesis.
 
-## Latest result · R43
+## Latest result · R44
+
+[Square constraint code and core recovery](research/2026-12-19-r44-square-code-and-core-recovery.md), [compression](research/r44_square.py), [erasure](research/r44b_erasure.py), [p33](research/r44c_transfer.py), [holdout](research/r44d_transfer.py). Original n5/n7/n5 source degrees6/16/6; exact withheld19/33/19, mixed derivative integrates original. All three central3×3 cores recovered from outside and S, all one to three erased cells unique, only two/six ambiguous four-cell rectangles; exact correction of198 single errors. P15 16-entry size match only, literal affine negative. p33 GP++ unknown-S weak conditional max p=.041 but fixed44-page transfer p=.191, no support. Source-square algebra valid, independent LP2 constraints and plaintext absent. R17/R18 source-defined rule, R03 ledger still missing.
+
+## Previous result · R43
 
 [Inventory/order/swap syndrome](research/2026-12-19-r43-inventory-order-syndrome.md), [inventory](research/r43_inventory.py), [source gate](research/r43d_source.py), [cubic](research/r43f_cubic.py). Historical sums111/419 give684 distinct inventories; oracle index×GP gives1. R03 131040 origin still absent. Known44/44 seven-rune groups uniquely ordered with supplied W/G/V and inventory. 1031-bit opening order capacity is ordinary in rotations; tag rank framing and literal checksum channels fail. Three positional moments W,V,U recover i+j and ij from single unequal swap syndrome, exact roots, 2610/2610 planted across opening/known controls; reject15083/15083 tested disjoint double swaps. No independent original-moment source and no verified plaintext. R17/R18 priority: source-specified integral/derivative moment channel; no retuning on target.
 
