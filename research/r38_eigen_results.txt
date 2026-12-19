@@ -1,0 +1,21 @@
+Wisdom (1, [(lambda + 5, 1), (lambda + 8, 1), (lambda + 11, 1), (lambda - 8, 1), (lambda - 5, 1)]) order 28
+Instruction (1, [(lambda + 3, 1), (lambda + 5, 1), (lambda - 3, 1), (lambda**2 - 3, 1)]) order 56
+Audio (1, [(lambda + 5, 1), (lambda + 11, 1), (lambda - 8, 1), (lambda**2 + 8*lambda + 8, 1), (lambda**2 - 5*lambda - 13, 1)]) order 280
+8 right [ 1 24  8 24  1] [ 1 14  7  0 22 15 28] crop match False
+8 left [ 1  5 17  5  1] [ 1  8 26  0  3 21 28] crop match False
+18 right [1 1 1 1 1] [1 1 1 1 1 1 1] crop match True
+18 left [1 1 1 1 1] [1 1 1 1 1 1 1] crop match True
+24 right [ 1 11  0 18 28] [ 1 10 20 25 20 10  1] crop match False
+24 left [ 0  1  0 28  0] [ 1 23 21 26 21 23  1] crop match False
+eigenvalues [[5, 8, 18, 21, 24], [3, 24, 26], [8, 18, 24]]
+24 parity Wisdom [1, 11, 0, 18, 28] even False odd True
+24 parity Instruction [1, 1, 1, 1, 1] even True odd False
+24 parity Audio [1, 10, 20, 25, 20, 10, 1] even True odd False
+affine free variables 5 6
+affine free variables 5 6
+affine free variables 7 16
+counts all24, A/C shared>=3, both 52 86 6 10000
+retrospective any common, pair and any common 863 19 10000
+power identity controls Wisdom 28 2420 10000
+power identity controls Instruction 56 9353 10000
+power identity controls Audio 280 788 10000
