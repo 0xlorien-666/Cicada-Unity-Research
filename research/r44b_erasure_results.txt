@@ -1,0 +1,30 @@
+size 5 erasures 1 patterns 25 ambiguous Q/GF29 [0, 0]
+size 5 erasures 2 patterns 300 ambiguous Q/GF29 [0, 0]
+size 5 erasures 3 patterns 2300 ambiguous Q/GF29 [0, 0]
+size 5 erasures 4 patterns 12650 ambiguous Q/GF29 [2, 2]
+all ambiguous support rectangles [[[0, 4], [1, 3]], [[1, 3], [0, 4]]]
+size 7 erasures 1 patterns 49 ambiguous Q/GF29 [0, 0]
+size 7 erasures 2 patterns 1176 ambiguous Q/GF29 [0, 0]
+size 7 erasures 3 patterns 18424 ambiguous Q/GF29 [0, 0]
+size 7 erasures 4 patterns 211876 ambiguous Q/GF29 [6, 6]
+all ambiguous support rectangles [[[0, 6], [1, 5]], [[0, 6], [2, 4]], [[1, 5], [0, 6]], [[1, 5], [2, 4]], [[2, 4], [0, 6]], [[2, 4], [1, 5]]]
+instruction center3 erased 9 free Q/GF29 0 0 exact recovered 9
+reconstructed core [[812, 934, 280], [620, 809, 620], [280, 934, 812]]
+instruction center cross erased 9 free Q/GF29 0 0 exact recovered 9
+instruction outer ring erased 16 free Q/GF29 2 2 exact recovered 0
+instruction single +/-1 errors exact 50
+audio center3 erased 9 free Q/GF29 0 0 exact recovered 9
+reconstructed core [[121, 114, 72], [270, 331, 270], [72, 114, 121]]
+audio center cross erased 13 free Q/GF29 0 0 exact recovered 13
+audio outer ring erased 24 free Q/GF29 4 4 exact recovered 0
+audio center5 erased 25 free Q/GF29 6 6 exact recovered 0
+center5 six supplied, remaining erased 19 exact 19
+audio single +/-1 errors exact 98
+wisdom center3 erased 9 free Q/GF29 0 0 exact recovered 9
+reconstructed core [[199, 130, 320], [245, 91, 245], [320, 130, 199]]
+wisdom center cross erased 9 free Q/GF29 0 0 exact recovered 9
+wisdom outer ring erased 16 free Q/GF29 2 2 exact recovered 0
+wisdom single +/-1 errors exact 50
+instruction explicit core residuals r,R,C,D1,D2 2026 2049 2677 2433 1369 center numerator 2427 center 809
+audio explicit core residuals r,R,C,D1,D2 307 871 559 573 475 center numerator 993 center 331
+wisdom explicit core residuals r,R,C,D1,D2 649 581 351 489 731 center numerator 273 center 91
