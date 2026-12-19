@@ -1,0 +1,28 @@
+001_welcome page 0 cap local1 1 cap index 1 marked runes 7 body count 29 skips 0 start clock 7 known offset checksum 385
+001_welcome page 1 cap local1 144 cap index 17 marked runes 6 body count 29 skips 1 start clock 393 known offset checksum 345
+005_a_koan page 0 cap local1 1 cap index 24 marked runes 5 body count 29 skips 0 start clock 5 known offset checksum 239
+016_an_end page 0 cap local1 1 cap index 25 marked runes 5 body count 29 skips 0 start clock 5 known offset checksum 417
+models 20 distinct pooled vectors 19 noninterrupt counts [29, 28, 29, 29] total 115
+('direct', 'idx', 'none') matches [0, 0, 0, 0] pooled 0
+('direct', 'GP', 'none') matches [0, 0, 2, 1] pooled 3
+('add', 'idx', 'zero') matches [1, 1, 1, 0] pooled 3
+('add', 'idx', 'idx') matches [1, 1, 0, 1] pooled 3
+('add', 'idx', 'GP') matches [1, 0, 1, 1] pooled 3
+('add', 'GP', 'zero') matches [0, 0, 0, 0] pooled 0
+('add', 'GP', 'idx') matches [1, 1, 2, 0] pooled 4
+('add', 'GP', 'GP') matches [1, 1, 0, 1] pooled 3
+('sub', 'idx', 'zero') matches [0, 3, 1, 1] pooled 5
+('sub', 'idx', 'idx') matches [2, 1, 1, 1] pooled 5
+('sub', 'idx', 'GP') matches [4, 0, 2, 1] pooled 7
+('sub', 'GP', 'zero') matches [0, 1, 0, 0] pooled 1
+('sub', 'GP', 'idx') matches [0, 1, 1, 1] pooled 3
+('sub', 'GP', 'GP') matches [1, 2, 1, 0] pooled 4
+('mul', 'idx', 'zero') matches [0, 0, 9, 1] pooled 10
+('mul', 'idx', 'idx') matches [0, 0, 0, 1] pooled 1
+('mul', 'idx', 'GP') matches [1, 0, 0, 2] pooled 3
+('mul', 'GP', 'zero') matches [0, 0, 9, 1] pooled 10
+('mul', 'GP', 'idx') matches [2, 0, 3, 0] pooled 5
+('mul', 'GP', 'GP') matches [2, 3, 0, 3] pooled 8
+best pooled 10 115 best labels [('mul', 'idx', 'zero'), ('mul', 'GP', 'zero')] exact vectors per sample [0, 0, 0, 0]
+header-shuffle max median/95/max [10. 10. 14.] upper 5000 5000
+plant perfect pooled models [('add', 'idx', 'idx')] best 115 115
