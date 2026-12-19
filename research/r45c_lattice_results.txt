@@ -1,0 +1,8 @@
+brute-force solver validation 30 systems mod4/8
+H image log2 size 70 pivot moduli [256, 256, 256, 256, 256, 256, 256, 128, 128]
+literal moments image log2 130 conditional moment log2 60 possible fraction 3.3881317890172014e-21 log2 probability -68 pivot moduli [256, 256, 256, 256, 256, 256, 256, 128, 128, 128, 64, 64, 64, 32, 16, 16, 16, 8, 8, 8, 8, 8, 2, 2, 2]
+tag feasible rows, reversed rows, cols, reversed cols [0, 0, 0, 0] out of16 each
+null feasible 0 /10000 expected feasible per64 frame 2.168404344971009e-19 source audio plant exact
+orbit-normalized moments image log2 146 conditional moment log2 76 possible fraction 2.220446049250313e-16 log2 probability -52 pivot moduli [256, 256, 256, 256, 256, 256, 256, 256, 128, 128, 128, 128, 128, 64, 32, 32, 32, 16, 16, 16, 16, 16, 4, 4, 4]
+tag feasible rows, reversed rows, cols, reversed cols [0, 0, 0, 0] out of16 each
+null feasible 0 /10000 expected feasible per64 frame 1.4210854715202004e-14 source audio plant exact
