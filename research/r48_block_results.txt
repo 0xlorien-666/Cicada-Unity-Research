@@ -1,0 +1,13 @@
+known source lengths [184, 515, 157, 778, 755, 319, 89, 85, 95] total 2977
+rank block length, Feoh count 280 11
+vertical pairs / gated 252 84 obs direct/mirror/gate [ 0.01604815 -0.01240745  0.00522004] rotation mean [-0.00732814 -0.03402657 -0.00732814] tails [0.08183738 0.10084477 0.36958817] 2-map family 0.1420274551214361
+planted GP-difference score 0.03120011107945088 uniform score -0.03553264832784106
+Fibonacci Q orbit census Counter({14: 58, 7: 4, 1: 1})
+plant exact decode 94 orbit unchanged 47 bigram planted raw/enc/dec -2.6399909858966417 -3.820338186517485 -2.6399909858966417
+known p56/p57 orbit scores [np.float64(0.2000292762168436), np.float64(0.19403817886676017)] bigram scores [np.float64(-2.700669652243612), np.float64(-2.6356131788215746)]
+origin 9 pairs 947 orbit score -0.24860543076580602 label null mean -0.20719953357736612 p upper 0.9450137465633591 raw bigram -3.831842037461238 Q +/- [np.float64(-3.8049067948392286), np.float64(-3.8092254061706776)]
+half bigram [[np.float64(-3.7973191635276216), np.float64(-3.8131054861934595)], [np.float64(-3.8204302849005956), np.float64(-3.799340356944461)]]
+origin 20 pairs 941 orbit score -0.19705864026230765 label null mean -0.2074191177872345 p upper 0.3301674581354661 raw bigram -3.8323739774609638 Q +/- [np.float64(-3.800103313705343), np.float64(-3.8221508364378596)]
+half bigram [[np.float64(-3.808190466908835), np.float64(-3.7916179860803725)], [np.float64(-3.8548810380167846), np.float64(-3.7899045231636697)]]
+source whole 7-rune words 216 W1102 1 [('007_sign_post_cross', 377)]
+word null mean 0.207 at least observed 0.18395401149712573 any hit 0.18395401149712573

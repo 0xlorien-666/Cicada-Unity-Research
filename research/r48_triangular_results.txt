@@ -1,0 +1,9 @@
+counts W7, W21, W7 at left,center,right +W21 [15  2  0  0  0] denominators 12626 11856
+opening target [13, 24, 22, 2, 4, 21, 25] W grouped [1156, 1102, 790]
+W7 locations [[1, 115], [5, 235], [8, 10], [8, 230], [16, 252], [17, 20], [20, 200], [23, 160], [27, 151], [33, 32], [34, 192], [40, 33], [43, 142], [44, 63], [45, 162]]
+W21 plus W7 locations []
+page-local seven-words 214 W7 [[1, 115]]
+null means [1.18585e+01 3.92450e+00 6.25000e-03 5.50000e-03 6.50000e-03] tails >= [0.21694576 0.89627593 1.         1.         1.        ]
+W1102 exact index GP candidates 61740 multisets 20 distinct sets 6
+plus positional moment345 418 multisets 20
+plus both 91 gate 1 indices [[13, 24, 22, 2, 4, 21, 25]]
