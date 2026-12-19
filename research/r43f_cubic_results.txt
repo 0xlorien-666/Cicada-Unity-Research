@@ -1,0 +1,2 @@
+opening {'single': 1733, 'exact': 1733, 'double': 10927, 'double rejected': 10927}
+known seven {'single': 877, 'exact': 877, 'double': 4156, 'double rejected': 4156}
