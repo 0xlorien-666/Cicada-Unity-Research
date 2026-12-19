@@ -1,7 +1,11 @@
 # START HERE — current research checkpoint
-Updated 2026-12-19 after R44 square constraint code and core recovery. No verified new LP2 plaintext. User's central premise: Liber Primus may describe distinct reversible operations and coordinate transformations; arrangement may matter before decipherment. Treat this as a working hypothesis.
+Updated 2026-12-19 after R45 mixed moment rectangle and lattice. No verified new LP2 plaintext. User's central premise: Liber Primus may describe distinct reversible operations and coordinate transformations; arrangement may matter before decipherment. Treat this as a working hypothesis.
 
-## Latest result · R44
+## Latest result · R45
+
+[Mixed moment square code/rectangle syndrome](research/2026-12-19-r45-mixed-moment-rectangle-lattice.md), [distance](research/r45_moments.py), [rectangle](research/r45b_rectangles.py), [lattice](research/r45c_lattice.py). One supplied M11 raises source n5/n7 code distance4→8 (7 erasures guaranteed), remaining weight8 unions of two rectangles. Three moments recover coordinates and amplitude 280/280 GF29,40/40 exact plants, odd moment grid recovers12544/12544 double rectangle cases; balanced parity3+3/8+8. P15 canonical moment gate negative. Z/256 source moment image conditional on S has60/76 bits raw/orbit-normalized, literal tag records0/64 both. Mathematical reconstruction conditional on reference checksums, no verified plaintext. R17/R18 independent artifact-based rule, R03 still missing.
+
+## Previous result · R44
 
 [Square constraint code and core recovery](research/2026-12-19-r44-square-code-and-core-recovery.md), [compression](research/r44_square.py), [erasure](research/r44b_erasure.py), [p33](research/r44c_transfer.py), [holdout](research/r44d_transfer.py). Original n5/n7/n5 source degrees6/16/6; exact withheld19/33/19, mixed derivative integrates original. All three central3×3 cores recovered from outside and S, all one to three erased cells unique, only two/six ambiguous four-cell rectangles; exact correction of198 single errors. P15 16-entry size match only, literal affine negative. p33 GP++ unknown-S weak conditional max p=.041 but fixed44-page transfer p=.191, no support. Source-square algebra valid, independent LP2 constraints and plaintext absent. R17/R18 source-defined rule, R03 ledger still missing.
 
