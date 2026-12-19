@@ -1,7 +1,11 @@
 # START HERE — current research checkpoint
-Updated 2026-12-19 after the R38 square and transition audit. No verified new LP2 plaintext. User's central premise: Liber Primus may describe distinct reversible operations and coordinate transformations; arrangement may matter before decipherment. Treat this as a working hypothesis.
+Updated 2026-12-19 after the R39 marked-clock and state transition audit. No verified new LP2 plaintext. User's central premise: Liber Primus may describe distinct reversible operations and coordinate transformations; arrangement may matter before decipherment. Treat this as a working hypothesis.
 
-## Latest result · R38
+## Latest result · R39
+
+[Source-state transitions and marked-clock calibration](research/2026-12-19-r39-marked-clock-transfer.md), [conditional script](research/r39_conditional.py), [clock script](research/r39_clock.py). 9,183 eligible pairs, eight sections: all six state-conditioned nonzero modular-difference models lose held-out to pooled model; planted state effect detected. Known clock examples consume marked runes; omit/hold/reset variants break agreement with reference. Hollow p56-continuation at index84 and reverse order fails rotation comparison. Actual p56 trainer ranks wrong mask first (79/85 vs exact mask8 85/85 second); preserve calibration caveat. Section014 not fetched. R17/R18 independent glyph coordinates/operator still priority, R03 blocked.
+
+## Previous result · R38
 
 [Original magic squares and cross-section transitions](research/2026-12-19-r38-square-transition-audit.md), [square script](research/r38_square.py), [eigen script](research/r38_eigen.py), [transition script](research/r38_transition.py). Direct 49-rune deletion, literal 7×7 tile and seven-rune matrix transformations fail controls. Three original squares share eigenvalue 24 mod29; eigenspaces do not transfer. Roots/Cuneiform diagonal suppression improves held-out prediction both ways; full transition models lose on all 14 pages and modular sum/difference models fail. Use repeat avoidance as a control. R17/R18 source-defined address/operation/clock is priority; R03 remains blocked.
 
