@@ -1,0 +1,13 @@
+single best (matches,direction,profile,shift,zero) (12, 1, 2, 20, 7) null>= 139 / 157 plant 158
+base29 digits 422 unused 106
+joint best (matches,direction,assignment,channel counts,offsets,all-three) (35, 1, (2, 1, 0), [11, 12, 12], [4, 18, 20], 0) null>= 115 / 157 median/95/max [36.0, 39.0, 41.0] plant 474
+wrong check 000_a_warning n 3 none/unique wrong/multiple [18, 0, 0]
+wrong check 001_welcome n 8 none/unique wrong/multiple [48, 0, 0]
+wrong check 002_some_wisdom n 3 none/unique wrong/multiple [18, 0, 0]
+wrong check 003_a_koan n 10 none/unique wrong/multiple [60, 0, 0]
+wrong check 004_the_loss_of_divinity n 10 none/unique wrong/multiple [60, 0, 0]
+wrong check 005_a_koan n 5 none/unique wrong/multiple [30, 0, 0]
+wrong check 006_an_instruction n 1 none/unique wrong/multiple [6, 0, 0]
+wrong check 007_sign_post_cross n 17 none/unique wrong/multiple [102, 0, 0]
+wrong check 016_an_end n 1 none/unique wrong/multiple [6, 0, 0]
+wrong check 017_parable n 3 none/unique wrong/multiple [18, 0, 0]
