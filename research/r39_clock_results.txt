@@ -1,0 +1,42 @@
+clock control 001_welcome n 515 marked 43 Fskip 11 first 3 close events 2
+known all 515 515 unmarked 472 472
+hold-first all 34 515 unmarked 30 472
+hold-red all 17 515 unmarked 10 472
+omit-first all 32 515 unmarked 30 472
+omit-red all 11 515 unmarked 10 472
+reset-red all 18 515 unmarked 10 472
+reset-close-all all 18 515 unmarked 10 472
+reset-page all 320 515 unmarked 304 472
+reset-line all 158 515 unmarked 150 472
+clock control 005_a_koan n 319 marked 5 Fskip 2 first 1 close events 1
+known all 319 319 unmarked 314 314
+hold-first all 3 319 unmarked 2 314
+hold-red all 76 319 unmarked 74 314
+omit-first all 3 319 unmarked 2 314
+omit-red all 76 319 unmarked 74 314
+reset-red all 79 319 unmarked 74 314
+reset-close-all all 79 319 unmarked 74 314
+reset-page all 248 319 unmarked 243 314
+reset-line all 67 319 unmarked 62 314
+clock control 016_an_end n 85 marked 5 Fskip 1 first 1 close events 2
+known all 85 85 unmarked 80 80
+hold-first all 2 85 unmarked 1 80
+hold-red all 2 85 unmarked 1 80
+omit-first all 1 85 unmarked 1 80
+omit-red all 1 85 unmarked 1 80
+reset-red all 6 85 unmarked 1 80
+reset-close-all all 8 85 unmarked 3 80
+reset-page all 85 85 unmarked 80 80
+reset-line all 23 85 unmarked 18 80
+p56 calibration score/start/direction/mask (-2.4814470096813563, 0, 1, 4) exact 79 85
+p56 known reference score -2.4864440459629473 best exact? False
+p56 top masks score,mask,agreement [(np.float64(-2.4814470096813563), 4, np.int64(79)), (np.float64(-2.4864440459629473), 8, np.int64(85)), (np.float64(-2.7516447507153443), 2, np.int64(75)), (np.float64(-2.828285357800132), 20, np.int64(68)), (np.float64(-2.833282394081723), 24, np.int64(74))]
+plant f 8 skips 2
+plant best (-1.6541153687955903, 84, 1, 3) exact 308 308
+Hollow n 308 F 6 raw score -5.077920340940159
+Hollow family 0 1 models 64 best score -4.966441730867493 mask 28
+Hollow family 84 1 models 64 best score -4.912810823374349 mask 56
+Hollow family 0 -1 models 64 best score -4.884201741553324 mask 55
+Hollow family 84 -1 models 64 best score -4.894356019055063 mask 0
+rotation upper per family [132  86  53  61] of 307
+all-family max observed -4.884201741553324 null max median -4.879034232869613 upper 164 of 307
