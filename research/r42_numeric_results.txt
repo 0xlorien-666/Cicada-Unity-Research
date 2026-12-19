@@ -1,0 +1,18 @@
+section canonical sha256 73482bc8e6c673bfabd8a0b4ca571dff602a20eeb08dbd1dca9df209a252cd73
+section canonical sha256 fcf622f82d7a8bf3f8732349c465b03e87e2ec31d9edd06c19332f3f56c32a34
+tag sha256 3b9b07d9a26e6d55c432d94d2661fdff3c2b348daed06821f2bdb23184a4b290
+physical table split 80 104 72 p0 groups 59
+group addresses base 0 eligible 157 unique 96 missing 62
+p0 addresses base 0 eligible 104 unique 88 complement 174
+group addresses base 1 eligible 156 unique 96 missing 62
+p0 addresses base 1 eligible 104 unique 88 complement 174
+unique masks 18 unique audio maps 32 retained candidate shifts 4176 audio candidate shifts 928
+retained best 15 map (3, 0) summary GP sum offset 22
+audio best 6 map (0, 0, 4) offset 9
+retained null >= 226 / 255 median/95/max [15.0, 17.0, 21.0]
+audio null >= 241 / 255 median/95/max [7.0, 8.0, 9.0]
+retained plant 158
+audio plant 49
+base60 q counts [26, 17, 25, 26, 10]
+base60 address match (acc,k,n,unique), bases0/1 [(0.2524271844660194, 26, 103, 48), (0.23529411764705882, 24, 102, 48)]
+base60 null >= 3446 / 10000 median/95/max [0.23529411764705882, 0.2912621359223301, 0.3883495145631068]
