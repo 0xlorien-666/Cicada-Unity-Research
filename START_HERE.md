@@ -1,7 +1,11 @@
 # START HERE — current research checkpoint
-Updated 2026-12-19 after the R37 Feoh audit. No verified new LP2 plaintext. User's central premise: Liber Primus may describe distinct reversible operations and coordinate transformations; arrangement may matter before decipherment. Treat this as a working hypothesis.
+Updated 2026-12-19 after the R38 square and transition audit. No verified new LP2 plaintext. User's central premise: Liber Primus may describe distinct reversible operations and coordinate transformations; arrangement may matter before decipherment. Treat this as a working hypothesis.
 
-## Latest result · R37
+## Latest result · R38
+
+[Original magic squares and cross-section transitions](research/2026-12-19-r38-square-transition-audit.md), [square script](research/r38_square.py), [eigen script](research/r38_eigen.py), [transition script](research/r38_transition.py). Direct 49-rune deletion, literal 7×7 tile and seven-rune matrix transformations fail controls. Three original squares share eigenvalue 24 mod29; eigenspaces do not transfer. Roots/Cuneiform diagonal suppression improves held-out prediction both ways; full transition models lose on all 14 pages and modular sum/difference models fail. Use repeat avoidance as a control. R17/R18 source-defined address/operation/clock is priority; R03 remains blocked.
+
+## Previous result · R37
 
 [Red numerals and Feoh parity](research/2026-12-19-red-markers-and-feoh.md) and [script](research/r37_markers.py). Continuous F counts are odd at all seven single-dot joins. Multiple-comparison controls weaken this finding. Neither the address tests nor the alternating transforms recovered new text. R17/R18 need an independently specified action.
 
