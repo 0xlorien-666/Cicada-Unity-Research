@@ -1,0 +1,30 @@
+order 000_a_warning raw n 3 unique W/WG/WGV/mod [0, 2, 3, 3] medians [1260.0, 21.0, 1.0, 1.0, 1.0] max [5040, 49, 3, 1, 1]
+order 000_a_warning decoded n 3 unique W/WG/WGV/mod [0, 1, 3, 3] medians [1260.0, 21.0, 2.0, 1.0, 1.0] max [5040, 49, 4, 1, 1]
+order 001_welcome raw n 8 unique W/WG/WGV/mod [0, 5, 8, 7] medians [3780.0, 11.5, 1.0, 1.0, 1.0] max [5040, 45, 2, 1, 3]
+order 001_welcome decoded n 8 unique W/WG/WGV/mod [0, 4, 8, 5] medians [2520.0, 15.5, 1.5, 1.0, 1.0] max [5040, 29, 5, 1, 2]
+order 002_some_wisdom raw n 3 unique W/WG/WGV/mod [0, 1, 3, 3] medians [2520.0, 9.0, 2.0, 1.0, 1.0] max [2520, 25, 2, 1, 1]
+order 002_some_wisdom decoded n 3 unique W/WG/WGV/mod [0, 1, 3, 3] medians [2520.0, 9.0, 2.0, 1.0, 1.0] max [2520, 25, 2, 1, 1]
+order 003_a_koan raw n 10 unique W/WG/WGV/mod [0, 1, 9, 5] medians [2520.0, 13.0, 2.0, 1.0, 1.5] max [5040, 32, 5, 2, 2]
+order 003_a_koan decoded n 10 unique W/WG/WGV/mod [0, 5, 10, 9] medians [2520.0, 9.0, 1.5, 1.0, 1.0] max [5040, 32, 5, 1, 3]
+order 004_the_loss_of_divinity raw n 10 unique W/WG/WGV/mod [0, 5, 10, 8] medians [2520.0, 12.0, 1.5, 1.0, 1.0] max [5040, 30, 3, 1, 2]
+order 004_the_loss_of_divinity decoded n 10 unique W/WG/WGV/mod [0, 5, 10, 8] medians [2520.0, 12.0, 1.5, 1.0, 1.0] max [5040, 30, 3, 1, 2]
+order 005_a_koan raw n 5 unique W/WG/WGV/mod [0, 1, 5, 5] medians [5040.0, 15.0, 2.0, 1.0, 1.0] max [5040, 39, 4, 1, 1]
+order 005_a_koan decoded n 5 unique W/WG/WGV/mod [0, 2, 5, 5] medians [2520.0, 26.0, 2.0, 1.0, 1.0] max [5040, 37, 2, 1, 1]
+order 006_an_instruction raw n 1 unique W/WG/WGV/mod [0, 0, 1, 1] medians [5040.0, 26.0, 4.0, 1.0, 1.0] max [5040, 26, 4, 1, 1]
+order 006_an_instruction decoded n 1 unique W/WG/WGV/mod [0, 0, 1, 1] medians [5040.0, 26.0, 4.0, 1.0, 1.0] max [5040, 26, 4, 1, 1]
+order 007_sign_post_cross raw n 17 unique W/WG/WGV/mod [1, 6, 16, 13] medians [5040.0, 32.0, 2.0, 1.0, 1.0] max [5040, 51, 6, 2, 3]
+order 016_an_end raw n 1 unique W/WG/WGV/mod [0, 0, 1, 1] medians [5040.0, 18.0, 4.0, 1.0, 1.0] max [5040, 18, 4, 1, 1]
+order 016_an_end decoded n 1 unique W/WG/WGV/mod [0, 0, 1, 0] medians [2520.0, 29.0, 2.0, 1.0, 2.0] max [2520, 29, 2, 1, 2]
+order 017_parable raw n 3 unique W/WG/WGV/mod [0, 2, 3, 3] medians [2520.0, 25.0, 1.0, 1.0, 1.0] max [5040, 30, 2, 1, 1]
+order 017_parable decoded n 3 unique W/WG/WGV/mod [0, 2, 3, 3] medians [2520.0, 25.0, 1.0, 1.0, 1.0] max [5040, 30, 2, 1, 1]
+target order buckets (5040, 38, 3, 1, 1)
+opening group count 158 permutation integer capacity 1031 separate fixed widths 1088 no repeats capacity 1069 no repeats width sum 1126 tag bits 2048
+permutation log2 1030.6602700398528 tag overhead bits 1017
+group rank max width 26
+mixed rank forward bytes tag integer bit length 2048 in range False
+fixed widths forward bytes group reverse False overflow 31 consumed 1088 leftover 960
+fixed widths forward bytes group reverse True overflow 37 consumed 1088 leftover 960
+mixed rank reversed bytes tag integer bit length 2047 in range False
+fixed widths reversed bytes group reverse False overflow 28 consumed 1088 leftover 960
+fixed widths reversed bytes group reverse True overflow 33 consumed 1088 leftover 960
+plant all groups exact 158 of 158 plant mixed bit length 1030
