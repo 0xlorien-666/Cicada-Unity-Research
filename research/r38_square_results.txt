@@ -1,0 +1,13 @@
+page counts [255 268 263 273 261 272 137] [214 261 271 238 228 228 240] differences [  41    7   -8   35   33   44 -103]
+audio total 7231 row mod 18
+deletion planted (1680, 100, 18, 1, 1) perturbed (1580, 100, 18, 1, 1)
+deletion actual score,row,offset,vertical,horizontal (85, 172, 2, 1, -1)
+deletion rotations [76. 84. 90. 97.] 636 1680
+distinct audio transforms including sign 8
+roots tiles actual (8, 42, 5, 9, 0) planted (49, 40, 3, 12, 1) null median/95/max [ 9. 10. 12.] upper 500
+cuneiform tiles actual (9, 9, 5, 8, 0) planted (49, 40, 3, 12, 1) null median/95/max [ 9. 10. 13.] upper 440
+audio rank 7
+inverse row sum [21 21 21 21 21 21 21] inverse column sum [21 21 21 21 21 21 21]
+solved -2.6469871335113933 -2.6117459585494935 planted exact -2.611688176663535 -4.822834176907616 (-2.611688176663535, (1, 0, 3))
+roots raw -5.010198218572679 linear (-4.830443862031098, (-1, 0, 4)) models 112 controls 14 200 [-4.87880808 -4.85417782 -4.82333691 -4.79992499]
+cuneiform raw -4.962836656124258 linear (-4.872201149694111, (-1, 6, 4)) models 112 controls 119 200 [-4.92973216 -4.86623958 -4.81957458 -4.74252896]
