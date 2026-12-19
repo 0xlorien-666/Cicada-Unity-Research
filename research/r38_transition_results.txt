@@ -1,0 +1,16 @@
+Roots -> Cuneiform train pairs 1722 test pairs 1673 diags 9 12 diagonal weight 0.1528
+scores M D F FD [-3.374905 -3.358717 -3.475187 -3.473204] full minus diagonal [-0.11647  -0.114487]
+page FD-D wins 0 of 7
+within 1300 diagonals 8 scores [-3.371501 -3.353387 -3.474081 -3.469292] FD-D -0.115906
+across 373 diagonals 4 scores [-3.386772 -3.377294 -3.479043 -3.486835] FD-D -0.109542
+Cuneiform -> Roots train pairs 1673 test pairs 1722 diags 12 9 diagonal weight 0.2078
+scores M D F FD [-3.374283 -3.354801 -3.489258 -3.482948] full minus diagonal [-0.134457 -0.128147]
+page FD-D wins 0 of 7
+within 1344 diagonals 7 scores [-3.371666 -3.352209 -3.487077 -3.481641] FD-D -0.129432
+across 378 diagonals 2 scores [-3.383587 -3.364013 -3.497011 -3.487594] FD-D -0.123581
+Roots -> Cuneiform difference gain -0.009892 page wins 0 of 7
+Roots -> Cuneiform sum gain -0.006524 page wins 2 of 7
+Roots -> Cuneiform both gain -0.016485 page wins 2 of 7
+Cuneiform -> Roots difference gain -0.011331 page wins 0 of 7
+Cuneiform -> Roots sum gain -0.005709 page wins 2 of 7
+Cuneiform -> Roots both gain -0.016944 page wins 1 of 7
