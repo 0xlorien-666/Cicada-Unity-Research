@@ -1,7 +1,11 @@
 # START HERE — current research checkpoint
-Updated 2026-12-19 after R45 mixed moment rectangle and lattice. No verified new LP2 plaintext. User's central premise: Liber Primus may describe distinct reversible operations and coordinate transformations; arrangement may matter before decipherment. Treat this as a working hypothesis.
+Updated 2026-12-19 after R46 independent prime-product checksum. No verified new LP2 plaintext. User's central premise: Liber Primus may describe distinct reversible operations and coordinate transformations; arrangement may matter before decipherment. Treat this as a working hypothesis.
 
-## Latest result · R45
+## Latest result · R46
+
+[Independent prime product checksum](research/2026-12-19-r46-independent-product-checksum.md), [product](research/r46_product.js), [erasures](research/r46_erasures.js). Refreshed archived checksum recovery (Welcome515/515, Koan319/319, p56 85/85 with reference sums). Historical audio product1595277641 factors1031/1229/1259 uniquely recovers p57 heading and all cuts7/37/67/95 among812 affine maps and all intervals; synthetic inverse exact. Unsolved transfer ordinary (one affine word-aligned hit p=.65, zero period and Hollow). Actual product-only erased rune recovery with unknown cuts88/88 single,2023/3828 double,75/1000 sampled triple (different sentences strong); original cuts2333 and164. Audio metadata not freshly authenticated. Next seek NEW independent source check values and positional checksum within unit; R17/R18, R03 blocked.
+
+## Previous result · R45
 
 [Mixed moment square code/rectangle syndrome](research/2026-12-19-r45-mixed-moment-rectangle-lattice.md), [distance](research/r45_moments.py), [rectangle](research/r45b_rectangles.py), [lattice](research/r45c_lattice.py). One supplied M11 raises source n5/n7 code distance4→8 (7 erasures guaranteed), remaining weight8 unions of two rectangles. Three moments recover coordinates and amplitude 280/280 GF29,40/40 exact plants, odd moment grid recovers12544/12544 double rectangle cases; balanced parity3+3/8+8. P15 canonical moment gate negative. Z/256 source moment image conditional on S has60/76 bits raw/orbit-normalized, literal tag records0/64 both. Mathematical reconstruction conditional on reference checksums, no verified plaintext. R17/R18 independent artifact-based rule, R03 still missing.
 
