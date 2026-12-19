@@ -1,0 +1,4 @@
+opening all groups 158 {'single': 1733, 'unique WV': 1719, 'unique WGV': 1729, 'max WV': 2, 'max WGV': 2, 'double': 10927, 'double rejected': 10926, 'double unique wrong': 1}
+opening seven groups 17 {'single': 351, 'unique WV': 347, 'unique WGV': 351, 'max WV': 2, 'max WGV': 1, 'double': 1726, 'double rejected': 1726}
+known decoded seven groups 44 {'single': 877, 'unique WV': 873, 'unique WGV': 877, 'max WV': 2, 'max WGV': 1, 'double': 4156, 'double rejected': 4156}
+historical target {'single': 21, 'unique WV': 21, 'unique WGV': 21, 'max WV': 1, 'max WGV': 1, 'double': 105, 'double rejected': 105}
