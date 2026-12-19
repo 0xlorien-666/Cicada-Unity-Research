@@ -1,0 +1,482 @@
+{
+  "factors": [
+    1031,
+    1229,
+    1259
+  ],
+  "total": 3519,
+  "source": "017_parable",
+  "knownBody": {
+    "counts": {
+      "all": 1,
+      "word": 1,
+      "period": 1,
+      "length": 1,
+      "lengthWord": 1
+    },
+    "hits": [
+      {
+        "a": 1,
+        "b": 0,
+        "cuts": [
+          7,
+          37,
+          67,
+          95
+        ],
+        "factors": [
+          1259,
+          1031,
+          1229
+        ],
+        "word": true,
+        "period": true,
+        "length": true
+      }
+    ]
+  },
+  "unknownHeading": {
+    "counts": {
+      "all": 1,
+      "word": 1,
+      "period": 1,
+      "length": 1,
+      "lengthWord": 1
+    },
+    "hits": [
+      {
+        "a": 1,
+        "b": 0,
+        "cuts": [
+          7,
+          37,
+          67,
+          95
+        ],
+        "factors": [
+          1259,
+          1031,
+          1229
+        ],
+        "word": true,
+        "period": true,
+        "length": true
+      }
+    ]
+  },
+  "planted": {
+    "counts": {
+      "all": 1,
+      "word": 1,
+      "period": 1,
+      "length": 1,
+      "lengthWord": 1
+    },
+    "hits": [
+      {
+        "a": 25,
+        "b": 15,
+        "cuts": [
+          7,
+          37,
+          67,
+          95
+        ],
+        "factors": [
+          1259,
+          1031,
+          1229
+        ],
+        "word": true,
+        "period": true,
+        "length": true
+      }
+    ]
+  },
+  "actualPeriodCuts": [
+    0,
+    7,
+    37,
+    67,
+    95
+  ],
+  "observed": {
+    "identity": {
+      "all": 2,
+      "word": 0,
+      "period": 0,
+      "length": 0,
+      "lengthWord": 0
+    },
+    "affine": {
+      "all": 1,
+      "word": 1,
+      "period": 0,
+      "length": 0,
+      "lengthWord": 0
+    },
+    "hollow": {
+      "identity": 0,
+      "affine": 0,
+      "length": 0
+    },
+    "sections": [
+      {
+        "name": "007_sign_post_cross",
+        "n": 729,
+        "identity": {
+          "counts": {
+            "all": 0,
+            "word": 0,
+            "period": 0,
+            "length": 0,
+            "lengthWord": 0
+          },
+          "hits": []
+        },
+        "affine": {
+          "counts": {
+            "all": 0,
+            "word": 0,
+            "period": 0,
+            "length": 0,
+            "lengthWord": 0
+          },
+          "hits": []
+        }
+      },
+      {
+        "name": "008_spirals",
+        "n": 1145,
+        "identity": {
+          "counts": {
+            "all": 0,
+            "word": 0,
+            "period": 0,
+            "length": 0,
+            "lengthWord": 0
+          },
+          "hits": []
+        },
+        "affine": {
+          "counts": {
+            "all": 1,
+            "word": 1,
+            "period": 0,
+            "length": 0,
+            "lengthWord": 0
+          },
+          "hits": [
+            {
+              "a": 2,
+              "b": 1,
+              "cuts": [
+                253,
+                277,
+                301,
+                321
+              ],
+              "factors": [
+                1031,
+                1229,
+                1259
+              ],
+              "word": true,
+              "period": false,
+              "length": false
+            }
+          ]
+        }
+      },
+      {
+        "name": "009_branches",
+        "n": 1729,
+        "identity": {
+          "counts": {
+            "all": 0,
+            "word": 0,
+            "period": 0,
+            "length": 0,
+            "lengthWord": 0
+          },
+          "hits": []
+        },
+        "affine": {
+          "counts": {
+            "all": 0,
+            "word": 0,
+            "period": 0,
+            "length": 0,
+            "lengthWord": 0
+          },
+          "hits": []
+        }
+      },
+      {
+        "name": "010_mobius",
+        "n": 1903,
+        "identity": {
+          "counts": {
+            "all": 1,
+            "word": 0,
+            "period": 0,
+            "length": 0,
+            "lengthWord": 0
+          },
+          "hits": [
+            {
+              "a": 1,
+              "b": 0,
+              "cuts": [
+                820,
+                839,
+                862,
+                883
+              ],
+              "factors": [
+                1031,
+                1259,
+                1229
+              ],
+              "word": false,
+              "period": false,
+              "length": false
+            }
+          ]
+        },
+        "affine": {
+          "counts": {
+            "all": 0,
+            "word": 0,
+            "period": 0,
+            "length": 0,
+            "lengthWord": 0
+          },
+          "hits": []
+        }
+      },
+      {
+        "name": "011_mayfly",
+        "n": 1021,
+        "identity": {
+          "counts": {
+            "all": 0,
+            "word": 0,
+            "period": 0,
+            "length": 0,
+            "lengthWord": 0
+          },
+          "hits": []
+        },
+        "affine": {
+          "counts": {
+            "all": 0,
+            "word": 0,
+            "period": 0,
+            "length": 0,
+            "lengthWord": 0
+          },
+          "hits": []
+        }
+      },
+      {
+        "name": "012_wing_tree",
+        "n": 1433,
+        "identity": {
+          "counts": {
+            "all": 1,
+            "word": 0,
+            "period": 0,
+            "length": 0,
+            "lengthWord": 0
+          },
+          "hits": [
+            {
+              "a": 1,
+              "b": 0,
+              "cuts": [
+                937,
+                952,
+                971,
+                990
+              ],
+              "factors": [
+                1031,
+                1229,
+                1259
+              ],
+              "word": false,
+              "period": false,
+              "length": false
+            }
+          ]
+        },
+        "affine": {
+          "counts": {
+            "all": 0,
+            "word": 0,
+            "period": 0,
+            "length": 0,
+            "lengthWord": 0
+          },
+          "hits": []
+        }
+      },
+      {
+        "name": "013_cuneiform",
+        "n": 1680,
+        "identity": {
+          "counts": {
+            "all": 0,
+            "word": 0,
+            "period": 0,
+            "length": 0,
+            "lengthWord": 0
+          },
+          "hits": []
+        },
+        "affine": {
+          "counts": {
+            "all": 0,
+            "word": 0,
+            "period": 0,
+            "length": 0,
+            "lengthWord": 0
+          },
+          "hits": []
+        }
+      },
+      {
+        "name": "014_spiral_branches",
+        "n": 3008,
+        "identity": {
+          "counts": {
+            "all": 0,
+            "word": 0,
+            "period": 0,
+            "length": 0,
+            "lengthWord": 0
+          },
+          "hits": []
+        },
+        "affine": {
+          "counts": {
+            "all": 0,
+            "word": 0,
+            "period": 0,
+            "length": 0,
+            "lengthWord": 0
+          },
+          "hits": []
+        }
+      },
+      {
+        "name": "015_hollow",
+        "n": 308,
+        "identity": {
+          "counts": {
+            "all": 0,
+            "word": 0,
+            "period": 0,
+            "length": 0,
+            "lengthWord": 0
+          },
+          "hits": []
+        },
+        "affine": {
+          "counts": {
+            "all": 0,
+            "word": 0,
+            "period": 0,
+            "length": 0,
+            "lengthWord": 0
+          },
+          "hits": []
+        }
+      }
+    ]
+  },
+  "null": 99,
+  "controls": [
+    {
+      "metric": "identity.all",
+      "observed": 2,
+      "mean": 1.9292929292929293,
+      "max": 2,
+      "ge": 92,
+      "p": 0.93
+    },
+    {
+      "metric": "identity.word",
+      "observed": 0,
+      "mean": 0,
+      "max": 0,
+      "ge": 99,
+      "p": 1
+    },
+    {
+      "metric": "identity.period",
+      "observed": 0,
+      "mean": 0,
+      "max": 0,
+      "ge": 99,
+      "p": 1
+    },
+    {
+      "metric": "identity.length",
+      "observed": 0,
+      "mean": 0,
+      "max": 0,
+      "ge": 99,
+      "p": 1
+    },
+    {
+      "metric": "affine.all",
+      "observed": 1,
+      "mean": 1.02020202020202,
+      "max": 4,
+      "ge": 64,
+      "p": 0.65
+    },
+    {
+      "metric": "affine.period",
+      "observed": 0,
+      "mean": 0,
+      "max": 0,
+      "ge": 99,
+      "p": 1
+    },
+    {
+      "metric": "affine.length",
+      "observed": 0,
+      "mean": 0,
+      "max": 0,
+      "ge": 99,
+      "p": 1
+    },
+    {
+      "metric": "hollow.identity",
+      "observed": 0,
+      "mean": 0,
+      "max": 0,
+      "ge": 99,
+      "p": 1
+    },
+    {
+      "metric": "hollow.affine",
+      "observed": 0,
+      "mean": 0.010101010101010102,
+      "max": 1,
+      "ge": 99,
+      "p": 1
+    },
+    {
+      "metric": "hollow.length",
+      "observed": 0,
+      "mean": 0,
+      "max": 0,
+      "ge": 99,
+      "p": 1
+    }
+  ]
+}
