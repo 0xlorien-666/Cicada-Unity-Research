@@ -1,0 +1,14 @@
+input 007_sign_post_cross 4f4df09248f83d14687da828e802b5767146ac97 73482bc8e6c673bfabd8a0b4ca571dff602a20eeb08dbd1dca9df209a252cd73
+input 008_spirals 01741407ad8999c80798a3bf245d817d7e9617c5 24475df7be0a4bc709001a4c2c1c15946193ab8a092082411b2d60bfc38c47dd
+input 009_branches cbdf9c111c9c2ddeee536f34f9fd679607eaab8d 9d9aff83af1709fd19e9ce8d9987e64b562ce05f28eaae40089673e8b7771912
+input 010_mobius 7f1c54d7b55f7f7043a250f86f3225d7cf571b1a e871f820d29a97a53e93aebcc4fa480c1b719c10eb2390ba02fb5b6303bd1667
+input 011_mayfly fd6f4cdbe53ac01640a0a170e4290eabe4ce2d27 a3271d054e1b57c578d78dae5cbb31980b08d2bf5ddf7241a3a81622ae4f9c3b
+input 012_wing_tree fb1cf7bcb309bc6dcb951869be68560f7262f173 c01bafac61ec72d3a99045d27e3ec219df9681012c1297a5a2090c73f83bbc28
+input 013_cuneiform 4577ffffa5783bd3671b15237afc0e7efa2e71c3 e2c92f4e2803b17b8ffcdb9ac4c0614f5c60230b37eb30089d1b278d6ed8b2da
+input 014_spiral_branches 53dd43f27ca66bf859928b48b3166dd06e4aeeda fcf622f82d7a8bf3f8732349c465b03e87e2ec31d9edd06c19332f3f56c32a34
+input 015_hollow a2faf7d73ba36d1269e164ccd9e762df156ad4a5 2a01c34dd91f771f6f397bbe7474bf3b33174cec0258bc3eaf43b5795d068f82
+p33 fixed metric 5 selected zero constraint ids [19, 21, 24, 26, 38] all zeros mirror, sums 2 3
+p33 complete row/col/diag sum residues [12, 12, 6, 12, 6, 19, 27, 23, 20, 6, 1, 28, 5, 11, 18, 12]
+heldout physical pages body length/score [(0, 249, 2), (1, 266, 1), (2, 201, 0), (3, 198, 2), (4, 261, 4), (5, 263, 1), (8, 243, 2), (9, 268, 1), (10, 263, 2), (11, 273, 1), (12, 261, 2), (13, 272, 3), (16, 267, 0), (17, 273, 2), (18, 260, 2), (19, 271, 1), (20, 269, 0), (21, 273, 0), (23, 197, 0), (24, 270, 1), (25, 273, 2), (26, 265, 2), (27, 215, 0), (28, 269, 0), (29, 277, 3), (30, 263, 0), (31, 269, 1), (34, 261, 3), (35, 271, 1), (36, 238, 0), (37, 228, 1), (38, 228, 2), (39, 237, 1), (40, 223, 2), (41, 273, 1), (42, 272, 0), (43, 274, 1), (44, 273, 1), (45, 270, 2), (46, 270, 0), (47, 274, 3), (48, 271, 1), (52, 263, 0), (54, 223, 1)]
+holdout n 44 observed mean 1.25 max 4 scores>=5 0
+mean upper 381 /2000 null mean 1.109875 95 1.3636363636363635 max>=5 390 expected pages>=5 0.213
