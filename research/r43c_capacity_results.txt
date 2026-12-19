@@ -1,0 +1,16 @@
+n 728 equal1031 59 equal1033 51 <=1031 424 within2 of1033 272 min/median/max [1017.0, 1030.0, 1046.0]
+n 5000 equal1031 416 equal1033 408 <=1031 2844 within2 of1033 1880 min/median/max [1016.0, 1031.0, 1047.0]
+section capacity 000_a_warning runecount 184 groups 45 bits 224
+section capacity 001_welcome runecount 515 groups 124 bits 666
+section capacity 002_some_wisdom runecount 157 groups 23 bits 302
+section capacity 003_a_koan runecount 778 groups 207 bits 917
+section capacity 004_the_loss_of_divinity runecount 755 groups 181 bits 954
+section capacity 005_a_koan runecount 319 groups 87 bits 385
+section capacity 006_an_instruction runecount 89 groups 18 bits 127
+section capacity 007_sign_post_cross runecount 729 groups 158 bits 1031
+section capacity 016_an_end runecount 85 groups 25 bits 93
+section capacity 017_parable runecount 95 groups 20 bits 132
+per physical page, partial groups 0 groups 59 bits 362
+per physical page, partial groups 1 groups 63 bits 348
+per physical page, partial groups 2 groups 38 bits 316
+tag-side groups 38 runes 158 bits 201
