@@ -1,0 +1,9 @@
+# R61 — Matching left–right differences in the insect illustrations
+
+[Plan](r61/plan.md) following R57–60. Use the R57 workspace layout and pinned source yo-yo-yo-jbo/cicada_tools at 717625c5c742a706149a4aedd4e5e7d4d92fdd71. Verified p26 JPEG blob a0be92ee2b6ccda6d2bd6bc39b37d6b061edf8bd and p57 blob 4397143b4df5ad729b00cfd740a74994052f46d2. Run python r61/wing.py and python r61/blocks.py from parent using Pillow, NumPy and SciPy.
+
+With R60's previously fitted upper-left insect alignment, subtract left darkness from right in both pictures to cancel the symmetric part of the shape. The paired differences correlate .6469. Regress out constant and first-order effects of lateral offset, shear and tilt using image gradients separately in each picture. Residual correlation .4854. Unshifted alignment ranks first of 120 vertical circular shifts at all three blur values and three shared axes. The six strongest separated p26 samples predict 6/6 signs, or 5/6 after reselecting on adjusted p26. [Measurements](r61/wing.txt).
+
+Exploratory [patch check](r61/blocks.py) averages 5×5 samples on the four-pixel sampling grid. Rank 480 paired patches by absolute p26 difference. At 24/48/96 selected pairs the correct darker side is predicted 24/48/92 times respectively. For the 48 strongest, best of 23 wrong vertical rotations yields 37 and median 19. After adjustment and reranking, 23/43/78 correct, best wrong shift 36 for the 48-set. [Counts](r61/blocks.txt).
+
+Familiar scans, related tests, spatial dependence and prior alignment fitting limit inference. These are descriptive controls. Evidence for shared asymmetric details. No claim about which original file was used, chronology or symbolic purpose.

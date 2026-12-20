@@ -1,0 +1,23 @@
+blur axis 4 1218 raw, adjusted 0.6469 0.4854 rank 1 / 120 best shift 0
+raw coords left,right,y and differences
+1118 1318 2250 -72.35 -110.43
+830 1606 2238 60.02 44.33
+982 1454 2106 52.84 67.08
+1094 1342 2454 47.72 64.57
+858 1578 2330 45.31 66.96
+1078 1358 2334 -37.58 -130.16
+adjusted coords left,right,y and differences
+810 1626 2258 65.37 13.95
+1090 1346 2454 53.56 74.52
+858 1578 2334 51.6 99.7
+978 1458 2106 51.56 67.33
+1082 1354 2334 -36.09 -119.11
+986 1450 2278 -33.89 8.66
+blur axis 4 1214 raw, adjusted 0.5139 0.4672 rank 1 / 120 best shift 0
+blur axis 4 1222 raw, adjusted 0.7328 0.5695 rank 1 / 120 best shift 0
+blur axis 2 1218 raw, adjusted 0.4833 0.3595 rank 1 / 120 best shift 0
+blur axis 2 1214 raw, adjusted 0.361 0.3214 rank 1 / 120 best shift 0
+blur axis 2 1222 raw, adjusted 0.5679 0.4646 rank 1 / 120 best shift 0
+blur axis 8 1218 raw, adjusted 0.736 0.6437 rank 1 / 120 best shift 0
+blur axis 8 1214 raw, adjusted 0.6694 0.6472 rank 1 / 120 best shift 0
+blur axis 8 1222 raw, adjusted 0.8009 0.6504 rank 1 / 120 best shift 0

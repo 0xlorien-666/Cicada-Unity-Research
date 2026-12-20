@@ -1,7 +1,11 @@
 # START HERE — current research checkpoint
-Updated 2026-12-20 after R60 wing orientation. No verified new LP2 plaintext. User's central premise: Liber Primus may describe distinct reversible operations and coordinate transformations; arrangement may matter before decipherment. Treat this as a working hypothesis.
+Updated 2026-12-20 after R61 wing asymmetry. No verified new LP2 plaintext. User's central premise: Liber Primus may describe distinct reversible operations and coordinate transformations; arrangement may matter before decipherment. Treat this as a working hypothesis.
 
-## Latest result · R60
+## Latest result · R61
+
+[Wing asymmetry](research/2026-12-20-r61-wing-asymmetry.md) — p26 predicts the darker side of 48/48 strongest 20px patch pairs in p57. With alignment adjustment, 43/48 on reselected patches. Zero vertical shift ranks first in all nine related settings.
+
+## Previous result · R60
 
 [Wing orientation](research/2026-12-20-r60-wing-orientation.md) — R57 scale 1.60 with text masked gives matching left/right shift estimates on all four p26 insects at blur 4. Upright beats reflected across all 12 paired settings. Copies too similar to identify one source.
 

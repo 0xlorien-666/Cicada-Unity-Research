@@ -184,4 +184,6 @@ Every new experiment must cite the nearest IDs and say what new evidence or meth
 
 | R60 | ARTWORK ORIENTATION | [Wing orientation](research/2026-12-20-r60-wing-orientation.md) — R57 scale 1.60 with text masked gives matching left/right shift estimates on all four p26 insects at blur 4. Upright beats reflected across all 12 paired settings. Copies too similar to identify one source. | Independent source art. |
 
+| R61 | ILLUSTRATION ASYMMETRY | [Wing asymmetry](research/2026-12-20-r61-wing-asymmetry.md) — p26 predicts the darker side of 48/48 strongest 20px patch pairs in p57. With alignment adjustment, 43/48 on reselected patches. Zero vertical shift ranks first in all nine related settings. | Independent source artwork. |
+
 R17/R18 remain primary; R03 missing original seven-rune constraint sequence. All recent results are specific to tested hypotheses, not proof of unsolvability. No new plaintext.
