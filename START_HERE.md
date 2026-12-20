@@ -1,7 +1,11 @@
 # START HERE — current research checkpoint
-Updated 2026-12-20 after R58 insect raster study. No verified new LP2 plaintext. User's central premise: Liber Primus may describe distinct reversible operations and coordinate transformations; arrangement may matter before decipherment. Treat this as a working hypothesis.
+Updated 2026-12-20 after R59 insect print comparison. No verified new LP2 plaintext. User's central premise: Liber Primus may describe distinct reversible operations and coordinate transformations; arrangement may matter before decipherment. Treat this as a working hypothesis.
 
-## Latest result · R58
+## Latest result · R59
+
+[Insect print comparison](research/2026-12-20-r59-insect-print.md) — R58 grid fits all 470 distinct p57 insect transition coordinates, versus 28–33% of each control axis. Plain tight resize misses 4037 pixels. P26 local tone accounts for most excess p57 wing adjacency under fine bins, with 209 observed vs 198 expected.
+
+## Previous result · R58
 
 [Insect raster study](research/2026-12-20-r58-stipple.md) — p57 tight ink bounds admit a 230×262 binary raster with 2033 filled cells, zero disagreement on re-expansion at five cutoffs. R57 p26 map predicts darkness-dependent coverage. Original bitmap dimensions and individual dot rule unresolved.
 

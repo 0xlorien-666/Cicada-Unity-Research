@@ -1,0 +1,16 @@
+tile 8 cuts [2, 10, 30] black 691 mobile black 690
+observed 104 expected 89.769
+observed 105 expected 91.344
+combined 209 random mean 181.5048 95% range [162. 203.] upper tail 0.00639872025594881
+tile 8 cuts [1, 2, 4, 8, 16, 32, 64, 128] black 691 mobile black 676
+observed 104 expected 97.478
+observed 105 expected 100.993
+combined 209 random mean 198.253 95% range [179. 218.] upper tail 0.14417116576684663
+tile 12 cuts [2, 10, 30] black 701 mobile black 698
+observed 111 expected 95.706
+observed 113 expected 97.797
+combined 224 random mean 193.531 95% range [173. 215.] upper tail 0.0023995200959808036
+tile 12 cuts [1, 2, 4, 8, 16, 32, 64, 128] black 701 mobile black 691
+observed 111 expected 105.246
+observed 113 expected 109.021
+combined 224 random mean 214.2662 95% range [194.    234.025] upper tail 0.1913617276544691

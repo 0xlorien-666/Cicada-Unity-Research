@@ -180,4 +180,6 @@ Every new experiment must cite the nearest IDs and say what new evidence or meth
 
 | R58 | EXACT RASTER REPRESENTATION / EXPLORATORY ILLUSTRATION HISTORY | [Insect raster study](research/2026-12-20-r58-stipple.md) — p57 tight ink bounds admit a 230×262 binary raster with 2033 filled cells, zero disagreement on re-expansion at five cutoffs. R57 p26 map predicts darkness-dependent coverage. Original bitmap dimensions and individual dot rule unresolved. | Original production artwork or independent rendering evidence. |
 
+| R59 | ARTWORK RASTER AND TONE CONTROLS | [Insect print comparison](research/2026-12-20-r59-insect-print.md) — R58 grid fits all 470 distinct p57 insect transition coordinates, versus 28–33% of each control axis. Plain tight resize misses 4037 pixels. P26 local tone accounts for most excess p57 wing adjacency under fine bins, with 209 observed vs 198 expected. | Original layered artwork or independent rendering evidence. |
+
 R17/R18 remain primary; R03 missing original seven-rune constraint sequence. All recent results are specific to tested hypotheses, not proof of unsolvability. No new plaintext.

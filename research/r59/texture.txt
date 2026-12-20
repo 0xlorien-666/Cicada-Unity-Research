@@ -1,0 +1,4 @@
+8 wing tiles 115 obs [105 104  77  82  84  78] expected [66.89 66.75 58.43 58.34 57.14 57.14] lower counts [5000 5000 4989 5000 5000 4996] upper counts [ 0  0 17  0  0  8]
+8 whole tiles 213 obs [642 705 543 556 456 586] expected [457.57 457.36 400.25 400.35 391.99 392.08] lower counts [5000 5000 5000 5000 5000 5000] upper counts [0 0 0 0 0 0]
+12 wing tiles 79 obs [113 111  88  95  94  93] expected [62.42 62.38 57.12 57.37 56.83 56.68] lower counts [5000 5000 5000 5000 5000 5000] upper counts [0 0 0 0 0 0]
+12 whole tiles 133 obs [729 738 649 661 618 661] expected [504.28 504.74 462.5  462.53 458.82 459.01] lower counts [5000 5000 5000 5000 5000 5000] upper counts [0 0 0 0 0 0]
