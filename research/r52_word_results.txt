@@ -1,0 +1,11 @@
+known 016_an_end words 25 score -2.159404165385682 lex>=3 7
+known 017_parable words 20 score -2.0967141675824084 lex>=3 9
+op 1 -1 none -3.3231436140164057 best -2.1594041653856824 mask 8 lex matches 7
+p56 word calibration matches 85
+actual full words 65 covered 275 raw word score -5.509972892431923 fixed prior mask score -4.616718441491175 frozen lex>=3 0
+op 1 -1 none -5.269355600473213 best -4.616718441491183 mask 99 lex matches 0
+op 1 1 none -5.377718054961232 best -4.7856521030354395 mask 987 lex matches 0
+op -1 -1 none -5.10341207689521 best -4.945281371149793 mask 147 lex matches 0
+op -1 1 none -5.205986421128563 best -4.827672099547727 mask 1019 lex matches 1
+best word score -4.616718441491183 params (1, -1, 99) lex positions [] agree prior 275
+null mean -4.749119227366815 max -4.5634575258750205 conditional tail 0.04

@@ -1,7 +1,11 @@
 # START HERE — current research checkpoint
-Updated 2026-12-20 after R51 title-square centered clock. No verified new LP2 plaintext. User's central premise: Liber Primus may describe distinct reversible operations and coordinate transformations; arrangement may matter before decipherment. Treat this as a working hypothesis.
+Updated 2026-12-20 after R52 anchored prime decryption. No verified new LP2 plaintext. User's central premise: Liber Primus may describe distinct reversible operations and coordinate transformations; arrangement may matter before decipherment. Treat this as a working hypothesis.
 
-## Latest result · R51
+## Latest result · R52
+
+[Anchored prime decryption](research/2026-12-20-r52-anchored-prime-decryption.md): actual prime-minus-one key ranks185..464 (1103..3301), p56 mask calibration85/85 on exact R29 training corpus (alternate79/85). Test8192 masks/operators; no-skip ordinary, best fitted mask1123 first of280 circular rotations, withheld positions rank183/280. Word-aware model selects same first275 but zero known words>=3, score far below known. All812 post-affine remaps best identity, residual IC near uniform. Direct decode fails; no new plaintext. R17/R18 source-defined independent operation necessary.
+
+## Previous result · R51
 
 [Title-square centered clock](research/2026-12-20-r51-title-square-centered-clock.md): original Instruction5 280 and Audio7 72 (two title word sums) same center-relative anti-diagonal pair as Wisdom5 320. Rank span320 independently maps to p15 rank145=829, gap2472; sole Wisdom orbit matching grid under that rule. Exact nested 320/280 =40×8/40×7; Audio7 has order280, M^7 order40. Fixed M^(±7t) clock two layouts no decryption (plant exact, rotation family .8714). Decimal409 title GP equals actual Audio7 adjacent mixed difference (R44 already reported derivative). Retrospective crosswalk, no common source decoder.
 

@@ -1,0 +1,15 @@
+p56 affine plant (-2.1594041653856824, 10, 17) matches 85
+IC raw 0.03351254480286738 fixed prime residual 0.034587813620071683 known LP1 min/median/max [0.055478750640040965, 0.06392729134664618, 0.07393753200204813] known <= residual 0 of 1253
+residual raw score -4.616718441491175 affine best (-4.616718441491183, 1, 0) lex>=3 []
+affine conditional null mean -4.740154074924573 tail 0.02
+F 21 chosen True page/local/line-start/line-end/word-start (16, 56, False, False, False)
+F 48 chosen True page/local/line-start/line-end/word-start (16, 83, False, False, False)
+F 67 chosen False page/local/line-start/line-end/word-start (16, 102, False, False, False)
+F 74 chosen False page/local/line-start/line-end/word-start (16, 109, False, False, False)
+F 128 chosen False page/local/line-start/line-end/word-start (16, 163, False, False, False)
+F 179 chosen True page/local/line-start/line-end/word-start (16, 214, False, False, True)
+F 184 chosen True page/local/line-start/line-end/word-start (16, 219, False, False, False)
+F 206 chosen False page/local/line-start/line-end/word-start (16, 241, False, False, False)
+F 208 chosen False page/local/line-start/line-end/word-start (16, 243, False, False, False)
+F 213 chosen False page/local/line-start/line-end/word-start (16, 248, False, False, False)
+F 275 chosen True page/local/line-start/line-end/word-start (17, 43, False, False, True)
