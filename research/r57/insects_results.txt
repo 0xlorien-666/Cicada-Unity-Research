@@ -1,0 +1,8 @@
+shift x y and normalized similarity 82 0 0.991611
+shift x y and normalized similarity -44 0 0.892483
+shift x y and normalized similarity 81 -22 0.890203
+shift x y and normalized similarity -43 -22 0.982971
+shift x y and normalized similarity 0 -22 0.902332
+shift x y and normalized similarity 39 -22 0.987501
+orientation scale shift(y,x) upper corr lower corr 1 1.6 -60 4 0.8872 0.9035
+orientation scale shift(y,x) upper corr lower corr -1 1.6 -60 4 0.8538 0.8495

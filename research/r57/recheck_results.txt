@@ -1,0 +1,7 @@
+orientation scale shift(y,x) upper corr lower corr 1 1.6 0 4 0.8973 0.9416
+orientation scale shift(y,x) upper corr lower corr -1 1.6 0 4 0.8622 0.8933
+off-axis wings original vs flipped correlation 0.807885624912545 0.5693597140119061
+source darkness 0 2 12847 p57 mean 0.723
+source darkness 2 10 5006 p57 mean 4.509
+source darkness 10 30 4581 p57 mean 16.097
+source darkness 30 256 1926 p57 mean 56.191

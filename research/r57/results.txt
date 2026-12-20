@@ -1,0 +1,29 @@
+15 outline mirrored False sigma [50, 50, 50, 50, 35, 35] tiles [0.84, 0.906, 0.95, 0.852, 0.381, 0.856] pooled 0.683 RMSE 34.66
+gap counts observed predicted matched (17, 10, 8)
+15 outline mirrored True sigma [80, 80, 80, 80, 80, 80] tiles [0.617, 0.712, 0.757, 0.626, -0.106, 0.652] pooled 0.538 RMSE 39.95
+gap counts observed predicted matched (17, 0, 0)
+15 filled mirrored False sigma [35, 35, 35, 35, 35, 35] tiles [0.847, 0.915, 0.946, 0.845, 0.622, 0.874] pooled 0.868 RMSE 23.5
+gap counts observed predicted matched (17, 9, 5)
+15 filled mirrored True sigma [80, 80, 80, 80, 80, 80] tiles [0.609, 0.722, 0.755, 0.631, 0.332, 0.671] pooled 0.755 RMSE 31.14
+gap counts observed predicted matched (17, 0, 0)
+30 outline mirrored False sigma [50, 50, 50, 50, 35, 35] tiles [0.848, 0.909, 0.95, 0.858, 0.357, 0.857] pooled 0.676 RMSE 35.0
+gap counts observed predicted matched (17, 13, 9)
+30 outline mirrored True sigma [80, 80, 80, 80, 80, 80] tiles [0.617, 0.713, 0.753, 0.633, -0.119, 0.653] pooled 0.53 RMSE 40.16
+gap counts observed predicted matched (17, 0, 0)
+30 filled mirrored False sigma [65, 65, 65, 65, 35, 65] tiles [0.783, 0.886, 0.915, 0.83, 0.107, 0.88] pooled 0.756 RMSE 30.96
+gap counts observed predicted matched (17, 1, 0)
+30 filled mirrored True sigma [80, 80, 80, 80, 80, 80] tiles [0.603, 0.721, 0.745, 0.633, 0.194, 0.663] pooled 0.687 RMSE 34.37
+gap counts observed predicted matched (17, 0, 0)
+shift 0 0 corr 0.999896 detail 0.99693
+shift 1 0 corr 0.978891 detail 0.811148
+shift -1 0 corr 0.978881 detail 0.811034
+shift 0 1 corr 0.989968 detail 0.897784
+shift 0 -1 corr 0.989963 detail 0.897711
+p26 margin corr I H V R 0.093 0.1714 0.0855 0.1748
+fixed35 15 outline (17, 9, 5) (17, 9, 0)
+fixed35 15 filled (17, 8, 4) (17, 8, 0)
+fixed35 30 outline (17, 9, 5) (17, 9, 0)
+fixed35 30 filled (17, 9, 5) (17, 9, 0)
+26 (0, 1000, 580, 2600) bbox 49 576 201 1374
+26 (1820, 1000, 2400, 2600) bbox 0 485 201 1374
+57 (600, 1800, 1800, 3300) bbox 1 1112 0 1320

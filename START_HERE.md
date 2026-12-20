@@ -1,7 +1,11 @@
 # START HERE — current research checkpoint
-Updated 2026-12-20 after R56 native artwork geometry. No verified new LP2 plaintext. User's central premise: Liber Primus may describe distinct reversible operations and coordinate transformations; arrangement may matter before decipherment. Treat this as a working hypothesis.
+Updated 2026-12-20 after R57 tree and insect studies. No verified new LP2 plaintext. User's central premise: Liber Primus may describe distinct reversible operations and coordinate transformations; arrangement may matter before decipherment. Treat this as a working hypothesis.
 
-## Latest result · R56
+## Latest result · R57
+
+[Tree and insect studies](research/2026-12-20-r57-tree-insect-art.md) — p26 and p57 share an insect design at fitted scale 1.6, off-axis wing correlation .808. P53/p55 cicada high-pass .997 reproduces earlier reuse. P55 filled and blurred predicts p32 crown .868 at one cutoff, .756 at another. Gaps only partially correspond. Mixed insect forms weaken a literal life cycle. Visual evidence only.
+
+## Previous result · R56
 
 [Native artwork geometry](research/2026-12-20-r56-native-artwork-geometry.md): original artwork native pixel transformations confirmed: Cross180° (IoU .986), Spirals horizontal mirror (.999), Roots translation+1784px (not reflection, .967), Hollow horizontal mirror (.981). Exact repeated margin pixel copies. Literal Cross artwork axis yields zero aligned text pairs at20px; other coordinate controls negative. Ordinary rune shape templates recognize604/604 withheld glyphs, yet no distinct-letter conversion qualifies under H/V/R180/R90; restricted invariant counts7/7/5/0. Actual artwork transforms established; address/symbol interpretation not solved.
 
