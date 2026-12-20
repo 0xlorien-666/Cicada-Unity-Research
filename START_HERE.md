@@ -1,7 +1,11 @@
 # START HERE — current research checkpoint
-Updated 2026-12-20 after R61 wing asymmetry. No verified new LP2 plaintext. User's central premise: Liber Primus may describe distinct reversible operations and coordinate transformations; arrangement may matter before decipherment. Treat this as a working hypothesis.
+Updated 2026-12-20 after R62 RGB comparison. No verified new LP2 plaintext. User's central premise: Liber Primus may describe distinct reversible operations and coordinate transformations; arrangement may matter before decipherment. Treat this as a working hypothesis.
 
-## Latest result · R61
+## Latest result · R62
+
+[RGB border comparison](research/2026-12-20-r62-rgb.md) — p40/53/54/55 full 576px left strips identical. Right strips match except 255 pixels on p55 in x1824–1831 y2792–2855. P53/55 registered insect crops differ at 173514 pixels, max 10 grayscale levels.
+
+## Previous result · R61
 
 [Wing asymmetry](research/2026-12-20-r61-wing-asymmetry.md) — p26 predicts the darker side of 48/48 strongest 20px patch pairs in p57. With alignment adjustment, 43/48 on reselected patches. Zero vertical shift ranks first in all nine related settings.
 

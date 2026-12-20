@@ -186,4 +186,6 @@ Every new experiment must cite the nearest IDs and say what new evidence or meth
 
 | R61 | ILLUSTRATION ASYMMETRY | [Wing asymmetry](research/2026-12-20-r61-wing-asymmetry.md) — p26 predicts the darker side of 48/48 strongest 20px patch pairs in p57. With alignment adjustment, 43/48 on reselected patches. Zero vertical shift ranks first in all nine related settings. | Independent source artwork. |
 
+| R62 | EXACT RGB COMPARISON | [RGB border comparison](research/2026-12-20-r62-rgb.md) — p40/53/54/55 full 576px left strips identical. Right strips match except 255 pixels on p55 in x1824–1831 y2792–2855. P53/55 registered insect crops differ at 173514 pixels, max 10 grayscale levels. | Further original raster copies. |
+
 R17/R18 remain primary; R03 missing original seven-rune constraint sequence. All recent results are specific to tested hypotheses, not proof of unsolvability. No new plaintext.
