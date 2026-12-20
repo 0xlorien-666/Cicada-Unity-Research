@@ -1,6 +1,6 @@
 # Unity research checkpoint
 
-**21 December 2026 · R76 · No new LP2 plaintext verified.** The latest entry is a source review. LP2 page numbers follow filenames 0–57. LP1 has its own numbering.
+**21 December 2026 · R80 · No new LP2 plaintext verified.** R77 measures the tree margin. R78–80 review public statements and the book. LP2 page numbers follow filenames 0–57. LP1 has its own numbering.
 
 ## Resume here
 
@@ -8,10 +8,11 @@ Use the [ledger](RESEARCH_LEDGER.md) for the status and evidence behind each ID.
 
 | Looking for | Read first | Current conclusion |
 |---|---|---|
+| Who is seeking whom? | [R77–80](research/2026-12-21-r77-r80-reader.md) | The search changes direction in 2012. The 2016 wording combines both roles. |
 | Meaning of the illustrations | [R76](research/2026-12-21-r76-emergence-review.md) and R50 | The 2013 audio parable predates the book. Its ideas recur in the readable text. |
 | Page 26 and 57 insect, GIMP, mayfly | R57–61, R66–68, R75 | Shared illustration and strong rendering evidence. Species and original file remain uncertain. |
 | Hollow dots, flowers, five positions | R69–71 | The two pale rims refine the earlier black-pixel count. Four copies share one template. |
-| Trees, negative space, orientation | R57, R64, R72–74 | Similar structure and sampling. Upright fits better. The dot model fails on the tree. |
+| Trees, negative space, orientation | R57, R64, R72–74, R77 | Faint left edge at x = 709. Oak attribution tentative. Upright fits better. The dot model fails on the tree. |
 | Cicada logo, wingtip, 66/67 offset | R62–66 | The 2012 image explains the wingtip. Rounding can explain the unequal step. |
 | Page numbering, folding, roots, red marks | R17, R21, R36–41, R55–56 | Keep physical layout separate from interpretations. |
 | Older numerical and audio work | R01–16, R18–35, R42–55 | See the individual limitations in the ledger. R03 remains unverified. |
