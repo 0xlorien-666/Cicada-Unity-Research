@@ -1,0 +1,4 @@
+ink box relative to resized image 36 1156 197 588
+predicted x1824 y positions [2816 2817 2818 2819]
+differing mask pixels at R62 box 1
+intensities 2816..2820 [122 108  95 114 136] [107  98  97 106 124]

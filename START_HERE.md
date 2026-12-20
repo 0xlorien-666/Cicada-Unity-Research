@@ -1,7 +1,11 @@
 # START HERE — current research checkpoint
-Updated 2026-12-20 after R63 wingtip check. No verified new LP2 plaintext. User's central premise: Liber Primus may describe distinct reversible operations and coordinate transformations; arrangement may matter before decipherment. Treat this as a working hypothesis.
+Updated 2026-12-20 after R64 archived logo comparison. No verified new LP2 plaintext. User's central premise: Liber Primus may describe distinct reversible operations and coordinate transformations; arrangement may matter before decipherment. Treat this as a working hypothesis.
 
-## Latest result · R63
+## Latest result · R64
+
+[Archived 2012 logo and LP2 placement](research/2026-12-20-r64-archived-logo.md) — archived 530×322 cicada fits 1200×729 at (602,2515) and (668,2582), correlation .99809. Separate wing fits agree to rounding. Height follows proportional resize. 511/512 R62 pixels match. Tree evidence remains threshold-sensitive.
+
+## Previous result · R63
 
 [Wingtip check](research/2026-12-20-r63-wingtip.md) — R62's 255 differing pixels fall on the translated cicada edge. R57 shift predicts all 512 thresholded pixels at 128, including the five dark pixels. Maximum grayscale discrepancy 5.
 
