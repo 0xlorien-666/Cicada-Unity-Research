@@ -1,7 +1,11 @@
 # START HERE — current research checkpoint
-Updated 2026-12-20 after R53 prime-square composition. No verified new LP2 plaintext. User's central premise: Liber Primus may describe distinct reversible operations and coordinate transformations; arrangement may matter before decipherment. Treat this as a working hypothesis.
+Updated 2026-12-20 after R54 END midpoint address. No verified new LP2 plaintext. User's central premise: Liber Primus may describe distinct reversible operations and coordinate transformations; arrangement may matter before decipherment. Treat this as a working hypothesis.
 
-## Latest result · R53
+## Latest result · R54
+
+[END midpoint address](research/2026-12-20-r54-end-midpoint-address.md): verified original p11 Roots two adjacent3-rune words at ordinals1031–1033 and1034–1036 (cut1033), both GP185=pi1103, index49/51 midpoint50; only1 of183 adjacent 3+3 word pairs satisfies equalGP delta2. END unique known dictionary triple at GP185/index50 but96 ordered candidates, not a componentwise midpoint, no verified plaintext. Conditional length-preserving fixed-cut probability .000439 with midpoint, retrospectively selected. Known p56 AN END GP311 prime rank64 matches64-byte printed hash; p57 PARABLE GP449 p87 matches last zero-based body index, different roles and nonuniversal. Full square checksum chains and general address tests negative; raw Welcome strict Wisdom half-diagonal decodes known WILL FIND AN END only.
+
+## Previous result · R53
 
 [Prime-square composition](research/2026-12-20-r53-prime-square-composition.md): 16 fixed combinations of prime clock and source Audio7 powers, no plaintext. Exact DP over 280 independent powers per seven-vector (40 vectors, four models), best candidate score−2.83874 vs rotation mean−2.83864, tail .40; word metric .80, at most one known word. Even arbitrary contiguous power scheduling gives random-control performance. Wrong interpretation favored over this specific extra layer; unrestricted layers not excluded. No new plaintext.
 

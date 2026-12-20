@@ -1,0 +1,3 @@
+unsolved 009_branches cuts [1030, 1033, 1036] GP 185 index 49 51 dictionary ['END']
+unsolved {'3+3': 183, 'equal GP': 2, 'equalGP delta2': 1, 'unique dictionary': 1}
+known decoded {'3+3': 64}

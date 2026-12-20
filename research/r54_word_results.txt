@@ -1,0 +1,13 @@
+unique words 264 occurrences 730
+target 174 distinct 3 occurs 3 words [('WENT', 1), ('GAIN', 1), ('MY', 1)] locations [('003_a_koan', 40, 44), ('004_the_loss_of_divinity', 367, 371), ('005_a_koan', 162, 164)]
+target 185 distinct 2 occurs 5 words [('END', 4), ('COULD', 1)] locations [('001_welcome', 44, 47), ('001_welcome', 138, 141), ('001_welcome', 242, 245), ('003_a_koan', 642, 647), ('016_an_end', 2, 5)]
+target 464 distinct 0 occurs 0 words [] locations []
+unsolved raw
+unique words 2731 occurrences 2896
+target 174 distinct 6 occurs 6 words None locations [('007_sign_post_cross', 348, 350), ('009_branches', 595, 597), ('009_branches', 795, 799), ('010_mobius', 1516, 1518), ('014_spiral_branches', 936, 940), ('014_spiral_branches', 1570, 1573)]
+target 185 distinct 11 occurs 11 words None locations [('007_sign_post_cross', 80, 83), ('007_sign_post_cross', 218, 221), ('009_branches', 671, 676), ('009_branches', 1030, 1033), ('009_branches', 1033, 1036), ('009_branches', 1451, 1454), ('010_mobius', 398, 403), ('011_mayfly', 239, 246), ('011_mayfly', 1009, 1012), ('013_cuneiform', 27, 30), ('014_spiral_branches', 2210, 2215)]
+target 464 distinct 1 occurs 1 words None locations [('007_sign_post_cross', 645, 653)]
+reference confirmation
+174 distinct 3 occurs 3 [('WENT', 1), ('GAIN', 1), ('MY', 1)]
+185 distinct 2 occurs 5 [('COULD', 1), ('END', 4)]
+464 distinct 0 occurs 0 []

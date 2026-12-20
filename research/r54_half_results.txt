@@ -1,0 +1,11 @@
+rune totals [(9, 2977), (9, 2977), (9, 12956)]
+half diagonal patterns {(np.int64(434), np.int64(812), np.int64(809)): ('Instruction', 'main', 0), (np.int64(809), np.int64(812), np.int64(434)): ('Instruction', 'main', 1), (np.int64(966), np.int64(280), np.int64(809)): ('Instruction', 'anti', 0), (np.int64(809), np.int64(280), np.int64(966)): ('Instruction', 'anti', 1), (np.int64(7), np.int64(223), np.int64(121), np.int64(331)): ('Audio', 'main', 0), (np.int64(331), np.int64(121), np.int64(223), np.int64(7)): ('Audio', 'main', 1), (np.int64(181), np.int64(98), np.int64(72), np.int64(331)): ('Audio', 'anti', 0), (np.int64(331), np.int64(72), np.int64(98), np.int64(181)): ('Audio', 'anti', 1), (np.int64(272), np.int64(199), np.int64(91)): ('Wisdom', 'main', 0), (np.int64(91), np.int64(199), np.int64(272)): ('Wisdom', 'main', 1), (np.int64(151), np.int64(320), np.int64(91)): ('Wisdom', 'anti', 0), (np.int64(91), np.int64(320), np.int64(151)): ('Wisdom', 'anti', 1)}
+strict matches [(1, '001_welcome', ('Wisdom', 'main', 0), (272, 199, 91), [128, 132, 138, 141])]
+actual unrestricted/strict hit counts [[0, 0], [1, 1], [2, 0]]
+corresponding known plaintext GP segment totals ('001_welcome', ('Wisdom', 'main', 0)) [196, 277, 185]
+source segment lengths [4, 6, 3]
+rotations 200
+rotations 400
+rotations 600
+rotations 800
+null means [[0.0, 0.0], [0.973973973973974, 0.006006006006006006], [1.968968968968969, 0.007007007007007007]] tails [[1.0, 1.0], [0.974, 0.007], [0.969, 1.0]] pooled strict tail 0.014

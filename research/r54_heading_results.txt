@@ -1,0 +1,12 @@
+000_a_warning heading runes 6 GP 332 prime rank None body 178 last index 177 nonempty hex payload bytes None hex len 0 matches {'body': False, 'last': False, 'all': False, 'hex': False}
+001_welcome heading runes 7 GP 317 prime rank 66 body 508 last index 507 nonempty hex payload bytes None hex len 0 matches {'body': False, 'last': False, 'all': False, 'hex': False}
+002_some_wisdom heading runes 10 GP 468 prime rank None body 147 last index 146 nonempty hex payload bytes None hex len 0 matches {'body': False, 'last': False, 'all': False, 'hex': False}
+003_a_koan heading runes 5 GP 243 prime rank None body 773 last index 772 nonempty hex payload bytes None hex len 0 matches {'body': False, 'last': False, 'all': False, 'hex': False}
+004_the_loss_of_divinity heading runes 16 GP 643 prime rank 117 body 739 last index 738 nonempty hex payload bytes None hex len 0 matches {'body': False, 'last': False, 'all': False, 'hex': False}
+005_a_koan heading runes 5 GP 243 prime rank None body 314 last index 313 nonempty hex payload bytes None hex len 0 matches {'body': False, 'last': False, 'all': False, 'hex': False}
+006_an_instruction heading runes 12 GP 520 prime rank None body 77 last index 76 nonempty hex payload bytes None hex len 0 matches {'body': False, 'last': False, 'all': False, 'hex': False}
+016_an_end heading runes 5 GP 311 prime rank 64 body 80 last index 79 nonempty hex payload bytes 64 hex len 128 matches {'body': False, 'last': False, 'all': False, 'hex': True}
+p56 heading word GP 126 185
+017_parable heading runes 7 GP 449 prime rank 87 body 88 last index 87 nonempty hex payload bytes None hex len 0 matches {'body': False, 'last': True, 'all': False, 'hex': False}
+p40 heading length 8 max GP 872 prime256 1619 minimum runes required 15
+p49/50/51 immediate nonempty marked heading counts [(49, []), (50, []), (51, [])]

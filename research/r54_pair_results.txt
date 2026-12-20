@@ -1,0 +1,19 @@
+not word boundary section 008_spirals offset 1033 global 1762
+not word boundary section 008_spirals offset 1103 global 1832
+fixed boundary global 008_spirals offset 304 global 1033 lengths [3, 3] GP [48, 145]
+not word boundary global 008_spirals offset 374 global 1103
+actual pair 009_branches cuts [1030, 1033, 1036] GP [185, 185] index sums [49, 51] coordinates (11, 245, 11, 17) (11, 250, 11, 22) glyphs ᚣᚱᛗ ᛟᚾᛚ
+fixed boundary section 009_branches offset 1033 global 2907 lengths [3, 3] GP [185, 185]
+fixed boundary section 009_branches offset 1103 global 2977 lengths [9, 6] GP [334, 324]
+not word boundary global 009_branches offset 1427 global 3301
+not word boundary section 010_mobius offset 1033 global 4636
+not word boundary section 010_mobius offset 1103 global 4706
+not word boundary section 012_wing_tree offset 1033 global 7560
+not word boundary section 012_wing_tree offset 1103 global 7630
+not word boundary section 013_cuneiform offset 1033 global 8993
+not word boundary section 013_cuneiform offset 1103 global 9063
+not word boundary section 014_spiral_branches offset 1033 global 10673
+not word boundary section 014_spiral_branches offset 1103 global 10743
+all groups 2896 actual target counts {174: np.int64(6), 185: np.int64(11), 464: np.int64(1)}
+root length3 groups 96 hits 3 fixed pair conditional probability 0.0006578947368421052
+100000 conditional draws any pair / section anchor / global anchor 5561 58 0 mean total pairs 0.05687
