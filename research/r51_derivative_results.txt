@@ -1,0 +1,14 @@
+Instruction
+72 raw [] mixed []
+280 raw [[2, 4], [4, 2]] mixed []
+409 raw [] mixed []
+Audio
+72 raw [[3, 5], [5, 3]] mixed []
+280 raw [] mixed []
+409 raw [] mixed [[1, 4], [6, 3]]
+409 source plaquette (np.int64(1), np.int64(4)) [[190, 27], [47, 293]]
+409 source plaquette (np.int64(6), np.int64(3)) [[293, 47], [27, 190]]
+Wisdom
+72 raw [] mixed []
+280 raw [] mixed []
+409 raw [] mixed []

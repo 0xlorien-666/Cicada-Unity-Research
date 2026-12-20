@@ -1,7 +1,11 @@
 # START HERE — current research checkpoint
-Updated 2026-12-20 after R50 original audio rank bridge. No verified new LP2 plaintext. User's central premise: Liber Primus may describe distinct reversible operations and coordinate transformations; arrangement may matter before decipherment. Treat this as a working hypothesis.
+Updated 2026-12-20 after R51 title-square centered clock. No verified new LP2 plaintext. User's central premise: Liber Primus may describe distinct reversible operations and coordinate transformations; arrangement may matter before decipherment. Treat this as a working hypothesis.
 
-## Latest result · R50
+## Latest result · R51
+
+[Title-square centered clock](research/2026-12-20-r51-title-square-centered-clock.md): original Instruction5 280 and Audio7 72 (two title word sums) same center-relative anti-diagonal pair as Wisdom5 320. Rank span320 independently maps to p15 rank145=829, gap2472; sole Wisdom orbit matching grid under that rule. Exact nested 320/280 =40×8/40×7; Audio7 has order280, M^7 order40. Fixed M^(±7t) clock two layouts no decryption (plant exact, rotation family .8714). Decimal409 title GP equals actual Audio7 adjacent mixed difference (R44 already reported derivative). Retrospective crosswalk, no common source decoder.
+
+## Previous result · R50
 
 [Original audio rank bridge](research/2026-12-20-r50-original-audio-rank-bridge.md): archived 761.MP3 full SHA256 matches previous uploaded audio exactly. Original ID3 number authentic at archive-byte level; original Latin token grammar product selects1/48 sequences, exact88/88 p57 body runes. Unique title GP761 (word values72/280/409), artist3301; retrospective inclusive rank span 464−280+1=185, p185=1103. Exact previous negative-exponent hit p16:35; other title-derived addresses fail. No new plaintext. R17/R18 independent source rule required. R03 blocked.
 

@@ -1,0 +1,21 @@
+p15 rank grid [1, 2, 3, 4, 6, 9, 14, 22, 35, 56, 90, 145, 234, 378, 611, 988] gaps [3299, 3298, 3296, 3294, 3288, 3278, 3258, 3222, 3152, 3038, 2838, 2472, 1820, 708, 1206, 4516]
+centered matching title pair (-1, 1) values 280 72 320 third rank 145 prime 829 p15 gap 2472
+centered matching title pair (1, -1) values 280 72 320 third rank 145 prime 829 p15 gap 2472
+Wisdom rank hits [((-1, 1), 320, 145, 280, 72), ((1, -1), 320, 145, 280, 72)]
+fixed title 72 occurrences [[2, 4], [4, 2]] 280 occurrences [[1, 3], [3, 1]]
+source third noncentral aligned orbit count 12 hit orbits 1
+intervals [(185, 464, 280), (145, 464, 320)]
+audio order 280 M7 order 40
+M140 rank +/- 5 2 reversal powers []
+M140 equals negative J False M140 commutes J True
+M140 matrix [[6, 19, 11, 0, 18, 10, 24], [26, 5, 9, 0, 20, 25, 3], [13, 17, 19, 0, 11, 12, 16], [0, 0, 0, 1, 0, 0, 0], [16, 12, 11, 0, 19, 17, 13], [3, 25, 20, 0, 9, 5, 26], [24, 10, 18, 0, 11, 19, 6]]
+projectors rank symmetric/antisymmetric involution-negative 0 2
+score raw -3.856483388458097 known p56/p57 [np.float64(-2.700669652243612), np.float64(-2.6356131788215746)] rank block length 280 F 11
+plant source score -2.5608953846455162
+plant 0 encoded -3.794666628229466 exact inverse True
+geom 0 sign -1 dynamic -3.820262063470048 halves [np.float64(-3.7947752736539795), np.float64(-3.84298316583345)] static -3.8401658828131833
+geom 0 sign 1 dynamic -3.818896333132761 halves [np.float64(-3.8860874444561357), np.float64(-3.754954146292453)] static -3.8154308383643385
+plant 1 encoded -3.780390910874364 exact inverse True
+geom 1 sign -1 dynamic -3.884259481501801 halves [np.float64(-3.9126841356968276), np.float64(-3.845276563623505)] static -3.8580377042623653
+geom 1 sign 1 dynamic -3.889299099670671 halves [np.float64(-3.9623369247756486), np.float64(-3.8168557825505873)] static -3.9126781951403022
+clock gains [0.0362213249880492, 0.03758705532533613, -0.027776093043703654, -0.032815711212573984] null mean [0.030310827301053653, 0.026879507919203162, 0.03699525401722471, 0.03541784845229013] tails [0.4642857142857143, 0.39285714285714285, 0.9142857142857143, 0.9214285714285714] family max z tail 0.8714285714285714
