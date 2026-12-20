@@ -87,7 +87,7 @@ No verified new LP2 plaintext. Read MASTER_HANDOFF.md for detailed methods and a
 | R63 | R62 MARGIN EXCEPTION EXPLAINED | [Wingtip check](research/2026-12-20-r63-wingtip.md) — R62's 255 differing pixels fall on the translated cicada edge. R57 shift predicts all 512 thresholded pixels at 128, including the five dark pixels. Maximum grayscale discrepancy 5. | Different evidence for an independent mark. |
 | R64 | ARCHIVED LOGO PLACEMENT | [Archived 2012 logo and LP2 placement](research/2026-12-20-r64-archived-logo.md) — archived 530×322 cicada fits 1200×729 at (602,2515) and (668,2582), correlation .99809. Separate wing fits agree to rounding. Height follows proportional resize. 511/512 R62 pixels match. Tree evidence remains threshold-sensitive. | Original production layers or earlier source photo. |
 
-## Artwork comparisons and source review · R65–R81
+## Artwork comparisons and source review · R65–R82
 
 | ID | Status | Evidence and result | Revisit when |
 |---|---|---|---|
@@ -108,6 +108,7 @@ No verified new LP2 plaintext. Read MASTER_HANDOFF.md for detailed methods and a
 | R79 | INTERPRETATION | [Recruitment and belief](research/2026-12-21-r77-r80-reader.md#r79) — The warnings concern authorship. The book asks readers to test belief independently. | Explicit public selection statement. |
 | R80 | INTERPRETATION | [Reader’s journey](research/2026-12-21-r77-r80-reader.md#r80) — LP1 opens by questioning the book’s authority and ends by limiting the reader’s authority over others. | New textual evidence. |
 | R81 | EXPLORATORY | [Oak source audit and held-out limbs](research/2026-12-21-r81-oak.md) — At threshold 15 the central fit predicts outer crown r = .934 and lower region r = .993. Smooth blur crosses the observed cutoff. Threshold 30 is unstable. | Dated source silhouette or verified intermediate. |
+| R82 | OBSERVED / INTERPRETATION OPEN | [All 58 pages](research/2026-12-21-r82-visual-story.md) — Identical outer strips across 40–55. Four insect figures on each of 24–26. The final return supports a theme, with no unique visual narrative. | Independent reading blind to the parable or documented artist commentary. |
 
 ## Historical notes through R64
 

@@ -1,6 +1,6 @@
 # Unity research checkpoint
 
-**21 December 2026 · R81 · No new LP2 plaintext verified.** R81 checks the tree margin against a fitted silhouette. R78–80 review public statements and the book. LP2 page numbers follow filenames 0–57. LP1 has its own numbering.
+**21 December 2026 · R82 · No new LP2 plaintext verified.** R82 reviews the artwork on all 58 LP2 pages. LP2 page numbers follow filenames 0–57. LP1 has its own numbering.
 
 ## Resume here
 
@@ -9,6 +9,7 @@ Use the [ledger](RESEARCH_LEDGER.md) for the status and evidence behind each ID.
 | Looking for | Read first | Current conclusion |
 |---|---|---|
 | Who is seeking whom? | [R77–80](research/2026-12-21-r77-r80-reader.md) | The search changes direction in 2012. The 2016 wording combines both roles. |
+| Full visual inventory | [R82](research/2026-12-21-r82-visual-story.md) | The p40–55 frame stays fixed, then disappears. The p24–26 insect returns alone. |
 | Meaning of the illustrations | [R76](research/2026-12-21-r76-emergence-review.md) and R50 | The 2013 audio parable predates the book. Its ideas recur in the readable text. |
 | Page 26 and 57 insect, GIMP, mayfly | R57–61, R66–68, R75 | Shared illustration and strong rendering evidence. Species and original file remain uncertain. |
 | Hollow dots, flowers, five positions | R69–71 | The two pale rims refine the earlier black-pixel count. Four copies share one template. |
