@@ -1,0 +1,14 @@
+32
+0 6 107 period 5.556 phase -1.29 strength 0.948 errors [0.242 0.461 0.478]
+0 12 39 period 5.5562 phase -1.325 strength 0.945 errors [0.249 0.466 0.474]
+1 6 140 period 5.5557 phase -2.007 strength 0.948 errors [0.228 0.452 0.462]
+1 12 50 period 5.5547 phase -1.954 strength 0.952 errors [0.258 0.445 0.492]
+55
+0 6 607 period 5.5547 phase -0.132 strength 0.204 errors [1.074 2.572 2.776]
+0 12 185 period 5.5552 phase -0.194 strength 0.871 errors [0.264 1.111 2.764]
+0 22 158 period 5.5557 phase -0.234 strength 0.949 errors [0.227 0.45  0.459]
+0 35 138 period 5.5556 phase -0.218 strength 0.949 errors [0.23  0.453 0.456]
+1 6 602 period 5.5551 phase -2.57 strength 0.252 errors [1.004 2.503 2.752]
+1 12 186 period 5.5555 phase -2.558 strength 0.927 errors [0.232 0.455 2.232]
+1 22 177 period 5.5554 phase -2.538 strength 0.948 errors [0.229 0.451 0.459]
+1 35 152 period 5.5559 phase -2.589 strength 0.946 errors [0.242 0.456 0.476]
