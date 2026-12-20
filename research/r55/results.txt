@@ -1,0 +1,29 @@
+SOURCE liber_primus.txt pages 58 n 1729 exact runes True boundary symdiff 0 anchor cuts in source? True
+ mismatches []
+ p8-14 lengths [255, 268, 263, 273, 261, 272, 137]
+SOURCE r55/third.txt pages 57 n 1729 exact runes True boundary symdiff 0 anchor cuts in source? True
+ mismatches []
+ p8-14 lengths [255, 268, 263, 273, 261, 272, 137]
+fixed translated/mirror cut 1033 whole pair True L [26, 4, 19] (185, 49) R [22, 9, 20] (185, 51)
+fixed translated/mirror cut 197 whole pair False L [22, 19, 0] (156, 41) R [26, 21, 11] (219, 58)
+fixed translated/mirror cut 615 whole pair False L [14, 26, 12] (191, 52) R [4, 1, 22] (97, 27)
+fixed translated/mirror cut 1451 whole pair False L [13, 8, 24] (163, 45) R [8, 15, 28] (185, 51)
+fixed translated/mirror cut 696 whole pair False L [20, 11, 18] (177, 49) R [25, 26, 10] (235, 61)
+exact conditioned same residue [(7, 661, 4560), (13, 340, 4560), (19, 229, 4560)] exact distance418 4
+repeated checksum list [((219, 58), [376, 585]), ((233, 62), [544, 558]), ((127, 37), [898, 1656]), ((147, 39), [928, 1056]), ((185, 51), [1033, 1451]), ((209, 56), [1064, 1071]), ((143, 39), [1129, 1267]), ((145, 42), [1134, 1150])]
+ROOT all repeated pair count 8 factor observations [2 0 2] means [1.16395 0.59765 0.394  ] tails [0.33028349 1.         0.05664717]
+ROOT standardized scores [ 0.83232519 -0.80363537  2.61852621] family tail 0.09369531523423828
+holdout 007_sign_post_cross 729 1 0 0.05115
+holdout 008_spirals 1145 9 0 0.43925
+holdout 010_mobius 1903 14 1 0.66175
+holdout 011_mayfly 1021 0 0 0.0
+holdout 012_wing_tree 1433 7 1 0.3553
+holdout 013_cuneiform 1680 15 0 0.7478
+holdout 014_spiral_branches 3008 25 1 1.255
+holdout 015_hollow 308 0 0 0.0
+HOLDOUT pooled matching pairs 71 same residue19 3 expected 3.51025 tail 0.688565571721414
+group size 216 1033 and1451 in orbit1 True False ratio 1635
+pure powers reaches [(1033, []), (3301, [])]
+residues 7 4 2
+residues 13 6 8
+residues 19 7 7

@@ -1,0 +1,23 @@
+distances [209, 14, 758, 128, 418, 7, 138, 16] max pairwise gcd 209 null median 22.0 family tail 0.05472945270547294
+fixed count multiples209 2 fixed tail 0.0004099959000409996 post hoc
+progression target 376 (219, 58)
+167 False (159, 44)
+794 False (113, 32)
+1003 False (86, 25)
+1212 False (133, 37)
+1421 False (221, 57)
+1630 False (135, 36)
+progression target 1033 (185, 51)
+197 False (219, 58)
+406 False (225, 59)
+615 False (97, 27)
+824 False (175, 47)
+1242 False (155, 43)
+1660 False (119, 35)
+holdout 007_sign_post_cross multiples209 0 eligible 1
+holdout 008_spirals multiples209 0 eligible 9
+holdout 010_mobius multiples209 0 eligible 14
+holdout 012_wing_tree multiples209 0 eligible 7
+holdout 013_cuneiform multiples209 0 eligible 15
+holdout 014_spiral_branches multiples209 0 eligible 25
+Pooled fixed stride holdout 0 of 71 expected 0.26542 tail 1.0

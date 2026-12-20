@@ -1,7 +1,11 @@
 # START HERE — current research checkpoint
-Updated 2026-12-20 after R54 END midpoint address. No verified new LP2 plaintext. User's central premise: Liber Primus may describe distinct reversible operations and coordinate transformations; arrangement may matter before decipherment. Treat this as a working hypothesis.
+Updated 2026-12-20 after R55 Roots stride verification. No verified new LP2 plaintext. User's central premise: Liber Primus may describe distinct reversible operations and coordinate transformations; arrangement may matter before decipherment. Treat this as a working hypothesis.
 
-## Latest result · R54
+## Latest result · R55
+
+[Roots stride verification](research/2026-12-20-r55-roots-stride-verification.md): three archival copies agree on all1729 runes and all word cuts. Same dual checksum pairs at376/585 (219,58) and1033/1451 (185,51) are 209 and418 apart; corrected gcd family .05473, factor family .09370, fixed holdout stride0/71. Further 209-step positions not full words; 418 pair translation/mirror negative. Triangular index midpoint529.5 impossible for any integer-index triple; END not obtained. 1451 outside prior 216-member orbit. No verified new plaintext.
+
+## Previous result · R54
 
 [END midpoint address](research/2026-12-20-r54-end-midpoint-address.md): verified original p11 Roots two adjacent3-rune words at ordinals1031–1033 and1034–1036 (cut1033), both GP185=pi1103, index49/51 midpoint50; only1 of183 adjacent 3+3 word pairs satisfies equalGP delta2. END unique known dictionary triple at GP185/index50 but96 ordered candidates, not a componentwise midpoint, no verified plaintext. Conditional length-preserving fixed-cut probability .000439 with midpoint, retrospectively selected. Known p56 AN END GP311 prime rank64 matches64-byte printed hash; p57 PARABLE GP449 p87 matches last zero-based body index, different roles and nonuniversal. Full square checksum chains and general address tests negative; raw Welcome strict Wisdom half-diagonal decodes known WILL FIND AN END only.
 
