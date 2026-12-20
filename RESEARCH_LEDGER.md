@@ -110,6 +110,7 @@ No verified new LP2 plaintext. Read MASTER_HANDOFF.md for detailed methods and a
 | R81 | EXPLORATORY | [Oak source audit and held-out limbs](research/2026-12-21-r81-oak.md) — At threshold 15 the central fit predicts outer crown r = .934 and lower region r = .993. Smooth blur crosses the observed cutoff. Threshold 30 is unstable. | Dated source silhouette or verified intermediate. |
 | R82 | OBSERVED / INTERPRETATION OPEN | [All 58 pages](research/2026-12-21-r82-visual-story.md) — Identical outer strips across 40–55. Four insect figures on each of 24–26. The final return supports a theme, with no unique visual narrative. | Independent reading blind to the parable or documented artist commentary. |
 | R83 | SOURCE REVIEW | [Blake, Daniel and Milton](research/2026-12-21-r83-blake-and-daniel.md) — Bosman's Daniel connection predates this review. Daniel's tree represents the king. The Fitzwilliam Museum links the cover's compass artwork to Milton's passage on circumference. | Exact cover print attribution or independent evidence of author intent. |
+| R84 | OBSERVED / SOURCE REVIEW | [Cover provenance](research/2026-12-21-r84-cover-provenance.md) — matching archival copies; Tate Nebuchadnezzar and Newton visual matches (.917/.975). Viscomi groups those two works with Minneapolis Nebuchadnezzar ca. 1805 and records the Tate pair's same-day purchase. Right and lower editions unresolved. | Independent high-resolution impression comparison. |
 
 ## Historical notes through R64
 
