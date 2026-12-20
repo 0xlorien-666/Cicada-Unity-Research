@@ -178,4 +178,6 @@ Every new experiment must cite the nearest IDs and say what new evidence or meth
 
 | R57 | EXPLORATORY ARTWORK CORRESPONDENCE | [Tree and insect studies](research/2026-12-20-r57-tree-insect-art.md) — p26 and p57 share an insect design at fitted scale 1.6, off-axis wing correlation .808. P53/p55 cicada high-pass .997 reproduces earlier reuse. P55 filled and blurred predicts p32 crown .868 at one cutoff, .756 at another. Gaps only partially correspond. Mixed insect forms weaken a literal life cycle. Visual evidence only. | Independent artwork provenance or rendering evidence. |
 
+| R58 | EXACT RASTER REPRESENTATION / EXPLORATORY ILLUSTRATION HISTORY | [Insect raster study](research/2026-12-20-r58-stipple.md) — p57 tight ink bounds admit a 230×262 binary raster with 2033 filled cells, zero disagreement on re-expansion at five cutoffs. R57 p26 map predicts darkness-dependent coverage. Original bitmap dimensions and individual dot rule unresolved. | Original production artwork or independent rendering evidence. |
+
 R17/R18 remain primary; R03 missing original seven-rune constraint sequence. All recent results are specific to tested hypotheses, not proof of unsolvability. No new plaintext.

@@ -1,0 +1,58 @@
+threshold 100 components 377 area quartiles [16. 20. 32.] nearest [ 8.49972985 12.25736234 25.08033057]
+blur radius 0 8 center mean, ring mean, center beats all, ties, pair win+half ties 26.12 22.73 56 6 0.627
+blur radius 0 16 center mean, ring mean, center beats all, ties, pair win+half ties 26.12 20.09 66 1 0.65
+blur radius 0 32 center mean, ring mean, center beats all, ties, pair win+half ties 26.12 15.26 86 1 0.713
+blur radius 4 8 center mean, ring mean, center beats all, ties, pair win+half ties 22.9 21.87 15 0 0.565
+blur radius 4 16 center mean, ring mean, center beats all, ties, pair win+half ties 22.9 19.62 38 0 0.613
+blur radius 4 32 center mean, ring mean, center beats all, ties, pair win+half ties 22.9 15.47 54 0 0.675
+threshold 127 components 377 area quartiles [16. 20. 32.] nearest [ 8.49972985 12.25736234 25.08033057]
+blur radius 0 8 center mean, ring mean, center beats all, ties, pair win+half ties 26.12 22.73 56 6 0.627
+blur radius 0 16 center mean, ring mean, center beats all, ties, pair win+half ties 26.12 20.09 66 1 0.65
+blur radius 0 32 center mean, ring mean, center beats all, ties, pair win+half ties 26.12 15.26 86 1 0.713
+blur radius 4 8 center mean, ring mean, center beats all, ties, pair win+half ties 22.9 21.87 15 0 0.565
+blur radius 4 16 center mean, ring mean, center beats all, ties, pair win+half ties 22.9 19.62 38 0 0.613
+blur radius 4 32 center mean, ring mean, center beats all, ties, pair win+half ties 22.9 15.47 54 0 0.675
+threshold 155 components 377 area quartiles [16. 20. 32.] nearest [ 8.49972985 12.25736234 25.08033057]
+blur radius 0 8 center mean, ring mean, center beats all, ties, pair win+half ties 26.12 22.73 56 6 0.627
+blur radius 0 16 center mean, ring mean, center beats all, ties, pair win+half ties 26.12 20.09 66 1 0.65
+blur radius 0 32 center mean, ring mean, center beats all, ties, pair win+half ties 26.12 15.26 86 1 0.713
+blur radius 4 8 center mean, ring mean, center beats all, ties, pair win+half ties 22.9 21.87 15 0 0.565
+blur radius 4 16 center mean, ring mean, center beats all, ties, pair win+half ties 22.9 19.62 38 0 0.613
+blur radius 4 32 center mean, ring mean, center beats all, ties, pair win+half ties 22.9 15.47 54 0 0.675
+pixel values 24 [  1.   2. 250. 255. 255.]
+edge phase mod8 [1363 1384 1088 1242 1291 1407 1150 1283]
+edge phase mod8 [1272 1187 1377 1591 1077 1237 1258 1609]
+bounds 52 1009 59 1150 (1200, 1060)
+bounds 135 808 147 382 (400, 1050)
+correlation 2 [0.1048, 0.0566, 0.077, 0.0611, 0.1304, 0.0651, 0.0903, 0.058]
+bounds 83 855 94 549 (660, 920)
+correlation 14 [0.0634, 0.0368, 0.1535, -0.0336, 0.0852, -0.039, 0.1574, 0.0112]
+bounds 44 1164 29 420 (460, 1200)
+correlation 55 [0.1341, 0.0209, -0.0212, 0.026, 0.1244, 0.0242, -0.025, 0.0288]
+bounds 49 575 101 689 (690, 590)
+correlation 26 [0.8264, 0.0315, 0.5551, 0.0336, 0.8423, 0.0313, 0.5465, 0.037]
+areas (1, 100) all 538 ROI 377
+areas (2, 100) all 538 ROI 377
+areas (3, 100) all 538 ROI 377
+areas (2, 200) all 560 ROI 387
+areas (1, 1000000.0) all 574 ROI 391
+edges 0 253 [ 59  64  97 101 105 109 114 118 122 126 130 134 139 143 147 151 155 159
+ 164 168 172 176 180 184 189]
+pitch,phase 4.165319999993741 1.1337866395776588 holdout 126 [0.25792    0.50995336 0.56045336] within .51 119
+edges 1 217 [ 52  56  69  73  89  94  98 102 106 114 119 123 127 131 135 139 144 148
+ 152 156 160 164 169 173 177]
+pitch,phase 4.163349999993816 2.03601762487094 holdout 108 [0.2471     0.47150529 0.51703238] within .51 107
+full grid 0 4.1657142857142855 4.166666666666667 missing edges 0 n cells 262
+full grid 1 4.163522012578617 4.16374269005848 missing edges 0 n cells 230
+black cells 2033 binary mismatch 0
+tone 0 2 12510 22 0.0018
+tone 2 10 5017 103 0.0205
+tone 10 30 3332 216 0.0648
+tone 30 256 1796 433 0.2411
+threshold 60 all differing pixels 0 outside 0
+threshold 100 all differing pixels 0 outside 0
+threshold 127 all differing pixels 0 outside 0
+threshold 155 all differing pixels 0 outside 0
+threshold 200 all differing pixels 0 outside 0
+pitch spacings [(218, 44), (192, 38)]
+bounds 742 1700 2029 3121
