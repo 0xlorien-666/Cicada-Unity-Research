@@ -1,7 +1,11 @@
 # START HERE — current research checkpoint
-Updated 2026-12-20 after R52 anchored prime decryption. No verified new LP2 plaintext. User's central premise: Liber Primus may describe distinct reversible operations and coordinate transformations; arrangement may matter before decipherment. Treat this as a working hypothesis.
+Updated 2026-12-20 after R53 prime-square composition. No verified new LP2 plaintext. User's central premise: Liber Primus may describe distinct reversible operations and coordinate transformations; arrangement may matter before decipherment. Treat this as a working hypothesis.
 
-## Latest result · R52
+## Latest result · R53
+
+[Prime-square composition](research/2026-12-20-r53-prime-square-composition.md): 16 fixed combinations of prime clock and source Audio7 powers, no plaintext. Exact DP over 280 independent powers per seven-vector (40 vectors, four models), best candidate score−2.83874 vs rotation mean−2.83864, tail .40; word metric .80, at most one known word. Even arbitrary contiguous power scheduling gives random-control performance. Wrong interpretation favored over this specific extra layer; unrestricted layers not excluded. No new plaintext.
+
+## Previous result · R52
 
 [Anchored prime decryption](research/2026-12-20-r52-anchored-prime-decryption.md): actual prime-minus-one key ranks185..464 (1103..3301), p56 mask calibration85/85 on exact R29 training corpus (alternate79/85). Test8192 masks/operators; no-skip ordinary, best fitted mask1123 first of280 circular rotations, withheld positions rank183/280. Word-aware model selects same first275 but zero known words>=3, score far below known. All812 post-affine remaps best identity, residual IC near uniform. Direct decode fails; no new plaintext. R17/R18 source-defined independent operation necessary.
 
