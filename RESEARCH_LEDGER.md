@@ -188,4 +188,6 @@ Every new experiment must cite the nearest IDs and say what new evidence or meth
 
 | R62 | EXACT RGB COMPARISON | [RGB border comparison](research/2026-12-20-r62-rgb.md) — p40/53/54/55 full 576px left strips identical. Right strips match except 255 pixels on p55 in x1824–1831 y2792–2855. P53/55 registered insect crops differ at 173514 pixels, max 10 grayscale levels. | Further original raster copies. |
 
+| R63 | R62 MARGIN EXCEPTION EXPLAINED | [Wingtip check](research/2026-12-20-r63-wingtip.md) — R62's 255 differing pixels fall on the translated cicada edge. R57 shift predicts all 512 thresholded pixels at 128, including the five dark pixels. Maximum grayscale discrepancy 5. | Different evidence for an independent mark. |
+
 R17/R18 remain primary; R03 missing original seven-rune constraint sequence. All recent results are specific to tested hypotheses, not proof of unsolvability. No new plaintext.

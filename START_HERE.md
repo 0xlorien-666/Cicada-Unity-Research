@@ -1,7 +1,11 @@
 # START HERE — current research checkpoint
-Updated 2026-12-20 after R62 RGB comparison. No verified new LP2 plaintext. User's central premise: Liber Primus may describe distinct reversible operations and coordinate transformations; arrangement may matter before decipherment. Treat this as a working hypothesis.
+Updated 2026-12-20 after R63 wingtip check. No verified new LP2 plaintext. User's central premise: Liber Primus may describe distinct reversible operations and coordinate transformations; arrangement may matter before decipherment. Treat this as a working hypothesis.
 
-## Latest result · R62
+## Latest result · R63
+
+[Wingtip check](research/2026-12-20-r63-wingtip.md) — R62's 255 differing pixels fall on the translated cicada edge. R57 shift predicts all 512 thresholded pixels at 128, including the five dark pixels. Maximum grayscale discrepancy 5.
+
+## Previous result · R62
 
 [RGB border comparison](research/2026-12-20-r62-rgb.md) — p40/53/54/55 full 576px left strips identical. Right strips match except 255 pixels on p55 in x1824–1831 y2792–2855. P53/55 registered insect crops differ at 173514 pixels, max 10 grayscale levels.
 
