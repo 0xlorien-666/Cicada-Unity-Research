@@ -1,7 +1,11 @@
 # START HERE — current research checkpoint
-Updated 2026-12-19 after R46 independent prime-product checksum. No verified new LP2 plaintext. User's central premise: Liber Primus may describe distinct reversible operations and coordinate transformations; arrangement may matter before decipherment. Treat this as a working hypothesis.
+Updated 2026-12-20 after R50 original audio rank bridge. No verified new LP2 plaintext. User's central premise: Liber Primus may describe distinct reversible operations and coordinate transformations; arrangement may matter before decipherment. Treat this as a working hypothesis.
 
-## Latest result · R46
+## Latest result · R50
+
+[Original audio rank bridge](research/2026-12-20-r50-original-audio-rank-bridge.md): archived 761.MP3 full SHA256 matches previous uploaded audio exactly. Original ID3 number authentic at archive-byte level; original Latin token grammar product selects1/48 sequences, exact88/88 p57 body runes. Unique title GP761 (word values72/280/409), artist3301; retrospective inclusive rank span 464−280+1=185, p185=1103. Exact previous negative-exponent hit p16:35; other title-derived addresses fail. No new plaintext. R17/R18 independent source rule required. R03 blocked.
+
+## Previous result · R46
 
 [Independent prime product checksum](research/2026-12-19-r46-independent-product-checksum.md), [product](research/r46_product.js), [erasures](research/r46_erasures.js). Refreshed archived checksum recovery (Welcome515/515, Koan319/319, p56 85/85 with reference sums). Historical audio product1595277641 factors1031/1229/1259 uniquely recovers p57 heading and all cuts7/37/67/95 among812 affine maps and all intervals; synthetic inverse exact. Unsolved transfer ordinary (one affine word-aligned hit p=.65, zero period and Hollow). Actual product-only erased rune recovery with unknown cuts88/88 single,2023/3828 double,75/1000 sampled triple (different sentences strong); original cuts2333 and164. Audio metadata not freshly authenticated. Next seek NEW independent source check values and positional checksum within unit; R17/R18, R03 blocked.
 

@@ -1,0 +1,11 @@
+tag prefix input only; verify full archive separately
+tag bytes 196 frames ['TXXX', 'TIT2', 'TPE1'] artist 3301 title The Instar Emergence
+product/factors 1595277641 [1031, 1229, 1259]
+line1 tokenizations 12 sums [(1257, 1), (1259, 1), (1290, 1), (1334, 2), (1336, 2), (1367, 2), (1411, 1), (1413, 1), (1444, 1)] correct-factor matches [(1259, 1)]
+line2 tokenizations 1 sums [(1031, 1)] correct-factor matches [(1031, 1)]
+line3 tokenizations 4 sums [(1229, 1), (1306, 2), (1383, 1)] correct-factor matches [(1229, 1)]
+title tokenizations 2 sums [(761, 1), (838, 1)] correct-factor matches []
+joint product candidates 1 title candidates 1
+reference heading GP 449 body length 88
+solution 0 line lengths [30, 30, 28] line GP [1259, 1031, 1229] exact rune match True matched 88
+title length 17 rune index sequence (2, 18, 10, 9, 15, 16, 24, 4, 18, 19, 18, 4, 6, 18, 9, 5, 18) word GP [('THE', [72, 149]), ('INSTAR', [280]), ('EMERGENCE', [409])]

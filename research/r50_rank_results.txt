@@ -1,0 +1,5 @@
+THE GP 72 address 393 prime 2699 coord (16, 243) indices [0, 20, 10, 26, 6, 0, 21] positive/negative [[439, 470], [707, -1616]] negative check False
+INSTAR GP 280 address 185 prime 1103 coord (16, 35) indices [15, 26, 24, 16, 2, 17, 21] positive/negative [[569, 614], [910, -2093]] negative check True
+EMERGENCE GP 409 address 56 prime 263 coord (15, 65) indices [12, 5, 0, 6, 3, 2, 24] positive/negative [[416, 518], [605, -1539]] negative check False
+unconstrained THE as T+H+E GP 149 address 316 prime 2089 coord (16, 166) indices [15, 19, 23, 22, 10, 21, 24] positive/negative [[719, 752], [1139, -2610]] negative check False
+artist rank 464 middle inclusive span 280 hex 409 1033 first word +1 73
