@@ -1,0 +1,43 @@
+MODULE [0, 1, 2]
+page 0 identical native L/R to first True True
+80 bboxes [57, 1684, 546, 2957] [1853, 642, 2342, 1915] scores [0.106675, 0.342358, 0.224064, 0.984946] best R180 native affine sign [-1, -1] offset [2399, 3599]
+100 bboxes [57, 1684, 546, 2959] [1853, 640, 2342, 1915] scores [0.109029, 0.34804, 0.227686, 0.985549] best R180 native affine sign [-1, -1] offset [2399, 3599]
+130 bboxes [57, 1684, 546, 2959] [1853, 640, 2342, 1915] scores [0.111965, 0.356601, 0.234877, 0.987491] best R180 native affine sign [-1, -1] offset [2399, 3599]
+page 1 identical native L/R to first False False
+80 bboxes [57, 1684, 544, 2957] [1853, 642, 2342, 1915] scores [0.105871, 0.340253, 0.222174, 0.889456] best R180 native affine sign [-1, -1] offset [2397, 3599]
+100 bboxes [57, 1684, 546, 2957] [1853, 642, 2342, 1915] scores [0.108629, 0.349129, 0.227707, 0.985843] best R180 native affine sign [-1, -1] offset [2399, 3599]
+130 bboxes [57, 1684, 546, 2959] [1853, 640, 2342, 1915] scores [0.112752, 0.357055, 0.235147, 0.988162] best R180 native affine sign [-1, -1] offset [2399, 3599]
+page 2 identical native L/R to first False False
+80 bboxes [57, 1684, 544, 2957] [1853, 642, 2342, 1915] scores [0.105871, 0.340253, 0.222174, 0.889456] best R180 native affine sign [-1, -1] offset [2397, 3599]
+100 bboxes [57, 1684, 546, 2957] [1853, 642, 2342, 1915] scores [0.108629, 0.349129, 0.227707, 0.985843] best R180 native affine sign [-1, -1] offset [2399, 3599]
+130 bboxes [57, 1684, 546, 2959] [1853, 640, 2342, 1915] scores [0.112752, 0.357055, 0.235147, 0.988162] best R180 native affine sign [-1, -1] offset [2399, 3599]
+MODULE [3, 4, 5, 6, 7]
+page 3 identical native L/R to first True True
+80 bboxes [186, 696, 563, 2916] [1836, 696, 2213, 2916] scores [0.023841, 0.998557, 0.023002, 0.049004] best H native affine sign [-1, 1] offset [2399, 0]
+100 bboxes [186, 696, 563, 2916] [1836, 696, 2213, 2916] scores [0.024663, 0.998643, 0.024557, 0.049838] best H native affine sign [-1, 1] offset [2399, 0]
+130 bboxes [184, 696, 563, 2916] [1836, 696, 2215, 2916] scores [0.025613, 0.998827, 0.028088, 0.052599] best H native affine sign [-1, 1] offset [2399, 0]
+page 4 identical native L/R to first False False
+80 bboxes [186, 696, 563, 2917] [1836, 696, 2213, 2917] scores [0.023991, 0.998586, 0.02325, 0.048988] best H native affine sign [-1, 1] offset [2399, 0]
+100 bboxes [186, 696, 563, 2917] [1836, 696, 2213, 2917] scores [0.024745, 0.99882, 0.024627, 0.049721] best H native affine sign [-1, 1] offset [2399, 0]
+130 bboxes [184, 696, 563, 2917] [1836, 696, 2215, 2917] scores [0.025832, 0.998804, 0.028443, 0.052956] best H native affine sign [-1, 1] offset [2399, 0]
+page 5 identical native L/R to first False False
+80 bboxes [186, 696, 563, 2917] [1836, 696, 2213, 2917] scores [0.023991, 0.998586, 0.02325, 0.048988] best H native affine sign [-1, 1] offset [2399, 0]
+100 bboxes [186, 696, 563, 2917] [1836, 696, 2213, 2917] scores [0.024745, 0.99882, 0.024627, 0.049721] best H native affine sign [-1, 1] offset [2399, 0]
+130 bboxes [184, 696, 563, 2917] [1836, 696, 2215, 2917] scores [0.025832, 0.998804, 0.028443, 0.052956] best H native affine sign [-1, 1] offset [2399, 0]
+page 6 identical native L/R to first False False
+80 bboxes [186, 696, 563, 2917] [1836, 696, 2213, 2917] scores [0.023991, 0.998586, 0.02325, 0.048988] best H native affine sign [-1, 1] offset [2399, 0]
+100 bboxes [186, 696, 563, 2917] [1836, 696, 2213, 2917] scores [0.024745, 0.99882, 0.024627, 0.049721] best H native affine sign [-1, 1] offset [2399, 0]
+130 bboxes [184, 696, 563, 2917] [1836, 696, 2215, 2917] scores [0.025832, 0.998804, 0.028443, 0.052956] best H native affine sign [-1, 1] offset [2399, 0]
+page 7 identical native L/R to first False False
+80 bboxes [186, 696, 563, 2917] [1836, 696, 2213, 2917] scores [0.023991, 0.998586, 0.02325, 0.048988] best H native affine sign [-1, 1] offset [2399, 0]
+100 bboxes [186, 696, 563, 2917] [1836, 696, 2213, 2917] scores [0.024745, 0.99882, 0.024627, 0.049721] best H native affine sign [-1, 1] offset [2399, 0]
+130 bboxes [184, 696, 563, 2917] [1836, 696, 2215, 2917] scores [0.025832, 0.998804, 0.028443, 0.052956] best H native affine sign [-1, 1] offset [2399, 0]
+MODULE [54, 55]
+page 54 identical native L/R to first True True
+80 bboxes [28, 800, 567, 2833] [1832, 800, 2371, 2833] scores [0.070462, 0.979695, 0.048055, 0.056482] best H native affine sign [-1, 1] offset [2399, 0]
+100 bboxes [28, 800, 569, 2833] [1830, 800, 2371, 2833] scores [0.075324, 0.980576, 0.050444, 0.059042] best H native affine sign [-1, 1] offset [2399, 0]
+130 bboxes [28, 800, 569, 2833] [1830, 800, 2371, 2833] scores [0.080415, 0.98146, 0.052559, 0.063151] best H native affine sign [-1, 1] offset [2399, 0]
+page 55 identical native L/R to first True False
+80 bboxes [28, 800, 567, 2833] [1832, 800, 2371, 2833] scores [0.070462, 0.979695, 0.048055, 0.056482] best H native affine sign [-1, 1] offset [2399, 0]
+100 bboxes [28, 800, 569, 2833] [1824, 800, 2371, 2833] scores [0.07981, 0.369791, 0.049074, 0.061339] best H native affine sign [-1, 1] offset [2393, 0]
+130 bboxes [28, 800, 569, 2833] [1824, 800, 2371, 2833] scores [0.085009, 0.39258, 0.050868, 0.064624] best H native affine sign [-1, 1] offset [2393, 0]

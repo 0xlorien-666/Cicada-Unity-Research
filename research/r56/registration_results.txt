@@ -1,0 +1,32 @@
+threshold 80 ref (np.int64(45), np.int64(686), np.int64(523), np.int64(2884))
+8 bbox (np.int64(45), np.int64(684), np.int64(524), np.int64(2883)) shift 0 -2 I/H/V/R180 [0.690953 0.05246  0.03229  0.033709] same parity mask False
+9 bbox (np.int64(1829), np.int64(686), np.int64(2307), np.int64(2884)) shift 1784 0 I/H/V/R180 [0.962359 0.052756 0.032614 0.031368] same parity mask True
+10 bbox (np.int64(45), np.int64(686), np.int64(523), np.int64(2884)) shift 0 0 I/H/V/R180 [1.       0.051638 0.032708 0.031932] same parity mask True
+11 bbox (np.int64(1829), np.int64(686), np.int64(2307), np.int64(2884)) shift 1784 0 I/H/V/R180 [0.962359 0.052756 0.032614 0.031368] same parity mask True
+12 bbox (np.int64(45), np.int64(686), np.int64(523), np.int64(2884)) shift 0 0 I/H/V/R180 [1.       0.051638 0.032708 0.031932] same parity mask True
+13 bbox (np.int64(1829), np.int64(686), np.int64(2307), np.int64(2884)) shift 1784 0 I/H/V/R180 [0.962359 0.052756 0.032614 0.031368] same parity mask True
+14 bbox (np.int64(45), np.int64(686), np.int64(523), np.int64(2884)) shift 0 0 I/H/V/R180 [1.       0.051638 0.032708 0.031932] same parity mask True
+threshold 100 ref (np.int64(45), np.int64(684), np.int64(523), np.int64(2885))
+8 bbox (np.int64(45), np.int64(684), np.int64(524), np.int64(2885)) shift 0 0 I/H/V/R180 [0.749562 0.058377 0.036951 0.038199] same parity mask False
+9 bbox (np.int64(1829), np.int64(684), np.int64(2307), np.int64(2885)) shift 1784 0 I/H/V/R180 [0.967157 0.060131 0.037177 0.037262] same parity mask True
+10 bbox (np.int64(45), np.int64(684), np.int64(523), np.int64(2885)) shift 0 0 I/H/V/R180 [1.       0.059387 0.037227 0.037837] same parity mask True
+11 bbox (np.int64(1829), np.int64(684), np.int64(2307), np.int64(2885)) shift 1784 0 I/H/V/R180 [0.967157 0.060131 0.037177 0.037262] same parity mask True
+12 bbox (np.int64(45), np.int64(684), np.int64(523), np.int64(2885)) shift 0 0 I/H/V/R180 [1.       0.059387 0.037227 0.037837] same parity mask True
+13 bbox (np.int64(1829), np.int64(684), np.int64(2307), np.int64(2885)) shift 1784 0 I/H/V/R180 [0.967157 0.060131 0.037177 0.037262] same parity mask True
+14 bbox (np.int64(45), np.int64(684), np.int64(523), np.int64(2885)) shift 0 0 I/H/V/R180 [1.       0.059387 0.037227 0.037837] same parity mask True
+threshold 130 ref (np.int64(43), np.int64(682), np.int64(525), np.int64(2887))
+8 bbox (np.int64(43), np.int64(682), np.int64(525), np.int64(2885)) shift 0 0 I/H/V/R180 [0.781951 0.070665 0.044446 0.040922] same parity mask False
+9 bbox (np.int64(1827), np.int64(682), np.int64(2309), np.int64(2887)) shift 1784 0 I/H/V/R180 [0.97065  0.070675 0.045465 0.043021] same parity mask True
+10 bbox (np.int64(43), np.int64(682), np.int64(525), np.int64(2887)) shift 0 0 I/H/V/R180 [1.       0.070546 0.045841 0.043757] same parity mask True
+11 bbox (np.int64(1827), np.int64(682), np.int64(2309), np.int64(2887)) shift 1784 0 I/H/V/R180 [0.97065  0.070675 0.045465 0.043021] same parity mask True
+12 bbox (np.int64(43), np.int64(682), np.int64(525), np.int64(2887)) shift 0 0 I/H/V/R180 [1.       0.070546 0.045841 0.043757] same parity mask True
+13 bbox (np.int64(1827), np.int64(682), np.int64(2309), np.int64(2887)) shift 1784 0 I/H/V/R180 [0.97065  0.070675 0.045465 0.043021] same parity mask True
+14 bbox (np.int64(43), np.int64(682), np.int64(525), np.int64(2887)) shift 0 0 I/H/V/R180 [1.       0.070546 0.045841 0.043757] same parity mask True
+control horizontal reflection [np.float64(0.070546), np.float64(1.0), np.float64(0.043757), np.float64(0.045841)]
+same side grayscale 8 identical pixels count 1888534 total 2073600 mean abs diff 1.2760276813271605
+same side grayscale 9 identical pixels count 2073600 total 2073600 mean abs diff 0.0
+same side grayscale 10 identical pixels count 2073600 total 2073600 mean abs diff 0.0
+same side grayscale 11 identical pixels count 2073600 total 2073600 mean abs diff 0.0
+same side grayscale 12 identical pixels count 2073600 total 2073600 mean abs diff 0.0
+same side grayscale 13 identical pixels count 2073600 total 2073600 mean abs diff 0.0
+same side grayscale 14 identical pixels count 2073600 total 2073600 mean abs diff 0.0

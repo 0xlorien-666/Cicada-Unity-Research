@@ -1,7 +1,11 @@
 # START HERE — current research checkpoint
-Updated 2026-12-20 after R55 Roots stride verification. No verified new LP2 plaintext. User's central premise: Liber Primus may describe distinct reversible operations and coordinate transformations; arrangement may matter before decipherment. Treat this as a working hypothesis.
+Updated 2026-12-20 after R56 native artwork geometry. No verified new LP2 plaintext. User's central premise: Liber Primus may describe distinct reversible operations and coordinate transformations; arrangement may matter before decipherment. Treat this as a working hypothesis.
 
-## Latest result · R55
+## Latest result · R56
+
+[Native artwork geometry](research/2026-12-20-r56-native-artwork-geometry.md): original artwork native pixel transformations confirmed: Cross180° (IoU .986), Spirals horizontal mirror (.999), Roots translation+1784px (not reflection, .967), Hollow horizontal mirror (.981). Exact repeated margin pixel copies. Literal Cross artwork axis yields zero aligned text pairs at20px; other coordinate controls negative. Ordinary rune shape templates recognize604/604 withheld glyphs, yet no distinct-letter conversion qualifies under H/V/R180/R90; restricted invariant counts7/7/5/0. Actual artwork transforms established; address/symbol interpretation not solved.
+
+## Previous result · R55
 
 [Roots stride verification](research/2026-12-20-r55-roots-stride-verification.md): three archival copies agree on all1729 runes and all word cuts. Same dual checksum pairs at376/585 (219,58) and1033/1451 (185,51) are 209 and418 apart; corrected gcd family .05473, factor family .09370, fixed holdout stride0/71. Further 209-step positions not full words; 418 pair translation/mirror negative. Triangular index midpoint529.5 impossible for any integer-index triple; END not obtained. 1451 outside prior 216-member orbit. No verified new plaintext.
 

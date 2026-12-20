@@ -1,0 +1,42 @@
+PAGE 1 bands 12 lines 12
+accepted 266 excluded rows []
+PAGE 2 bands 9 lines 9
+accepted 182 excluded rows [(9, 19, 20)]
+PAGE 4 bands 12 lines 12
+accepted 261 excluded rows []
+PAGE 5 bands 12 lines 12
+accepted 263 excluded rows []
+PAGE 7 bands 10 lines 11
+PAGE 9 bands 12 lines 12
+accepted 268 excluded rows []
+PAGE 10 bands 12 lines 12
+accepted 240 excluded rows [(8, 23, 24)]
+PAGE 11 bands 12 lines 12
+accepted 273 excluded rows []
+PAGE 12 bands 12 lines 12
+accepted 261 excluded rows []
+PAGE 13 bands 12 lines 12
+accepted 272 excluded rows []
+PAGE 14 bands 7 lines 7
+accepted 129 excluded rows [(7, 8, 9)]
+PAGE 55 bands 4 lines 4
+accepted 68 excluded rows [(4, 8, 9)]
+plant 261 261 True
+test cross 1 1 pairs 0
+test cross 2 2 pairs 0
+test spirals 4 4 pairs 93
+actual [2 4 2] expected [3.221 2.839 3.198]
+test spirals 5 5 pairs 99
+actual [6 4 3] expected [3.141 3.886 3.202]
+unregistered page 7 7
+MODULE spirals count 192 obs [8 8 5] mean [6.362 6.725 6.4  ] family p 0.5690215489225539
+test roots 9 10 pairs 112
+actual [3 0 3] expected [3.603 3.902 3.767]
+test roots 11 12 pairs 193
+actual [4 6 5] expected [6.546 7.098 6.879]
+test roots 13 14 pairs 96
+actual [6 2 5] expected [3.426 3.375 3.853]
+MODULE roots count 401 obs [13  8 13] mean [13.576 14.375 14.499] family p 0.9325533723313835
+test hollow 55 55 pairs 19
+actual [2 1 1] expected [0.791 0.649 0.574]
+MODULE hollow count 19 obs [2 1 1] mean [0.791 0.649 0.574] family p 0.37343132843357835
