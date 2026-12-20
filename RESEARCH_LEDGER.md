@@ -182,4 +182,6 @@ Every new experiment must cite the nearest IDs and say what new evidence or meth
 
 | R59 | ARTWORK RASTER AND TONE CONTROLS | [Insect print comparison](research/2026-12-20-r59-insect-print.md) — R58 grid fits all 470 distinct p57 insect transition coordinates, versus 28–33% of each control axis. Plain tight resize misses 4037 pixels. P26 local tone accounts for most excess p57 wing adjacency under fine bins, with 209 observed vs 198 expected. | Original layered artwork or independent rendering evidence. |
 
+| R60 | ARTWORK ORIENTATION | [Wing orientation](research/2026-12-20-r60-wing-orientation.md) — R57 scale 1.60 with text masked gives matching left/right shift estimates on all four p26 insects at blur 4. Upright beats reflected across all 12 paired settings. Copies too similar to identify one source. | Independent source art. |
+
 R17/R18 remain primary; R03 missing original seven-rune constraint sequence. All recent results are specific to tested hypotheses, not proof of unsolvability. No new plaintext.

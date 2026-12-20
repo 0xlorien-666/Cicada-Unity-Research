@@ -1,7 +1,11 @@
 # START HERE — current research checkpoint
-Updated 2026-12-20 after R59 insect print comparison. No verified new LP2 plaintext. User's central premise: Liber Primus may describe distinct reversible operations and coordinate transformations; arrangement may matter before decipherment. Treat this as a working hypothesis.
+Updated 2026-12-20 after R60 wing orientation. No verified new LP2 plaintext. User's central premise: Liber Primus may describe distinct reversible operations and coordinate transformations; arrangement may matter before decipherment. Treat this as a working hypothesis.
 
-## Latest result · R59
+## Latest result · R60
+
+[Wing orientation](research/2026-12-20-r60-wing-orientation.md) — R57 scale 1.60 with text masked gives matching left/right shift estimates on all four p26 insects at blur 4. Upright beats reflected across all 12 paired settings. Copies too similar to identify one source.
+
+## Previous result · R59
 
 [Insect print comparison](research/2026-12-20-r59-insect-print.md) — R58 grid fits all 470 distinct p57 insect transition coordinates, versus 28–33% of each control axis. Plain tight resize misses 4037 pixels. P26 local tone accounts for most excess p57 wing adjacency under fine bins, with 209 observed vs 198 expected.
 

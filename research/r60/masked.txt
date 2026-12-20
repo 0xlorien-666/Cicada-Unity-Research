@@ -1,0 +1,27 @@
+blur 4
+UL 1 [(np.int64(0), np.int64(4), np.float64(0.8005)), (np.int64(0), np.int64(4), np.float64(0.8222))] 0.8114
+UL -1 [(np.int64(-4), np.int64(4), np.float64(0.632)), (np.int64(4), np.int64(4), np.float64(0.6002))] 0.6161
+UR 1 [(np.int64(0), np.int64(4), np.float64(0.8015)), (np.int64(0), np.int64(4), np.float64(0.8135))] 0.8075
+UR -1 [(np.int64(-4), np.int64(4), np.float64(0.5956)), (np.int64(4), np.int64(4), np.float64(0.6014))] 0.5985
+LL 1 [(np.int64(0), np.int64(8), np.float64(0.7954)), (np.int64(0), np.int64(8), np.float64(0.8204))] 0.8079
+LL -1 [(np.int64(-4), np.int64(0), np.float64(0.5985)), (np.int64(4), np.int64(4), np.float64(0.6399))] 0.6192
+LR 1 [(np.int64(0), np.int64(4), np.float64(0.7223)), (np.int64(0), np.int64(4), np.float64(0.8193))] 0.7708
+LR -1 [(np.int64(-4), np.int64(4), np.float64(0.6279)), (np.int64(4), np.int64(4), np.float64(0.657))] 0.6424
+blur 2
+UL 1 [(np.int64(0), np.int64(4), np.float64(0.6299)), (np.int64(0), np.int64(4), np.float64(0.6612))] 0.6456
+UL -1 [(np.int64(-4), np.int64(4), np.float64(0.4715)), (np.int64(4), np.int64(4), np.float64(0.4467))] 0.4591
+UR 1 [(np.int64(0), np.int64(4), np.float64(0.6312)), (np.int64(0), np.int64(4), np.float64(0.6524))] 0.6418
+UR -1 [(np.int64(-4), np.int64(4), np.float64(0.447)), (np.int64(4), np.int64(4), np.float64(0.4485))] 0.4478
+LL 1 [(np.int64(0), np.int64(8), np.float64(0.6245)), (np.int64(0), np.int64(8), np.float64(0.6593))] 0.6419
+LL -1 [(np.int64(0), np.int64(4), np.float64(0.531)), (np.int64(4), np.int64(0), np.float64(0.4352))] 0.4831
+LR 1 [(np.int64(0), np.int64(4), np.float64(0.5647)), (np.int64(0), np.int64(8), np.float64(0.6495))] 0.6071
+LR -1 [(np.int64(0), np.int64(8), np.float64(0.5311)), (np.int64(4), np.int64(4), np.float64(0.5023))] 0.5167
+blur 8
+UL 1 [(np.int64(0), np.int64(4), np.float64(0.8918)), (np.int64(0), np.int64(4), np.float64(0.9099))] 0.9008
+UL -1 [(np.int64(-8), np.int64(0), np.float64(0.6684)), (np.int64(4), np.int64(4), np.float64(0.7248))] 0.6966
+UR 1 [(np.int64(0), np.int64(4), np.float64(0.8925)), (np.int64(0), np.int64(4), np.float64(0.9013))] 0.8969
+UR -1 [(np.int64(-8), np.int64(0), np.float64(0.6196)), (np.int64(4), np.int64(4), np.float64(0.725))] 0.6723
+LL 1 [(np.int64(0), np.int64(8), np.float64(0.8889)), (np.int64(0), np.int64(8), np.float64(0.9079))] 0.8984
+LL -1 [(np.int64(-4), np.int64(0), np.float64(0.7358)), (np.int64(4), np.int64(0), np.float64(0.7223))] 0.729
+LR 1 [(np.int64(0), np.int64(4), np.float64(0.8123)), (np.int64(0), np.int64(4), np.float64(0.909))] 0.8606
+LR -1 [(np.int64(-4), np.int64(4), np.float64(0.7498)), (np.int64(4), np.int64(4), np.float64(0.7743))] 0.762
