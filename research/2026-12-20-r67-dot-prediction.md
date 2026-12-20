@@ -1,0 +1,7 @@
+# R67 — predicting page 57 dots from page 26
+
+Run from research with R59 grid output, R60 copies.py and R66 verify.py in place, plus original p26. Use OPENBLAS_NUM_THREADS=1. Run [test.py](r67/test.py), [check.py](r67/check.py), [tail.py](r67/tail.py) with Python. Logs [initial](r67/log.txt), [refinement](r67/check.txt), [tail](r67/tail.txt). Counts are true positive, false positive, missed, F1.
+
+Use the top-left p26 illustration darkness sampled bilinearly with a diagonal affine map, gain and offset, compared to the fixed R66 GLib draw +0.5. Fit these six parameters on left columns 0–114 of the recovered p57 raster. Prior registration and grid used familiar images. This is exploratory with a spatial split, not a blind replication. The first softplus fit on the left gave .83741 right F1 and upper-left training gave .85033. After reviewing errors I changed loss to smooth misclassification, fit on the left and compared four source variants. Single upper-left had best left F1 (.91880) and right (.89483). Right 787 TP 85 FP 100 FN, shifting draws ±1 column .35011/.35738 and reversing source columns .53798. Top-right copy using same parameters .88927. Full .90851 includes training. No replication of earlier claimed .96.
+
+Rows 240–261 (exploratory) contain 76/204 false positives, all in columns 98–130. Those rows map to about y1794–1849 on p26, just across the margin drawings’ join around y1789. This is consistent with contamination by the opposing drawing. Combining copies did not fix it. No production order or exact file attribution follows.
