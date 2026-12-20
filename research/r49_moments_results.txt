@@ -1,0 +1,10 @@
+moment rows opening,mobius,delta [ 111  419 1102] [ 121  457 1173] [10 38 71]
+target negative Taylor [  910 -2093]
+neighbor block -7 delta [ -30 -122 -427] negative Taylor [ 446 -913]
+neighbor block 7 delta [ -15  -68 -222] negative Taylor [  762 -1706]
+index and GP sums only 11408502
+plus triangle exact 67620 inventory count 30
+plus T2 only 720 T3 only 689 both 12
+both gate candidates [(23, 9, 20, 4, 24, 17, 24), (24, 8, 24, 5, 21, 23, 16), (25, 17, 26, 12, 24, 6, 11), (15, 26, 24, 16, 2, 17, 21), (27, 17, 16, 18, 2, 24, 17), (23, 24, 8, 18, 5, 18, 25), (27, 24, 9, 18, 9, 24, 10), (24, 18, 5, 23, 16, 26, 9), (18, 8, 23, 24, 18, 5, 25), (25, 26, 8, 24, 18, 11, 9), (21, 24, 21, 24, 19, 6, 6), (14, 2, 25, 25, 16, 19, 20)]
+candidate coefficients and hamming to real [([1092, -2548], 6), ([1001, -2275], 6), ([728, -1547], 7), ([910, -2093], 0), ([910, -2093], 6), ([1001, -2366], 7), ([819, -1820], 7), ([910, -2002], 7), ([1001, -2275], 7), ([728, -1547], 6), ([637, -1274], 7), ([1092, -2457], 7)]
+retrospective label null counts GPdelta,triangleDelta,both,all target moments,both+all [740, 121, 3, 1, 0] of 100000

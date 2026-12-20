@@ -1,0 +1,10 @@
+opening position377, Mobius185 difference [2, 2, 2, 14, 27, 25, 25] signed [2, 2, 2, 14, -2, -4, -4]
+n overlap 537 denom full,left,right,local-adj,local-collision,prev7,next7 [536, 183, 345, 6, 21, 7, 7]
+metrics [18, 8, 7, 3, 4, 0, 1] mean [18.95776135  6.46356917 12.20380148  0.21172122  0.72914467  0.24445618
+  0.26610348] rotation tails [0.63991552 0.31626188 0.96092925 0.00105597 0.01214361 1.
+ 0.23600845]
+local difference previous/current/next [[0, 24, 21, 7, 4, 0, 1], [2, 2, 2, 14, 27, 25, 25], [2, 0, 16, 27, 24, 9, 23]]
+rotation local>=3 runs and >=4 collision 2 of 1894
+Pythagorean legs [(1033, (192, 1015)), (3301, (2940, 1501))]
+fixed rank+leg 1033 addr 377 page local (1, 115) triangle 1102 Taylor +/- [[637, 728], [982, -2347]] cross page False
+fixed rank+leg 3301 addr 3125 page local (12, 192) triangle 608 Taylor +/- [[344, 305], [572, -1221]] cross page False

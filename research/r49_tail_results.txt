@@ -1,0 +1,8 @@
+missing source count 180 tail [1103, 1109, 1117, 1123, 1129, 1151, 1153, 1163, 1171, 1181, 1187, 1193, 1201, 1213, 1217, 1223] rank range185..200
+grid fib primes [2, 3, 5, 7, 13, 23, 43, 79, 149, 263, 463, 829, 1481, 2593, 4507, 7817]
+raw16 score -3.8106327262856268 solved p56/57 scores -2.700669652243612 -2.6356131788215746
+direct index equalities [0, 1, 0]
+key [1102, 1108, 1116, 1122, 1128, 1150, 1152, 1162, 1170, 1180, 1186, 1192, 1200, 1212, 1216, 1222] score -3.8979376287721266 within section windows >= 1199 of 1879 plant -2.5860732742333843
+key [1101, 1106, 1112, 1116, 1116, 1128, 1110, 1084, 1022, 918, 724, 364, -280, -1380, -3290, -6594] score -4.103585455638041 within section windows >= 1752 of 1879 plant -2.5860732742333843
+p56 calibrated totient exact 85
+12 candidates same-shift adj counts [0, 0, 0, 3, 0, 0, 1, 0, 0, 0, 0, 0] max indices [3] unique decoded ciphertext matches actual True max shift vector [2, 2, 2, 14, 27, 25, 25]

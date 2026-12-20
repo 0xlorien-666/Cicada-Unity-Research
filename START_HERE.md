@@ -141,3 +141,7 @@ The continuation branch `research/r31-weather-continuation-20261218` contains R3
 
 ## 19 Dec R48 active-branch restart
 Read [R48 1103 rank–triangular bridge](research/2026-12-19-r48-1103-rank-triangular-bridge.md): user recalled 1103 (not 1033). Exact phi(1103)=1102 selects previous known R03 ciphertext under prior fitted gates; pi(1103)=185 below p15 numeric grid matches R47 p16:35 negative exponent hit. These are exact retrospective cross-references, not blind decryption or independently authenticated checksum. Fixed pi(3301) target and 280-rune block negative. Source Fibonacci Binet via 3301,1103 exact; Q-only text tests negative. Next: authenticate original 1103 clue/role separately, pre-register a fresh target from source; retain R03 missing ledger blocker and R17/R18. No verified new plaintext.
+
+
+## 20 Dec R49 linked-window restart
+Read [R49 linked-window reconstruction](research/2026-12-20-r49-linked-window-reconstruction.md): exact arithmetic and retrospective reconstruction of R47 p16:35 ciphertext using R48 opening group, GP/triangular moment deltas and local shift-run maximum. 12 moment candidates, unique actual max run; not blind decryption. Bounded historical archive finds1103 only in missing-prime list, first of last16. 3301 Pythagorean address counterpart and 16-prime-tail key fail; full overlap not a continuing shift pattern. Next seek authentic independent moment/phase for a fresh target rather than add fitted constraints. R03 ledger remains missing; no verified new plaintext.
