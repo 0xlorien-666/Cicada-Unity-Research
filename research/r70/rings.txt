@@ -1,0 +1,14 @@
+centres 395.5 1476.5
+sectors with pixel above 5 12 of 12
+sectors with pixel above 10 12 of 12
+sectors with pixel above 15 12 of 12
+sector maxima [25, 32, 37, 35, 31, 33, 19, 28, 36, 34, 29, 28]
+within radius 17, >10 on rim vs total 165 168
+best [(np.float64(13.275167785234899), 0, 0), (np.float64(12.59731543624161), 0, 1), (np.float64(12.134228187919463), 1, 0)] actual 13.275167785234899 rank 1
+centres 379.5 1540.0
+sectors with pixel above 5 12 of 12
+sectors with pixel above 10 12 of 12
+sectors with pixel above 15 12 of 12
+sector maxima [25, 38, 35, 28, 24, 31, 29, 31, 42, 34, 22, 28]
+within radius 17, >10 on rim vs total 156 156
+best [(np.float64(13.212328767123287), 0, 0), (np.float64(12.294520547945206), 0, 1), (np.float64(12.253424657534246), 1, 0)] actual 13.212328767123287 rank 1
