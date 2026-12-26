@@ -1,4 +1,4 @@
-# Research ledger — updated 2026-12-21
+# Research ledger — updated 2026-12-26
 No verified new LP2 plaintext. Read MASTER_HANDOFF.md for detailed methods and archive provenance. Stable IDs survive chat transitions. Status vocabulary: ESTABLISHED (observed or exact math, not intent), REPORTED (not reproduced), EXPLORATORY (selection/controls incomplete), NEGATIVE (only specified experiment), BLOCKED (missing evidence), OPEN (new independent test).
 
 [Current checkpoint](START_HERE.md) · [Source review](research/2026-12-21-r76-emergence-review.md)
@@ -87,7 +87,7 @@ No verified new LP2 plaintext. Read MASTER_HANDOFF.md for detailed methods and a
 | R63 | R62 MARGIN EXCEPTION EXPLAINED | [Wingtip check](research/2026-12-20-r63-wingtip.md) — R62's 255 differing pixels fall on the translated cicada edge. R57 shift predicts all 512 thresholded pixels at 128, including the five dark pixels. Maximum grayscale discrepancy 5. | Different evidence for an independent mark. |
 | R64 | ARCHIVED LOGO PLACEMENT | [Archived 2012 logo and LP2 placement](research/2026-12-20-r64-archived-logo.md) — archived 530×322 cicada fits 1200×729 at (602,2515) and (668,2582), correlation .99809. Separate wing fits agree to rounding. Height follows proportional resize. 511/512 R62 pixels match. Tree evidence remains threshold-sensitive. | Original production layers or earlier source photo. |
 
-## Artwork comparisons and source review · R65–R83
+## Artwork comparisons and source review · R65–R85
 
 | ID | Status | Evidence and result | Revisit when |
 |---|---|---|---|
@@ -111,6 +111,7 @@ No verified new LP2 plaintext. Read MASTER_HANDOFF.md for detailed methods and a
 | R82 | OBSERVED / INTERPRETATION OPEN | [All 58 pages](research/2026-12-21-r82-visual-story.md) — Identical outer strips across 40–55. Four insect figures on each of 24–26. The final return supports a theme, with no unique visual narrative. | Independent reading blind to the parable or documented artist commentary. |
 | R83 | SOURCE REVIEW | [Blake, Daniel and Milton](research/2026-12-21-r83-blake-and-daniel.md) — Bosman's Daniel connection predates this review. Daniel's tree represents the king. The Fitzwilliam Museum links the cover's compass artwork to Milton's passage on circumference. | Exact cover print attribution or independent evidence of author intent. |
 | R84 | OBSERVED / SOURCE REVIEW | [Cover provenance](research/2026-12-21-r84-cover-provenance.md) — matching archival copies; Tate Nebuchadnezzar and Newton visual matches (.917/.975). Viscomi groups those two works with Minneapolis Nebuchadnezzar ca. 1805 and records the Tate pair's same-day purchase. Right and lower editions unresolved. | Independent high-resolution impression comparison. |
+| R85 | SOURCE REVIEW | [Fourfold vision](research/2026-12-26-r85-fourfold-vision.md) — Blake's 1802 letter connects inward and outward perception with Newton. Its recipient purchased the Tate pair. The complete 1805 purchase differs from the collage. | Direct attribution or evidence of a particular edition used by the designers. |
 
 ## Historical notes through R64
 
