@@ -87,7 +87,7 @@ No verified new LP2 plaintext. Read MASTER_HANDOFF.md for detailed methods and a
 | R63 | R62 MARGIN EXCEPTION EXPLAINED | [Wingtip check](research/2026-12-20-r63-wingtip.md) — R62's 255 differing pixels fall on the translated cicada edge. R57 shift predicts all 512 thresholded pixels at 128, including the five dark pixels. Maximum grayscale discrepancy 5. | Different evidence for an independent mark. |
 | R64 | ARCHIVED LOGO PLACEMENT | [Archived 2012 logo and LP2 placement](research/2026-12-20-r64-archived-logo.md) — archived 530×322 cicada fits 1200×729 at (602,2515) and (668,2582), correlation .99809. Separate wing fits agree to rounding. Height follows proportional resize. 511/512 R62 pixels match. Tree evidence remains threshold-sensitive. | Original production layers or earlier source photo. |
 
-## Artwork comparisons and source review · R65–R86
+## Artwork comparisons and source review · R65–R87
 
 | ID | Status | Evidence and result | Revisit when |
 |---|---|---|---|
@@ -113,6 +113,7 @@ No verified new LP2 plaintext. Read MASTER_HANDOFF.md for detailed methods and a
 | R84 | OBSERVED / SOURCE REVIEW | [Cover provenance](research/2026-12-21-r84-cover-provenance.md) — matching archival copies; Tate Nebuchadnezzar and Newton visual matches (.917/.975). Viscomi groups those two works with Minneapolis Nebuchadnezzar ca. 1805 and records the Tate pair's same-day purchase. Right and lower editions unresolved. | Independent high-resolution impression comparison. |
 | R85 | SOURCE REVIEW | [Fourfold vision](research/2026-12-26-r85-fourfold-vision.md) — Blake's 1802 letter connects inward and outward perception with Newton. Its recipient purchased the Tate pair. The complete 1805 purchase differs from the collage. | Direct attribution or evidence of a particular edition used by the designers. |
 | R86 | SOURCE REVIEW | [Law and life](research/2026-12-26-r86-law-and-life.md) — Blake places the law proverb under Nebuchadnezzar and closes the following song with the holiness of life. America plate 8 repeats this order. | Direct attribution or distinctive variant identifying an edition. |
+| R87 | SOURCE REVIEW | [Urizen and adherence](research/2026-12-26-r87-urizen.md) — Chapters V and VIII–IX pair two woven barriers. LP1 pairs reason and dogma under adherence. Two common four-word overlaps, none longer in the selected text. | Direct attribution or independent evidence of an edition. |
 
 ## Historical notes through R64
 
