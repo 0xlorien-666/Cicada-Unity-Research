@@ -1,6 +1,6 @@
 # Unity research checkpoint
 
-**26 December 2026 · R89 · No new LP2 plaintext verified.** R89 compares Blake’s circumference and the insect identity question. LP2 page numbers follow filenames 0–57. LP1 has its own numbering.
+**26 December 2026 · R90 · No new LP2 plaintext verified.** R90 compares Blake’s revisions and historical parallels to both koans. LP2 page numbers follow filenames 0–57. LP1 has its own numbering.
 
 ## Resume here
 
@@ -10,6 +10,7 @@ Use the [ledger](RESEARCH_LEDGER.md) for the status and evidence behind each ID.
 |---|---|---|
 | Who is seeking whom? | [R77–80](research/2026-12-21-r77-r80-reader.md) | The search changes direction in 2012. The 2016 wording combines both roles. |
 | Full visual inventory | [R82](research/2026-12-21-r82-visual-story.md) | The p40–55 frame stays fixed, then disappears. The p24–26 insect returns alone. |
+| Gates and the two koans | [R90](research/2026-12-26-r90-gates-and-koans.md) | Blake changes the speaker. De Mello and Tolle provide closer parallels to the dialogues. |
 | Identity and the circumference | [R89](research/2026-12-26-r89-blake-identity.md) | Soto connected Blake’s insect emblem to Carroll in 2010. Jerusalem distinguishes the husk from the circumference. |
 | Branches, roots and enclosure | [R88](research/2026-12-26-r88-los-ahania.md) | Ahania’s boughs become roots. Los gains movement through organization. No shared three-word phrase in the selected LP1 sample. |
 | Urizen and adherence | [R87](research/2026-12-26-r87-urizen.md) | Science and Religion both obscure perception in Blake. No distinctive shared long phrase in the comparison. |
