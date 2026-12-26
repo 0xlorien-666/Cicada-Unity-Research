@@ -1,6 +1,6 @@
 # Unity research checkpoint
 
-**26 December 2026 · R91 · No new LP2 plaintext verified.** R91 compares what the two koans preserve and where each stops. LP2 page numbers follow filenames 0–57. LP1 has its own numbering.
+**26 December 2026 · R92 · No new LP2 plaintext verified.** R92 traces the closing pages back to Welcome through both koans. LP2 page numbers follow filenames 0–57. LP1 has its own numbering.
 
 ## Resume here
 
@@ -10,6 +10,7 @@ Use the [ledger](RESEARCH_LEDGER.md) for the status and evidence behind each ID.
 |---|---|---|
 | Who is seeking whom? | [R77–80](research/2026-12-21-r77-r80-reader.md) | The search changes direction in 2012. The 2016 wording combines both roles. |
 | Full visual inventory | [R82](research/2026-12-21-r82-visual-story.md) | The p40–55 frame stays fixed, then disappears. The p24–26 insect returns alone. |
+| Opening and closing vocabulary | [R92](research/2026-12-26-r92-return-to-welcome.md) | All five words occurring once in each of LP1 and the readable LP2 ending occur in Welcome. One shared phrase accounts for two words. |
 | What survives the lesson? | [R91](research/2026-12-26-r91-what-survives.md) | The narrator reuses the profession after its rejection. Admission and enlightenment occur at different points. |
 | Gates and the two koans | [R90](research/2026-12-26-r90-gates-and-koans.md) | Blake changes the speaker. De Mello and Tolle provide closer parallels to the dialogues. |
 | Identity and the circumference | [R89](research/2026-12-26-r89-blake-identity.md) | Soto connected Blake’s insect emblem to Carroll in 2010. Jerusalem distinguishes the husk from the circumference. |

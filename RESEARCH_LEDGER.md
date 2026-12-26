@@ -87,7 +87,7 @@ No verified new LP2 plaintext. Read MASTER_HANDOFF.md for detailed methods and a
 | R63 | R62 MARGIN EXCEPTION EXPLAINED | [Wingtip check](research/2026-12-20-r63-wingtip.md) — R62's 255 differing pixels fall on the translated cicada edge. R57 shift predicts all 512 thresholded pixels at 128, including the five dark pixels. Maximum grayscale discrepancy 5. | Different evidence for an independent mark. |
 | R64 | ARCHIVED LOGO PLACEMENT | [Archived 2012 logo and LP2 placement](research/2026-12-20-r64-archived-logo.md) — archived 530×322 cicada fits 1200×729 at (602,2515) and (668,2582), correlation .99809. Separate wing fits agree to rounding. Height follows proportional resize. 511/512 R62 pixels match. Tree evidence remains threshold-sensitive. | Original production layers or earlier source photo. |
 
-## Artwork comparisons and source review · R65–R91
+## Artwork comparisons and source review · R65–R92
 
 | ID | Status | Evidence and result | Revisit when |
 |---|---|---|---|
@@ -118,6 +118,7 @@ No verified new LP2 plaintext. Read MASTER_HANDOFF.md for detailed methods and a
 | R89 | SOURCE REVIEW | [Blake and identity](research/2026-12-26-r89-blake-identity.md) — Night II pairs wings and holiness. Jerusalem 69, 71 and 98 complicate the circumference reading. Pre-Cicada comparison of insect and identity in Soto (2010). | Documented attribution or distinctive match to a source edition. |
 | R90 | SOURCE REVIEW | [Gates and koans](research/2026-12-26-r90-gates-and-koans.md) — Emblems 1, 6 and 11 shift perspective in the Keys. Earlier accounts of profession and inner denial in de Mello and Tolle. | Traceable quotation, dated acknowledgement, or edition-specific evidence. |
 | R91 | OBSERVATION / INTERPRETATION | [What survives]( research/2026-12-26-r91-what-survives.md ) — Professor remains a narrative label. Four rejected descriptions precede the four-things instruction. The second dialogue revisits the I. | Independent evidence linking the four descriptions to a daily practice. |
+| R92 | OBSERVED / RETROSPECTIVE | [Return to Welcome](research/2026-12-26-r92-return-to-welcome.md) — The five once-per-side words all come from Welcome. Page 56 revisits the pilgrim and depth. Page 57 revisits the instar and emergence. | Check other editions and additional verified readable passages. |
 
 ## Historical notes through R64
 
