@@ -1,6 +1,6 @@
 # Unity research checkpoint
 
-**26 December 2026 · R85 · No new LP2 plaintext verified.** R85 connects Blake’s letter on fourfold vision with the buyer of the Tate pair. LP2 page numbers follow filenames 0–57. LP1 has its own numbering.
+**26 December 2026 · R86 · No new LP2 plaintext verified.** R86 connects the cover subject to the order of ideas in LP1. LP2 page numbers follow filenames 0–57. LP1 has its own numbering.
 
 ## Resume here
 
@@ -10,6 +10,7 @@ Use the [ledger](RESEARCH_LEDGER.md) for the status and evidence behind each ID.
 |---|---|---|
 | Who is seeking whom? | [R77–80](research/2026-12-21-r77-r80-reader.md) | The search changes direction in 2012. The 2016 wording combines both roles. |
 | Full visual inventory | [R82](research/2026-12-21-r82-visual-story.md) | The p40–55 frame stays fixed, then disappears. The p24–26 insect returns alone. |
+| Law and holiness | [R86](research/2026-12-26-r86-law-and-life.md) | Blake pairs these ideas twice. Plate 24 connects the first to Nebuchadnezzar. |
 | Blake’s fourfold vision | [R85](research/2026-12-26-r85-fourfold-vision.md) | Blake wrote to Butts in 1802. The four works Butts bought in 1805 differ from the cover. |
 | Cover artwork and literary references | [R83](research/2026-12-21-r83-blake-and-daniel.md), [R84](research/2026-12-21-r84-cover-provenance.md) | Strong Tate Newton and Nebuchadnezzar matches. Both purchased together on 7 September 1805. Right and lower exact editions unresolved. |
 | Meaning of the illustrations | [R76](research/2026-12-21-r76-emergence-review.md) and R50 | The 2013 audio parable predates the book. Its ideas recur in the readable text. |
