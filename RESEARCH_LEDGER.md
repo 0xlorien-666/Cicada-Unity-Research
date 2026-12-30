@@ -119,6 +119,7 @@ No verified new LP2 plaintext. Read MASTER_HANDOFF.md for detailed methods and a
 | R90 | SOURCE REVIEW | [Gates and koans](research/2026-12-26-r90-gates-and-koans.md) — Emblems 1, 6 and 11 shift perspective in the Keys. Earlier accounts of profession and inner denial in de Mello and Tolle. | Traceable quotation, dated acknowledgement, or edition-specific evidence. |
 | R91 | OBSERVATION / INTERPRETATION | [What survives]( research/2026-12-26-r91-what-survives.md ) — Professor remains a narrative label. Four rejected descriptions precede the four-things instruction. The second dialogue revisits the I. | Independent evidence linking the four descriptions to a daily practice. |
 | R92 | OBSERVED / RETROSPECTIVE | [Return to Welcome](research/2026-12-26-r92-return-to-welcome.md) — The five once-per-side words all come from Welcome. Page 56 revisits the pilgrim and depth. Page 57 revisits the instar and emergence. | Check other editions and additional verified readable passages. |
+| R93 | SOURCE REVIEW | [Audio transcription](research/2026-12-30-r93-audio-source-review.md) — The 2021 prose transcription differs from its own file dump. The archived imperative is “emerge”. See R50, R76 and R92. | A dated alternative file or author commentary could change the interpretation. |
 
 ## Historical notes through R64
 
