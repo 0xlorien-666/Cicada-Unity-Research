@@ -132,3 +132,8 @@ Every new experiment must cite the nearest IDs and say what new evidence or meth
 | R30 | NEGATIVE | [Boundary controls](research/2026-12-15-high-level-reassessment-boundary-controls.md): punctuation resets/advances fail three solved controls; LP2 local differential family p=.4563. | Independent artwork-derived boundary rule or marker-specific opcode. |
 
 R17/R18 remain primary; R03 missing original seven-rune constraint sequence. All recent results are specific to tested hypotheses, not proof of unsolvability. No new plaintext.
+
+## 2026-12-31 · [Geometry and source corrections](research/2026-12-31-geometry-and-source-notes.md)
+
+- **GEO-01 · ESTABLISHED** — Twelve occupied directions, sixfold rotational symmetry. Exact lattice counts checked for 1–9 points per edge. No attribution of design intent.
+- **TXT-01 · ESTABLISHED for the inspected sources** — Page 57 and the saved MP3 agree on EMERGE. The note distinguishes stored separators from rendered line breaks.
