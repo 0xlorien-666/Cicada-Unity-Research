@@ -1,4 +1,4 @@
-# Research ledger — updated 2026-12-26
+# Research ledger — updated 2026-12-31
 No verified new LP2 plaintext. Read MASTER_HANDOFF.md for detailed methods and archive provenance. Stable IDs survive chat transitions. Status vocabulary: ESTABLISHED (observed or exact math, not intent), REPORTED (not reproduced), EXPLORATORY (selection/controls incomplete), NEGATIVE (only specified experiment), BLOCKED (missing evidence), OPEN (new independent test).
 
 [Current checkpoint](START_HERE.md) · [Source review](research/2026-12-21-r76-emergence-review.md)
@@ -120,6 +120,7 @@ No verified new LP2 plaintext. Read MASTER_HANDOFF.md for detailed methods and a
 | R91 | OBSERVATION / INTERPRETATION | [What survives]( research/2026-12-26-r91-what-survives.md ) — Professor remains a narrative label. Four rejected descriptions precede the four-things instruction. The second dialogue revisits the I. | Independent evidence linking the four descriptions to a daily practice. |
 | R92 | OBSERVED / RETROSPECTIVE | [Return to Welcome](research/2026-12-26-r92-return-to-welcome.md) — The five once-per-side words all come from Welcome. Page 56 revisits the pilgrim and depth. Page 57 revisits the instar and emergence. | Check other editions and additional verified readable passages. |
 | R93 | SOURCE REVIEW | [Audio transcription](research/2026-12-30-r93-audio-source-review.md) — The 2021 prose transcription differs from its own file dump. The archived imperative is “emerge”. See R50, R76 and R92. | A dated alternative file or author commentary could change the interpretation. |
+| R94 | SOURCE REVIEW / SYNTHETIC CONTROL | [Archive, production and Emerson](research/2026-12-31-r94-production-and-emerson.md) — All 58 JPEGs match the May 2014 archive. Colour counts vary by decoder. Fixed headers reproduced. The 37-page claim remains uncorroborated. See R62–63, R72, R82 and R90–93. | A dated draft, independent production record or explicit attribution could narrow the interpretation. |
 
 ## Historical notes through R64
 

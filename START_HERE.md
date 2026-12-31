@@ -1,6 +1,6 @@
 # Unity research checkpoint
 
-**30 December 2026 · R93 · No new LP2 plaintext verified.** R93 checks the last word of the 2013 parable. LP2 page numbers follow filenames 0–57. LP1 has its own numbering.
+**31 December 2026 · R94 · No new LP2 plaintext verified.** R94 checks the 2014 archive, JPEG production evidence and literary attribution. LP2 page numbers follow filenames 0–57. LP1 has its own numbering.
 
 ## Resume here
 
@@ -8,6 +8,7 @@ Use the [ledger](RESEARCH_LEDGER.md) for the status and evidence behind each ID.
 
 | Looking for | Read first | Current conclusion |
 |---|---|---|
+| Archive, working PDFs and Emerson | [R94](research/2026-12-31-r94-production-and-emerson.md) | 58 archived matches. Export reproduced under selected settings. The alleged drafts remain unverified. |
 | Who is seeking whom? | [R77–80](research/2026-12-21-r77-r80-reader.md) | The search changes direction in 2012. The 2016 wording combines both roles. |
 | Full visual inventory | [R82](research/2026-12-21-r82-visual-story.md) | The p40–55 frame stays fixed, then disappears. The p24–26 insect returns alone. |
 | Audio provenance | [R93](research/2026-12-30-r93-audio-source-review.md) | A 2021 transcription adds a final d. Its own file dump and the archived metadata read “emerge.” |
